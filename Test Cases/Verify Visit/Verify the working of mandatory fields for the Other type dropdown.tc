@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify the working of mandatory fields for the Other type dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b3a21122-1b0c-428d-8d43-091ec9a48782</testCaseGuid>
+</TestCaseEntity>

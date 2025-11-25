@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>Verify Import-Export</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>3</numberOfRerun>
+   <pageLoadTimeout>10</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>true</rerunImmediately>
+   <testSuiteGuid>87187aea-4a8d-4a38-8b91-9f9899c526c6</testSuiteGuid>
+   <testCaseLink>
+      <guid>19dc6ef2-0e8d-4494-bbef-8b7a23c1759e</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify Import File</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>d9e55ea7-8394-461d-9370-c51049500a29</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>b08e21ca-95ed-4fe4-9246-3fd0a8e1695d</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>d8159347-5ca6-410f-91c3-7d5ffccf8b53</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>a81fc931-8d08-4be9-bf5e-b906db432ef2</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>3aec8fdd-a3db-4dc5-b49a-46624eb8e332</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>ef35d8be-2baf-4f2b-a299-05c1420f5253</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>da2cafeb-de69-4360-aa6b-999087f68248</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>b72bfbcf-5563-462e-b20e-89d9e3e1cf00</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By File Name</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>2570d2ea-5f3a-4464-b081-8ababe24e23f</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>a54e70ea-75a2-46dc-a125-18238d9709ac</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By Status</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>14d0595f-5a23-4c95-b5b0-a98ed4f25286</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>d24925ac-33c3-43f6-b2d2-b0e5e9640381</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>8330edd6-f6b7-46e4-8be0-183ed43d943f</variableId>
+      </variableLink>
+   </testCaseLink>
+   <testCaseLink>
+      <guid>87a832dc-e438-49cd-9a9b-47e75aa9ece8</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>false</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId></testDataLinkId>
+         <type>DEFAULT</type>
+         <value></value>
+         <variableId>bdcc1d4f-fc9d-4475-ba87-cce734bdeea4</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

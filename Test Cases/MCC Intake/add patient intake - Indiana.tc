@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>add patient intake - Indiana</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>df8d8157-da46-4b88-8e3c-68e1e355a635</testCaseGuid>
+</TestCaseEntity>

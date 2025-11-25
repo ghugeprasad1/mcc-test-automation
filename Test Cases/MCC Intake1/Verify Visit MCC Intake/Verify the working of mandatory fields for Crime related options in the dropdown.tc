@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify the working of mandatory fields for Crime related options in the dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ddceb347-6d41-4fac-8db3-05253dd6e875</testCaseGuid>
+</TestCaseEntity>

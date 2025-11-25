@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>When clicking download after Authorization form is signed a PDF will download and will open up</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>504f95b0-3f6f-4aac-9d99-6e7d74aa564d</testCaseGuid>
+</TestCaseEntity>

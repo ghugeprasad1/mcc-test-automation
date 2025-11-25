@@ -1,0 +1,57 @@
+{"testCaseName":"Test Cases/Verify All menu link","testCaseId":"Test Cases/Verify All menu link","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify Add Patient Information","testCaseId":"Test Cases/Verify Add Patient Information","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifybyfilename","testCaseId":"Test Cases/verifybyfilename","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifycampaigenname","testCaseId":"Test Cases/verifycampaigenname","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifymale","testCaseId":"Test Cases/verifymale","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Batch ID","testCaseId":"Test Cases/Verify the Import Export File By Batch ID","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Campaign Name","testCaseId":"Test Cases/Verify the Import Export File By Campaign Name","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Failed Records","testCaseId":"Test Cases/Verify the Import Export File By Failed Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By File Name","testCaseId":"Test Cases/Verify the Import Export File By File Name","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Status","testCaseId":"Test Cases/Verify the Import Export File By Status","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Success Records","testCaseId":"Test Cases/Verify the Import Export File By Success Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Total Records","testCaseId":"Test Cases/Verify the Import Export File By Total Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the zip code is limited to 5 digits","testCaseId":"Test Cases/Verify the zip code is limited to 5 digits","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the email field validations are working","testCaseId":"Test Cases/Verify the email field validations are working","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Auto","testCaseId":"Test Cases/AccidentTestCase_Yes_Auto","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC PA Portal Add Landing Page","testCaseId":"Test Cases/MCC PA Portal Add Landing Page","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Other","testCaseId":"Test Cases/AccidentTestCase_Yes_Other","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Work_Related","testCaseId":"Test Cases/AccidentTestCase_Yes_Work_Related","iterationVariableName":""}
+{"testCaseName":"Test Cases/Health insurance_Yes_No","testCaseId":"Test Cases/Health insurance_Yes_No","iterationVariableName":""}
+{"testCaseName":"Test Cases/No_Income_Source","testCaseId":"Test Cases/No_Income_Source","iterationVariableName":""}
+{"testCaseName":"Test Cases/Validate Portal Patient Window Account Edit And Save","testCaseId":"Test Cases/Validate Portal Patient Window Account Edit And Save","iterationVariableName":""}
+{"testCaseName":"Test Cases/accident","testCaseId":"Test Cases/accident","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Auto","testCaseId":"Test Cases/AccidentTestCase_Yes_Auto","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Other","testCaseId":"Test Cases/AccidentTestCase_Yes_Other","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Work_Related","testCaseId":"Test Cases/AccidentTestCase_Yes_Work_Related","iterationVariableName":""}
+{"testCaseName":"Test Cases/Health insurance_Yes_No","testCaseId":"Test Cases/Health insurance_Yes_No","iterationVariableName":""}
+{"testCaseName":"Test Cases/household","testCaseId":"Test Cases/household","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC Intake/add patient intake - Indiana","testCaseId":"Test Cases/MCC Intake/add patient intake - Indiana","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC Intake/add patient intake household","testCaseId":"Test Cases/MCC Intake/add patient intake household","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC Intake/add patient intake with income","testCaseId":"Test Cases/MCC Intake/add patient intake with income","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC Intake/add patient intake","testCaseId":"Test Cases/MCC Intake/add patient intake","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC Intake/wd","testCaseId":"Test Cases/MCC Intake/wd","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC PA Portal Add Landing Page","testCaseId":"Test Cases/MCC PA Portal Add Landing Page","iterationVariableName":""}
+{"testCaseName":"Test Cases/No_Income_Source","testCaseId":"Test Cases/No_Income_Source","iterationVariableName":""}
+{"testCaseName":"Test Cases/PA_Verify the field Admittance Date with a valid date_EntryPatientTab","testCaseId":"Test Cases/PA_Verify the field Admittance Date with a valid date_EntryPatientTab","iterationVariableName":""}
+{"testCaseName":"Test Cases/Patient_Verify the field Admittance Date is not present","testCaseId":"Test Cases/Patient_Verify the field Admittance Date is not present","iterationVariableName":""}
+{"testCaseName":"Test Cases/Validate Portal Patient Window Account Edit And Save","testCaseId":"Test Cases/Validate Portal Patient Window Account Edit And Save","iterationVariableName":""}
+{"testCaseName":"Test Cases/ssn","testCaseId":"Test Cases/ssn","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify Add Patient Information - with Income","testCaseId":"Test Cases/Verify Add Patient Information - with Income","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify Add Patient Information - Household","testCaseId":"Test Cases/Verify Add Patient Information - Household","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify Add Patient Information Supporting documents","testCaseId":"Test Cases/Verify Add Patient Information Supporting documents","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify Add Patient Information","testCaseId":"Test Cases/Verify Add Patient Information","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify All menu link","testCaseId":"Test Cases/Verify All menu link","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the email field validations are working","testCaseId":"Test Cases/Verify the email field validations are working","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Batch ID","testCaseId":"Test Cases/Verify the Import Export File By Batch ID","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Campaign Name","testCaseId":"Test Cases/Verify the Import Export File By Campaign Name","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Failed Records","testCaseId":"Test Cases/Verify the Import Export File By Failed Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By File Name","testCaseId":"Test Cases/Verify the Import Export File By File Name","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Status","testCaseId":"Test Cases/Verify the Import Export File By Status","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Total Records","testCaseId":"Test Cases/Verify the Import Export File By Total Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Success Records","testCaseId":"Test Cases/Verify the Import Export File By Success Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the zip code is limited to 5 digits","testCaseId":"Test Cases/Verify the zip code is limited to 5 digits","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifybyfilename","testCaseId":"Test Cases/verifybyfilename","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifymale","testCaseId":"Test Cases/verifymale","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifylandingpage","testCaseId":"Test Cases/verifylandingpage","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifycampaigenname","testCaseId":"Test Cases/verifycampaigenname","iterationVariableName":""}
+{"testCaseName":"Test Cases/Visit/Verify Dependency of income","testCaseId":"Test Cases/Visit/Verify Dependency of income","iterationVariableName":""}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that admitance date cannot be in the future</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>64b8970e-5bf2-4434-a0a9-3d2e312cbe40</testCaseGuid>
+</TestCaseEntity>

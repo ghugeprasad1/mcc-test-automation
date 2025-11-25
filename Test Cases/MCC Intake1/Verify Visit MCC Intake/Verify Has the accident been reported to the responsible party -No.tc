@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Has the accident been reported to the responsible party -No</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3a5d16fa-bee6-4e20-8763-3c1f7bd3c208</testCaseGuid>
+</TestCaseEntity>

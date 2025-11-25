@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>MCC Intake patient and household - Add question to patient intake for if they have will lose insurance in 60 days</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2b192276-af4f-4e03-8dec-7fee87535e5b</testCaseGuid>
+</TestCaseEntity>

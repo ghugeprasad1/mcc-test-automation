@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify the working of mandatory fields for the Work-related dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b5aa2e40-0ff3-454b-a1d4-84f047e620d3</testCaseGuid>
+</TestCaseEntity>

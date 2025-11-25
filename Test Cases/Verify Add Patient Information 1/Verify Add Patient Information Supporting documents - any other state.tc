@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Add Patient Information Supporting documents - any other state</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>42d6de01-32ce-4f04-82bd-9b49073f53f1</testCaseGuid>
+</TestCaseEntity>

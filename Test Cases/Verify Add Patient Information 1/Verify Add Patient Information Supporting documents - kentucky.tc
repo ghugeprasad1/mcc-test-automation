@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Add Patient Information Supporting documents - kentucky</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>9c4c2910-642b-422b-927a-d34312c25b84</testCaseGuid>
+</TestCaseEntity>

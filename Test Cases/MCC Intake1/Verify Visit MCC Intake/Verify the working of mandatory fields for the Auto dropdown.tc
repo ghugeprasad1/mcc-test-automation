@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify the working of mandatory fields for the Auto dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>49ddcb37-e4c2-480f-afec-18fa5c9f8e12</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that if No is selected for the question Are you a US Citizen no SSN is required and Entry Date is required</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8c30b66b-d4ce-434b-b606-ffcf706a4018</testCaseGuid>
+</TestCaseEntity>

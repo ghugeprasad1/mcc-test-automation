@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify if male is selcted for gender no specific questions related to gender pop up</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0eba34a3-8688-4514-b765-afe29f1573ba</testCaseGuid>
+</TestCaseEntity>

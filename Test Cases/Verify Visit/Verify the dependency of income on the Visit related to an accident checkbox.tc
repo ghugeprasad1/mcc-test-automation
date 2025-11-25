@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify the dependency of income on the Visit related to an accident checkbox</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8fa15baa-5233-46a2-8781-eb9ca2726993</testCaseGuid>
+</TestCaseEntity>

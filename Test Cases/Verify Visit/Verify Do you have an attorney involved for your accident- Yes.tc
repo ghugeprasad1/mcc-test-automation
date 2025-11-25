@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Do you have an attorney involved for your accident- Yes</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e08d8736-c46b-44c2-bd39-600ed1dea189</testCaseGuid>
+</TestCaseEntity>

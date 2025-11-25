@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_reCAPTCHA_recaptcha-checkbox-border (1)</name>
+   <tag></tag>
+   <elementGuidId>67cd87b2-bef4-47c9-8ed4-4696f516d2ef</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='recaptcha-anchor']/div</value>
+      </entry>
+      <entry>
+         <key>BASIC</key>
+         <value>id(&quot;recaptcha-anchor&quot;)/div[@class=&quot;recaptcha-checkbox-border&quot;][count(. | //*[@ref_element = 'Object Repository/add patient test case/Page_MyCareCoverage/iframe_Password_a-3mjbm6ed9txn']) = count(//*[@ref_element = 'Object Repository/add patient test case/Page_MyCareCoverage/iframe_Password_a-3mjbm6ed9txn'])]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.recaptcha-checkbox-border</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;I'm not a robot&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>df749973-b725-4929-be74-68b48e3e0d04</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>recaptcha-checkbox-border</value>
+      <webElementGuid>d615d37d-117e-4618-ba6b-92bd2930ad81</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>presentation</value>
+      <webElementGuid>a6982b0f-905c-4a02-a005-0a428d0fa5f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;recaptcha-anchor&quot;)/div[@class=&quot;recaptcha-checkbox-border&quot;]</value>
+      <webElementGuid>ec4d8a23-8f7b-4f8a-a5b6-80c2a3d460d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/iframe_Password_a-3mjbm6ed9txn</value>
+      <webElementGuid>0a59e541-026d-416f-b78d-022eab14bedd</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='recaptcha-anchor']/div</value>
+      <webElementGuid>760f86b6-4206-48ee-af5a-50cafc4a7ebf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/div</value>
+      <webElementGuid>6c2aac63-f3a6-4fc3-aa4a-e22ff99b1f8a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

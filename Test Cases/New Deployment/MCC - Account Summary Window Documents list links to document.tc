@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Check the patient summary for documents which are uploaded.</description>
+   <name>MCC - Account Summary Window Documents list links to document</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a9cc9f29-1a61-4741-89e9-2ae2d8c31a7c</testCaseGuid>
+</TestCaseEntity>

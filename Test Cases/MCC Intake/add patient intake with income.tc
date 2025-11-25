@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>add patient intake with income</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ac1bfb3c-ccf7-47e2-ac89-35aac5f70e6a</testCaseGuid>
+</TestCaseEntity>

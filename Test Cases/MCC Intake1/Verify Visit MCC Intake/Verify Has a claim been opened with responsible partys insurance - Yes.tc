@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Has a claim been opened with responsible partys insurance - Yes</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>35104d7d-26ac-4056-bc60-34710cd237e4</testCaseGuid>
+</TestCaseEntity>

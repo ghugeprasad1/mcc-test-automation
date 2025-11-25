@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that by default Yes is selected for Do you authorize us to contact you via your email</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>35edc268-a5df-4e35-9419-a8414631b148</testCaseGuid>
+</TestCaseEntity>

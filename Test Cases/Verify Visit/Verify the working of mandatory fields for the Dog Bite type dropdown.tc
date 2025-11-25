@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify the working of mandatory fields for the Dog Bite type dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b4a23652-5c43-4049-8989-a0e20515090c</testCaseGuid>
+</TestCaseEntity>

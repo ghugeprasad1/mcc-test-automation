@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that if Yes is selected for the question Did you lose your jobdocumentation is required</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7ce4ba53-02f2-406d-8420-6e1f9cef13fc</testCaseGuid>
+</TestCaseEntity>

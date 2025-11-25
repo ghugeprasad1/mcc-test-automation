@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that the user is getting different input fields for the Other option in the accident type dropdown</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>0b5cc340-09d3-4b85-9644-21bc67163b82</testCaseGuid>
+</TestCaseEntity>

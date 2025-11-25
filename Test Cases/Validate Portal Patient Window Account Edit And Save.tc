@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Validate Portal Patient Window Account Edit And Save</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a17188b0-a68d-4e2e-b302-96705c0c25ca</testCaseGuid>
+</TestCaseEntity>

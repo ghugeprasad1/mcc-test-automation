@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verfify Accident Authorization form mandatory fields</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a451f537-48f8-447c-bbdf-059f60da1eb3</testCaseGuid>
+</TestCaseEntity>

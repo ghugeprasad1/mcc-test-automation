@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Check the Patient Marked Reviewed Functionality</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3cc1d28f-0efe-4ab2-a3b6-4a0ad10fbe76</testCaseGuid>
+</TestCaseEntity>

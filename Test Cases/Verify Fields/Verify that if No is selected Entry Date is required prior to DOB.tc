@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that if No is selected Entry Date is required prior to DOB</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>65a7a056-fab3-4d95-bcc6-19821d0ffb5c</testCaseGuid>
+</TestCaseEntity>

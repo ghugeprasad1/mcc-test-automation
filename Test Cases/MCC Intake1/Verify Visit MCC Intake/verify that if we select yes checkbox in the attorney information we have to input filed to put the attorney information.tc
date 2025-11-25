@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>verify that if we select yes checkbox in the attorney information we have to input filed to put the attorney information</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>7f5589ec-1e13-4205-b61f-62d64ad254b3</testCaseGuid>
+</TestCaseEntity>

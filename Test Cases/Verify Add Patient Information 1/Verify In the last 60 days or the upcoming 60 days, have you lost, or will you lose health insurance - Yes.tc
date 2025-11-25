@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify In the last 60 days or the upcoming 60 days, have you lost, or will you lose health insurance - Yes</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>38d58903-d290-482f-92b8-2e3cb0a8adec</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that by default Yes is selected for Do you authorize us to contact you via your mobile phone</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>eefffb97-f49b-4e6d-bd6b-14389bf02e1e</testCaseGuid>
+</TestCaseEntity>

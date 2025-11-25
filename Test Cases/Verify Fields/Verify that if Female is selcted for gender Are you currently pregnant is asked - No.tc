@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that if Female is selcted for gender Are you currently pregnant is asked - No</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>163cf3f3-70a5-4b99-a2ff-7e911456ef5a</testCaseGuid>
+</TestCaseEntity>

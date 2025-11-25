@@ -1,0 +1,993 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+verify fields both i and p,Chrome 141.0.7390.125,,,24-11-2025 22:41:26,24-11-2025 23:07:28,26m - 2.366s,FAILED
+,,,,,,,
+Test Cases/MCC Intake1/Verify Fields MCC intake/Verify the email field validations are working,Chrome 141.0.7390.125,,,24-11-2025 22:41:27,24-11-2025 22:43:08,1m - 41.012s,PASSED
+"openBrowser("""")",Chrome 141.0.7390.125,,,24-11-2025 22:41:28,24-11-2025 22:41:32,4.124s,PASSED
+"navigateToUrl(""https://community-dev.revone.io/mcc_intake/?path=sign_in"")",Chrome 141.0.7390.125,,,24-11-2025 22:41:32,24-11-2025 22:41:32,0.148s,PASSED
+recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame),Chrome 141.0.7390.125,,,24-11-2025 22:41:32,24-11-2025 22:41:32,0.018s,PASSED
+"recaptchaFrame.addProperty(""xpath"", EQUALS, ""//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:41:32,24-11-2025 22:41:32,0.021s,PASSED
+"waitForElementVisible(recaptchaFrame, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:41:32,24-11-2025 22:41:36,3.301s,PASSED
+"switchToFrame(recaptchaFrame, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:41:36,24-11-2025 22:41:36,0.324s,PASSED
+recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox),Chrome 141.0.7390.125,,,24-11-2025 22:41:36,24-11-2025 22:41:36,0.003s,PASSED
+"recaptchaCheckbox.addProperty(""xpath"", EQUALS, ""//span[@id='recaptcha-anchor']"")",Chrome 141.0.7390.125,,,24-11-2025 22:41:36,24-11-2025 22:41:36,0.006s,PASSED
+"waitForElementClickable(recaptchaCheckbox, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:41:36,24-11-2025 22:41:46,10.064s,PASSED
+click(recaptchaCheckbox),Chrome 141.0.7390.125,,,24-11-2025 22:41:46,24-11-2025 22:41:56,10.191s,PASSED
+switchToDefaultContent(),Chrome 141.0.7390.125,,,24-11-2025 22:41:56,24-11-2025 22:41:56,0.035s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 22:41:56,24-11-2025 22:42:00,4.047s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:00,24-11-2025 22:42:01,0.913s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:01,24-11-2025 22:42:02,0.909s,PASSED
+"inputField = findTestObject(""MCC Portal/Add Patient/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:02,24-11-2025 22:42:02,0.010s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 22:42:02,24-11-2025 22:42:07,4.435s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:42:07,24-11-2025 22:42:11,4.047s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:11,24-11-2025 22:42:12,1.198s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Email_email""), ""Test.testgmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:12,24-11-2025 22:42:13,1.072s,PASSED
+citizenInput = new com.kms.katalon.core.testobject.TestObject(citizenInput),Chrome 141.0.7390.125,,,24-11-2025 22:42:13,24-11-2025 22:42:13,0.002s,PASSED
+"citizenInput.addProperty(""xpath"", EQUALS, ""//input[@id='citizen']"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:13,24-11-2025 22:42:13,0.002s,PASSED
+"waitForElementClickable(citizenInput, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:42:13,24-11-2025 22:42:13,0.290s,PASSED
+click(citizenInput),Chrome 141.0.7390.125,,,24-11-2025 22:42:13,24-11-2025 22:42:14,0.377s,PASSED
+yesOption = new com.kms.katalon.core.testobject.TestObject(yesOption),Chrome 141.0.7390.125,,,24-11-2025 22:42:14,24-11-2025 22:42:14,0.002s,PASSED
+"yesOption.addProperty(""xpath"", EQUALS, ""//li[normalize-space()='Yes']"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:14,24-11-2025 22:42:14,0.001s,PASSED
+"waitForElementVisible(yesOption, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:42:14,24-11-2025 22:42:14,0.480s,PASSED
+click(yesOption),Chrome 141.0.7390.125,,,24-11-2025 22:42:14,24-11-2025 22:42:14,0.431s,PASSED
+"setText(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/ssn intake""), ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:14,24-11-2025 22:42:16,1.168s,PASSED
+"click(findTestObject(""MCC Portal/Add Patient/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:16,24-11-2025 22:42:16,0.454s,PASSED
+"click(findTestObject(""MCC Portal/Add Patient/li_Male""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:16,24-11-2025 22:42:17,0.623s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:17,24-11-2025 22:42:18,1.454s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:18,24-11-2025 22:42:19,1.018s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:19,24-11-2025 22:42:21,1.550s,PASSED
+stateInput = new com.kms.katalon.core.testobject.TestObject(stateInput),Chrome 141.0.7390.125,,,24-11-2025 22:42:21,24-11-2025 22:42:21,0.004s,PASSED
+"stateInput.addProperty(""xpath"", EQUALS, ""//input[@id='state']"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:21,24-11-2025 22:42:21,0.004s,PASSED
+"waitForElementClickable(stateInput, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:42:21,24-11-2025 22:42:21,0.379s,PASSED
+click(stateInput),Chrome 141.0.7390.125,,,24-11-2025 22:42:21,24-11-2025 22:42:22,0.375s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:42:22,24-11-2025 22:42:23,1.018s,PASSED
+illinoisOption = new com.kms.katalon.core.testobject.TestObject(illinoisOption),Chrome 141.0.7390.125,,,24-11-2025 22:42:23,24-11-2025 22:42:23,0.001s,PASSED
+"illinoisOption.addProperty(""xpath"", EQUALS, ""//li[contains(normalize-space(.), 'Illinois')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:23,24-11-2025 22:42:23,0.003s,PASSED
+"waitForElementVisible(illinoisOption, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:42:23,24-11-2025 22:42:23,0.288s,PASSED
+click(illinoisOption),Chrome 141.0.7390.125,,,24-11-2025 22:42:23,24-11-2025 22:42:23,0.388s,PASSED
+"selectedValue = getAttribute(stateInput, ""value"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:23,24-11-2025 22:42:24,0.300s,PASSED
+"verifyMatch(selectedValue, ""Illinois"", false)",Chrome 141.0.7390.125,,,24-11-2025 22:42:24,24-11-2025 22:42:24,0.016s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Zip Code_zip""), ""88888"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:24,24-11-2025 22:42:25,1.095s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_Additional Information_has-insurance-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:25,24-11-2025 22:42:25,0.019s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:25,24-11-2025 22:42:25,0.294s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:25,24-11-2025 22:42:25,0.386s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rj""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:25,24-11-2025 22:42:25,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:25,24-11-2025 22:42:26,0.273s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:26,24-11-2025 22:42:26,0.404s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_relate_to_accident-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:26,24-11-2025 22:42:26,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:26,24-11-2025 22:42:27,0.479s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:27,24-11-2025 22:42:27,0.416s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rk""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:27,24-11-2025 22:42:27,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:27,24-11-2025 22:42:27,0.260s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:27,24-11-2025 22:42:28,0.456s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_incarcerated-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:28,24-11-2025 22:42:28,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:28,24-11-2025 22:42:28,0.414s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:28,24-11-2025 22:42:28,0.384s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rl""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:28,24-11-2025 22:42:28,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:28,24-11-2025 22:42:29,0.257s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:29,24-11-2025 22:42:29,0.410s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_foster-care-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:29,24-11-2025 22:42:29,0.011s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:29,24-11-2025 22:42:30,0.373s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:30,24-11-2025 22:42:30,0.435s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:30,24-11-2025 22:42:30,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:30,24-11-2025 22:42:30,0.274s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:30,24-11-2025 22:42:31,0.422s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_lost-health-insurance-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:31,24-11-2025 22:42:31,0.008s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:31,24-11-2025 22:42:31,0.372s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:31,24-11-2025 22:42:31,0.418s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:31,24-11-2025 22:42:31,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:31,24-11-2025 22:42:32,0.269s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:32,24-11-2025 22:42:32,0.402s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/no income""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:32,24-11-2025 22:42:32,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:32,24-11-2025 22:42:33,0.496s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:33,24-11-2025 22:42:33,0.532s,PASSED
+"scrollAndClick(findTestObject(""MCC Portal/Add Patient/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:33,24-11-2025 22:42:33,0.013s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:33,24-11-2025 22:42:34,0.515s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:34,24-11-2025 22:42:34,0.342s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:34,24-11-2025 22:42:34,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:42:34,24-11-2025 22:42:34,0.285s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:42:34,24-11-2025 22:42:35,0.485s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Continue Patient Information""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:35,24-11-2025 22:42:36,0.695s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Continue Confirmation Page""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:36,24-11-2025 22:42:36,0.639s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:42:36,24-11-2025 22:42:40,4.017s,PASSED
+emailField = new com.kms.katalon.core.testobject.TestObject(emailField),Chrome 141.0.7390.125,,,24-11-2025 22:42:40,24-11-2025 22:42:40,0.002s,PASSED
+"emailField.addProperty(""xpath"", EQUALS, ""//input[@id='email']"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:40,24-11-2025 22:42:40,0.002s,PASSED
+emailError = new com.kms.katalon.core.testobject.TestObject(emailError),Chrome 141.0.7390.125,,,24-11-2025 22:42:40,24-11-2025 22:42:40,0.002s,PASSED
+"emailError.addProperty(""xpath"", EQUALS, ""//p[contains(text(),'Please provide a valid email address')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:40,24-11-2025 22:42:40,0.002s,PASSED
+click(emailField),Chrome 141.0.7390.125,,,24-11-2025 22:42:40,24-11-2025 22:42:41,0.472s,PASSED
+"sendKeys(emailField, Keys.chord(CONTROL, ""a"", DELETE))",Chrome 141.0.7390.125,,,24-11-2025 22:42:41,24-11-2025 22:42:41,0.609s,PASSED
+"setText(emailField, ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:42:41,24-11-2025 22:42:43,2.133s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:43,24-11-2025 22:42:44,0.799s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:44,24-11-2025 22:42:45,0.874s,PASSED
+"isErrorVisible = waitForElementVisible(emailError, 5, OPTIONAL)",Chrome 141.0.7390.125,,,24-11-2025 22:42:45,24-11-2025 22:42:50,5.234s,WARNING
+if (isErrorVisible),Chrome 141.0.7390.125,,,24-11-2025 22:42:50,24-11-2025 22:42:50,0.002s,PASSED
+else,Chrome 141.0.7390.125,,,24-11-2025 22:42:50,24-11-2025 22:42:50,0.014s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:42:50,24-11-2025 22:42:54,4.013s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Continue 2nd page""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:54,24-11-2025 22:42:55,0.455s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Submit""))",Chrome 141.0.7390.125,,,24-11-2025 22:42:55,24-11-2025 22:42:58,3.562s,PASSED
+waitForPageLoad(10),Chrome 141.0.7390.125,,,24-11-2025 22:42:58,24-11-2025 22:42:58,0.084s,PASSED
+"patientExists = verifyTextPresent(""Tester testre"", false, OPTIONAL)",Chrome 141.0.7390.125,,,24-11-2025 22:42:58,24-11-2025 22:43:07,8.950s,PASSED
+if (patientExists),Chrome 141.0.7390.125,,,24-11-2025 22:43:07,24-11-2025 22:43:07,0.015s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:43:07,24-11-2025 22:43:08,0.548s,PASSED
+,,,,,,,
+Test Cases/MCC Intake1/Verify Fields MCC intake/Verify the zip code is limited to 5 digits,Chrome 141.0.7390.125,,,24-11-2025 22:43:08,24-11-2025 22:44:36,1m - 28.186s,PASSED
+"openBrowser("""")",Chrome 141.0.7390.125,,,24-11-2025 22:43:08,24-11-2025 22:43:11,2.447s,PASSED
+"navigateToUrl(""https://community-dev.revone.io/mcc_intake/?path=sign_in"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:11,24-11-2025 22:43:11,0.641s,PASSED
+recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame),Chrome 141.0.7390.125,,,24-11-2025 22:43:11,24-11-2025 22:43:11,0.001s,PASSED
+"recaptchaFrame.addProperty(""xpath"", EQUALS, ""//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:11,24-11-2025 22:43:11,0.001s,PASSED
+"waitForElementVisible(recaptchaFrame, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:11,24-11-2025 22:43:13,1.898s,PASSED
+"switchToFrame(recaptchaFrame, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:13,24-11-2025 22:43:14,0.643s,PASSED
+recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox),Chrome 141.0.7390.125,,,24-11-2025 22:43:14,24-11-2025 22:43:14,0.001s,PASSED
+"recaptchaCheckbox.addProperty(""xpath"", EQUALS, ""//span[@id='recaptcha-anchor']"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:14,24-11-2025 22:43:14,0.001s,PASSED
+"waitForElementClickable(recaptchaCheckbox, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:14,24-11-2025 22:43:24,10.033s,PASSED
+click(recaptchaCheckbox),Chrome 141.0.7390.125,,,24-11-2025 22:43:24,24-11-2025 22:43:34,10.150s,PASSED
+switchToDefaultContent(),Chrome 141.0.7390.125,,,24-11-2025 22:43:34,24-11-2025 22:43:34,0.017s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:34,24-11-2025 22:43:38,3.711s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:38,24-11-2025 22:43:39,0.918s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:39,24-11-2025 22:43:40,1.006s,PASSED
+"inputField = findTestObject(""MCC Portal/Add Patient/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:40,24-11-2025 22:43:40,0.015s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 22:43:40,24-11-2025 22:43:44,4.235s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:43:44,24-11-2025 22:43:48,4.021s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:48,24-11-2025 22:43:49,1.112s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:49,24-11-2025 22:43:50,1.128s,PASSED
+citizenInput = new com.kms.katalon.core.testobject.TestObject(citizenInput),Chrome 141.0.7390.125,,,24-11-2025 22:43:50,24-11-2025 22:43:50,0.003s,PASSED
+"citizenInput.addProperty(""xpath"", EQUALS, ""//input[@id='citizen']"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:50,24-11-2025 22:43:50,0.002s,PASSED
+"waitForElementClickable(citizenInput, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:50,24-11-2025 22:43:51,0.282s,PASSED
+click(citizenInput),Chrome 141.0.7390.125,,,24-11-2025 22:43:51,24-11-2025 22:43:51,0.419s,PASSED
+yesOption = new com.kms.katalon.core.testobject.TestObject(yesOption),Chrome 141.0.7390.125,,,24-11-2025 22:43:51,24-11-2025 22:43:51,0.003s,PASSED
+"yesOption.addProperty(""xpath"", EQUALS, ""//li[normalize-space()='Yes']"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:51,24-11-2025 22:43:51,0.003s,PASSED
+"waitForElementVisible(yesOption, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:51,24-11-2025 22:43:51,0.481s,PASSED
+click(yesOption),Chrome 141.0.7390.125,,,24-11-2025 22:43:51,24-11-2025 22:43:52,0.412s,PASSED
+"setText(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/ssn intake""), ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:52,24-11-2025 22:43:53,1.163s,PASSED
+"click(findTestObject(""MCC Portal/Add Patient/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 22:43:53,24-11-2025 22:43:53,0.402s,PASSED
+"click(findTestObject(""MCC Portal/Add Patient/li_Male""))",Chrome 141.0.7390.125,,,24-11-2025 22:43:53,24-11-2025 22:43:54,0.600s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:54,24-11-2025 22:43:55,0.797s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:55,24-11-2025 22:43:56,0.883s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:56,24-11-2025 22:43:57,0.967s,PASSED
+stateInput = new com.kms.katalon.core.testobject.TestObject(stateInput),Chrome 141.0.7390.125,,,24-11-2025 22:43:57,24-11-2025 22:43:57,0.005s,PASSED
+"stateInput.addProperty(""xpath"", EQUALS, ""//input[@id='state']"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:57,24-11-2025 22:43:57,0.002s,PASSED
+"waitForElementClickable(stateInput, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:57,24-11-2025 22:43:57,0.420s,PASSED
+click(stateInput),Chrome 141.0.7390.125,,,24-11-2025 22:43:57,24-11-2025 22:43:58,0.380s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:43:58,24-11-2025 22:43:59,1.015s,PASSED
+illinoisOption = new com.kms.katalon.core.testobject.TestObject(illinoisOption),Chrome 141.0.7390.125,,,24-11-2025 22:43:59,24-11-2025 22:43:59,0.002s,PASSED
+"illinoisOption.addProperty(""xpath"", EQUALS, ""//li[contains(normalize-space(.), 'Illinois')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:59,24-11-2025 22:43:59,0.002s,PASSED
+"waitForElementVisible(illinoisOption, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:43:59,24-11-2025 22:43:59,0.286s,PASSED
+click(illinoisOption),Chrome 141.0.7390.125,,,24-11-2025 22:43:59,24-11-2025 22:43:59,0.416s,PASSED
+"selectedValue = getAttribute(stateInput, ""value"")",Chrome 141.0.7390.125,,,24-11-2025 22:43:59,24-11-2025 22:44:00,0.289s,PASSED
+"verifyMatch(selectedValue, ""Illinois"", false)",Chrome 141.0.7390.125,,,24-11-2025 22:44:00,24-11-2025 22:44:00,0.009s,PASSED
+"setText(findTestObject(""MCC Portal/Add Patient/input_Zip Code_zip""), ""888888"")",Chrome 141.0.7390.125,,,24-11-2025 22:44:00,24-11-2025 22:44:00,0.926s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_Additional Information_has-insurance-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:00,24-11-2025 22:44:01,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:01,24-11-2025 22:44:01,0.373s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:01,24-11-2025 22:44:01,0.383s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rj""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:01,24-11-2025 22:44:01,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:01,24-11-2025 22:44:02,0.270s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:02,24-11-2025 22:44:02,0.475s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_relate_to_accident-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:02,24-11-2025 22:44:02,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:02,24-11-2025 22:44:02,0.461s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:02,24-11-2025 22:44:03,0.439s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rk""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:03,24-11-2025 22:44:03,0.016s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:03,24-11-2025 22:44:03,0.276s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:03,24-11-2025 22:44:04,0.406s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_incarcerated-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:04,24-11-2025 22:44:04,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:04,24-11-2025 22:44:04,0.468s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:04,24-11-2025 22:44:04,0.357s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rl""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:04,24-11-2025 22:44:04,0.002s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:04,24-11-2025 22:44:05,0.267s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:05,24-11-2025 22:44:05,0.386s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_foster-care-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:05,24-11-2025 22:44:05,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:05,24-11-2025 22:44:06,0.463s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:06,24-11-2025 22:44:06,0.379s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:06,24-11-2025 22:44:06,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:06,24-11-2025 22:44:06,0.269s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:06,24-11-2025 22:44:07,0.378s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/label_No_lost-health-insurance-label""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:07,24-11-2025 22:44:07,0.011s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:07,24-11-2025 22:44:07,0.472s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:07,24-11-2025 22:44:07,0.365s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:07,24-11-2025 22:44:07,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:07,24-11-2025 22:44:08,0.276s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:08,24-11-2025 22:44:08,0.365s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mccintake1/Page_MyCareCoverage - Patient Information/no income""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:08,24-11-2025 22:44:08,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:08,24-11-2025 22:44:09,0.461s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:09,24-11-2025 22:44:09,0.477s,PASSED
+"scrollAndClick(findTestObject(""MCC Portal/Add Patient/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:09,24-11-2025 22:44:09,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:09,24-11-2025 22:44:10,0.461s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:10,24-11-2025 22:44:10,0.385s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:10,24-11-2025 22:44:10,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:44:10,24-11-2025 22:44:10,0.255s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:44:10,24-11-2025 22:44:11,0.399s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Continue Patient Information""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:11,24-11-2025 22:44:11,0.627s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Continue Confirmation Page""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:11,24-11-2025 22:44:12,0.644s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:44:12,24-11-2025 22:44:16,4.007s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Continue 2nd page""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:16,24-11-2025 22:44:23,6.696s,PASSED
+"click(findTestObject(""mcc/Page_MyCareCoverage - Patient Information/Page_MyCareCoverage - Patient Information/Submit""))",Chrome 141.0.7390.125,,,24-11-2025 22:44:23,24-11-2025 22:44:26,3.693s,PASSED
+waitForPageLoad(10),Chrome 141.0.7390.125,,,24-11-2025 22:44:26,24-11-2025 22:44:26,0.058s,PASSED
+"patientExists = verifyTextPresent(""Tester testre"", false, OPTIONAL)",Chrome 141.0.7390.125,,,24-11-2025 22:44:26,24-11-2025 22:44:36,9.345s,PASSED
+if (patientExists),Chrome 141.0.7390.125,,,24-11-2025 22:44:36,24-11-2025 22:44:36,0.004s,PASSED
+"println(""Input for zip given 6 digits but in application it took first 5 digits only"")",Chrome 141.0.7390.125,,,24-11-2025 22:44:36,24-11-2025 22:44:36,0.002s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:44:36,24-11-2025 22:44:36,0.541s,PASSED
+,,,,,,,
+Test Cases/Verify Fields/Verify All menu link,Chrome 141.0.7390.125,,,24-11-2025 22:44:36,24-11-2025 22:45:39,1m - 2.864s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 22:44:36,24-11-2025 22:45:05,28.893s,PASSED
+"checkAndClick(""Object Repository/Verify All menu link/Page_MyCareCoverage/div_Dashboard"", ""Dashboard"")",Chrome 141.0.7390.125,,,24-11-2025 22:45:05,24-11-2025 22:45:05,0.001s,PASSED
+obj = findTestObject(objectPath),Chrome 141.0.7390.125,,,24-11-2025 22:45:05,24-11-2025 22:45:05,0.013s,PASSED
+"if (waitForElementPresent(obj, 5, OPTIONAL))",Chrome 141.0.7390.125,,,24-11-2025 22:45:05,24-11-2025 22:45:14,9.105s,PASSED
+"checkAndClick(""Object Repository/Verify All menu link/Page_MyCareCoverage/div_Patients"", ""Patients"")",Chrome 141.0.7390.125,,,24-11-2025 22:45:14,24-11-2025 22:45:14,0.002s,PASSED
+obj = findTestObject(objectPath),Chrome 141.0.7390.125,,,24-11-2025 22:45:14,24-11-2025 22:45:14,0.005s,PASSED
+"if (waitForElementPresent(obj, 5, OPTIONAL))",Chrome 141.0.7390.125,,,24-11-2025 22:45:14,24-11-2025 22:45:21,6.253s,PASSED
+"checkAndClick(""Object Repository/Verify All menu link/Page_MyCareCoverage/div_Add Patient"", ""AddPatient"")",Chrome 141.0.7390.125,,,24-11-2025 22:45:21,24-11-2025 22:45:21,0.001s,PASSED
+obj = findTestObject(objectPath),Chrome 141.0.7390.125,,,24-11-2025 22:45:21,24-11-2025 22:45:21,0.007s,PASSED
+"if (waitForElementPresent(obj, 5, OPTIONAL))",Chrome 141.0.7390.125,,,24-11-2025 22:45:21,24-11-2025 22:45:27,6.220s,PASSED
+"checkAndClick(""Object Repository/Verify All menu link/Page_MyCareCoverage/div_Import  Export"", ""ImportExport"")",Chrome 141.0.7390.125,,,24-11-2025 22:45:27,24-11-2025 22:45:27,0.001s,PASSED
+obj = findTestObject(objectPath),Chrome 141.0.7390.125,,,24-11-2025 22:45:27,24-11-2025 22:45:27,0.004s,PASSED
+"if (waitForElementPresent(obj, 5, OPTIONAL))",Chrome 141.0.7390.125,,,24-11-2025 22:45:27,24-11-2025 22:45:33,6.133s,PASSED
+"checkAndClick(""Object Repository/Verify All menu link/Page_MyCareCoverage/div_Account"", ""Account"")",Chrome 141.0.7390.125,,,24-11-2025 22:45:33,24-11-2025 22:45:33,0.001s,PASSED
+obj = findTestObject(objectPath),Chrome 141.0.7390.125,,,24-11-2025 22:45:33,24-11-2025 22:45:33,0.005s,PASSED
+"if (waitForElementPresent(obj, 5, OPTIONAL))",Chrome 141.0.7390.125,,,24-11-2025 22:45:33,24-11-2025 22:45:39,6.033s,PASSED
+,,,,,,,
+"Test Cases/Verify Fields/Verify if male is selcted for gender, no specific questions related to gender pop up",Chrome 141.0.7390.125,,,24-11-2025 22:45:39,24-11-2025 22:47:15,1m - 36.174s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 22:45:39,24-11-2025 22:46:08,28.319s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:08,24-11-2025 22:46:12,4.831s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:12,24-11-2025 22:46:14,1.442s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:14,24-11-2025 22:46:15,0.836s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:15,24-11-2025 22:46:16,0.936s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:16,24-11-2025 22:46:16,0.011s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 22:46:16,24-11-2025 22:46:20,4.287s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:46:20,24-11-2025 22:46:24,4.012s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:24,24-11-2025 22:46:25,1.251s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:25,24-11-2025 22:46:27,1.353s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:27,24-11-2025 22:46:28,1.034s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:28,24-11-2025 22:46:28,0.423s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:28,24-11-2025 22:46:29,0.958s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:29,24-11-2025 22:46:30,0.697s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:30,24-11-2025 22:46:30,0.611s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:30,24-11-2025 22:46:31,0.618s,PASSED
+ssnField = new com.kms.katalon.core.testobject.TestObject(dynamicSSN),Chrome 141.0.7390.125,,,24-11-2025 22:46:31,24-11-2025 22:46:31,0.002s,PASSED
+"ssnField.addProperty(""xpath"", EQUALS, ""//input[contains(@name,'ssn-')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:31,24-11-2025 22:46:31,0.001s,PASSED
+"setText(ssnField, ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:31,24-11-2025 22:46:32,1.212s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:46:32,24-11-2025 22:46:34,2.019s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:34,24-11-2025 22:46:35,0.446s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Male""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:35,24-11-2025 22:46:35,0.623s,PASSED
+"pregnantQuestion = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Are you currently pregnant?""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:35,24-11-2025 22:46:35,0.002s,PASSED
+"verifyElementNotPresent(pregnantQuestion, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:46:35,24-11-2025 22:46:36,0.311s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:36,24-11-2025 22:46:36,0.825s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:36,24-11-2025 22:46:37,0.966s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:37,24-11-2025 22:46:38,0.905s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:38,24-11-2025 22:46:39,0.402s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state""), ""illinois"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:39,24-11-2025 22:46:40,1.192s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:40,24-11-2025 22:46:40,0.409s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip""), ""888888"")",Chrome 141.0.7390.125,,,24-11-2025 22:46:40,24-11-2025 22:46:41,0.893s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:41,24-11-2025 22:46:41,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:41,24-11-2025 22:46:41,0.256s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:41,24-11-2025 22:46:42,0.373s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:42,24-11-2025 22:46:42,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:42,24-11-2025 22:46:42,0.253s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:42,24-11-2025 22:46:42,0.390s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:42,24-11-2025 22:46:42,0.008s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:42,24-11-2025 22:46:43,0.466s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:43,24-11-2025 22:46:43,0.350s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:43,24-11-2025 22:46:43,0.008s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:43,24-11-2025 22:46:43,0.257s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:43,24-11-2025 22:46:44,0.380s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:44,24-11-2025 22:46:44,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:44,24-11-2025 22:46:44,0.474s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:44,24-11-2025 22:46:45,0.392s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:45,24-11-2025 22:46:45,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:45,24-11-2025 22:46:45,0.278s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:45,24-11-2025 22:46:45,0.386s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:45,24-11-2025 22:46:45,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:45,24-11-2025 22:46:46,0.371s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:46,24-11-2025 22:46:46,0.364s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:46,24-11-2025 22:46:46,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:46,24-11-2025 22:46:46,0.277s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:46,24-11-2025 22:46:47,0.392s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:47,24-11-2025 22:46:47,0.011s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:47,24-11-2025 22:46:47,0.448s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:47,24-11-2025 22:46:48,0.394s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:48,24-11-2025 22:46:48,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:48,24-11-2025 22:46:48,0.267s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:48,24-11-2025 22:46:48,0.357s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:48,24-11-2025 22:46:48,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:48,24-11-2025 22:46:49,0.454s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:49,24-11-2025 22:46:49,0.337s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_No Income Source""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:49,24-11-2025 22:46:49,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:49,24-11-2025 22:46:49,0.253s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:49,24-11-2025 22:46:50,0.535s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:50,24-11-2025 22:46:50,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:50,24-11-2025 22:46:50,0.461s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:50,24-11-2025 22:46:51,0.407s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/radio_No_rv""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:51,24-11-2025 22:46:51,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:46:51,24-11-2025 22:46:51,0.255s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:46:51,24-11-2025 22:46:51,0.393s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:51,24-11-2025 22:46:52,0.705s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:46:52,24-11-2025 22:46:56,4.034s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 22:46:56,24-11-2025 22:46:57,0.458s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:46:57,24-11-2025 22:47:01,4.009s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:47:01,24-11-2025 22:47:05,4.014s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue_1""))",Chrome 141.0.7390.125,,,24-11-2025 22:47:05,24-11-2025 22:47:05,0.423s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:47:05,24-11-2025 22:47:09,4.013s,PASSED
+"click(findTestObject(""Add Patient Information/Page_MyCareCoverage/button_Submit (1)""))",Chrome 141.0.7390.125,,,24-11-2025 22:47:09,24-11-2025 22:47:10,0.479s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:47:10,24-11-2025 22:47:14,4.021s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Submitted Information""))",Chrome 141.0.7390.125,,,24-11-2025 22:47:14,24-11-2025 22:47:14,0.377s,PASSED
+"genderLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Gender:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:47:14,24-11-2025 22:47:14,0.005s,PASSED
+"genderValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Male""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:47:14,24-11-2025 22:47:14,0.001s,PASSED
+"verifyElementPresent(genderLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:47:14,24-11-2025 22:47:14,0.261s,PASSED
+"verifyElementPresent(genderValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:47:14,24-11-2025 22:47:15,0.254s,PASSED
+"println(""✓ Gender label and value verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:47:15,24-11-2025 22:47:15,0.002s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:47:15,24-11-2025 22:47:15,0.726s,PASSED
+,,,,,,,
+Test Cases/Verify Fields/Verify that admitance date cannot be in the future,Chrome 141.0.7390.125,,,24-11-2025 22:50:37,24-11-2025 22:51:43,1m - 5.791s,FAILED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 22:50:37,24-11-2025 22:51:05,27.943s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 22:51:05,24-11-2025 22:51:08,3.509s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:08,24-11-2025 22:51:10,1.607s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:10,24-11-2025 22:51:11,0.772s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:11,24-11-2025 22:51:12,0.950s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:12,24-11-2025 22:51:12,0.002s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 22:51:12,24-11-2025 22:51:16,4.172s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:51:16,24-11-2025 22:51:20,4.014s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:20,24-11-2025 22:51:21,1.109s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:21,24-11-2025 22:51:22,1.061s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:22,24-11-2025 22:51:23,0.858s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 22:51:23,24-11-2025 22:51:23,0.332s,PASSED
+"entryDateField = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id="":rb:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:23,24-11-2025 22:51:23,0.001s,PASSED
+"waitForElementPresent(entryDateField, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:51:23,24-11-2025 22:51:24,0.473s,PASSED
+click(entryDateField),Chrome 141.0.7390.125,,,24-11-2025 22:51:24,24-11-2025 22:51:24,0.349s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:51:24,24-11-2025 22:51:28,4.016s,PASSED
+today = new java.util.Date(),Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.001s,PASSED
+calendar = Calendar.getInstance(),Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+calendar.setTime(today),Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+"calendar.add(MONTH, 11)",Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+threeMonthsAgo = calendar.getTime(),Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+"month = toString().padLeft(2, ""0"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+"day = toString().padLeft(2, ""0"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.005s,PASSED
+year = year + 1900,Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+dateString = $month/$day/$year,Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.000s,PASSED
+"sendKeys(entryDateField, dateString)",Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:28,0.321s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:51:28,24-11-2025 22:51:32,4.006s,PASSED
+"futureDateError = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Date cannot be in the future.""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:51:32,24-11-2025 22:51:32,0.002s,PASSED
+"verifyElementPresent(futureDateError, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:51:32,24-11-2025 22:51:43,10.269s,FAILED
+,,,,,,,
+Test Cases/Verify Fields/Verify that if Female is selcted for gender Are you currently pregnant is asked - No,Chrome 141.0.7390.125,,,24-11-2025 22:51:43,24-11-2025 22:54:16,2m - 33.706s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 22:51:43,24-11-2025 22:52:10,27.561s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:10,24-11-2025 22:52:14,3.659s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:14,24-11-2025 22:52:16,1.676s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:16,24-11-2025 22:52:17,0.979s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:17,24-11-2025 22:52:18,0.902s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:18,24-11-2025 22:52:18,0.004s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 22:52:18,24-11-2025 22:52:22,4.147s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:52:22,24-11-2025 22:52:26,4.026s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:26,24-11-2025 22:52:27,1.444s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:27,24-11-2025 22:52:29,1.488s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:29,24-11-2025 22:52:30,1.148s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:30,24-11-2025 22:52:30,0.358s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:30,24-11-2025 22:52:31,0.866s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:31,24-11-2025 22:52:32,0.671s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:32,24-11-2025 22:52:32,0.617s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:32,24-11-2025 22:52:33,0.638s,PASSED
+ssnField = new com.kms.katalon.core.testobject.TestObject(dynamicSSN),Chrome 141.0.7390.125,,,24-11-2025 22:52:33,24-11-2025 22:52:33,0.000s,PASSED
+"ssnField.addProperty(""xpath"", EQUALS, ""//input[contains(@name,'ssn-')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:33,24-11-2025 22:52:33,0.001s,PASSED
+"setText(ssnField, ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:33,24-11-2025 22:52:34,1.305s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:34,24-11-2025 22:52:36,2.016s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:36,24-11-2025 22:52:37,0.402s,PASSED
+"click(findTestObject(""Object Repository/ssn/Page_MyCareCoverage/li_Female""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:37,24-11-2025 22:52:37,0.598s,PASSED
+"pregnantQuestion = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Are you currently pregnant?""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:37,24-11-2025 22:52:37,0.001s,PASSED
+"verifyElementPresent(pregnantQuestion, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:37,24-11-2025 22:52:38,0.458s,PASSED
+"println(""✓Verified Are you currently pregnant question visible for Female option"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:38,24-11-2025 22:52:38,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:52:38,24-11-2025 22:52:38,0.448s,PASSED
+"click(findTestObject(""ssn/Page_MyCareCoverage/div_Are you currently pregnant""))",Chrome 141.0.7390.125,,,24-11-2025 22:52:38,24-11-2025 22:52:39,0.466s,PASSED
+"pregnantDropdown = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id=""currently_pregnant""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:39,24-11-2025 22:52:39,0.001s,PASSED
+"waitForElementPresent(pregnantDropdown, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:39,24-11-2025 22:52:39,0.468s,PASSED
+click(pregnantDropdown),Chrome 141.0.7390.125,,,24-11-2025 22:52:39,24-11-2025 22:52:39,0.324s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:39,24-11-2025 22:52:41,2.007s,PASSED
+"noOption = TestObject().addProperty(""xpath"", EQUALS, ""//li[text()=""No""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:41,24-11-2025 22:52:41,0.001s,PASSED
+click(noOption),Chrome 141.0.7390.125,,,24-11-2025 22:52:41,24-11-2025 22:52:42,0.455s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:42,24-11-2025 22:52:44,2.008s,PASSED
+"pregnantLast3Months = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id=""pregnant_last_3_months""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:44,24-11-2025 22:52:44,0.001s,PASSED
+"verifyElementPresent(pregnantLast3Months, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:44,24-11-2025 22:52:44,0.244s,PASSED
+"println(""✓Verified Were you pregnant in the last 3 months question visible for No option in Are you pregnant"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:44,24-11-2025 22:52:44,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:52:44,24-11-2025 22:52:45,0.423s,PASSED
+"waitForElementPresent(pregnantLast3Months, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:45,24-11-2025 22:52:45,0.249s,PASSED
+click(pregnantLast3Months),Chrome 141.0.7390.125,,,24-11-2025 22:52:45,24-11-2025 22:52:45,0.388s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:45,24-11-2025 22:52:47,2.017s,PASSED
+click(noOption),Chrome 141.0.7390.125,,,24-11-2025 22:52:47,24-11-2025 22:52:48,0.423s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:48,24-11-2025 22:52:50,2.005s,PASSED
+"pregnancyEndedLabel = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Date pregnancy ended?""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:50,24-11-2025 22:52:50,0.001s,PASSED
+"verifyElementNotPresent(pregnancyEndedLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:50,24-11-2025 22:52:50,0.256s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:52:50,24-11-2025 22:52:50,0.350s,PASSED
+"println(""✓Verified Date pregnancy ended question not visible for No option"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:50,24-11-2025 22:52:50,0.001s,PASSED
+click(pregnantLast3Months),Chrome 141.0.7390.125,,,24-11-2025 22:52:50,24-11-2025 22:52:51,0.422s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:51,24-11-2025 22:52:53,2.008s,PASSED
+"yesOption = TestObject().addProperty(""xpath"", EQUALS, ""//li[text()=""Yes""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:53,24-11-2025 22:52:53,0.001s,PASSED
+click(yesOption),Chrome 141.0.7390.125,,,24-11-2025 22:52:53,24-11-2025 22:52:53,0.444s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:52:53,24-11-2025 22:52:55,2.016s,PASSED
+"verifyElementPresent(pregnancyEndedLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:55,24-11-2025 22:52:55,0.254s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:52:55,24-11-2025 22:52:56,0.447s,PASSED
+"println(""✓Verified Date pregnancy ended question visible for Yes option"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:56,24-11-2025 22:52:56,0.001s,PASSED
+"pregnancyEndedField = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id="":r13:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:56,24-11-2025 22:52:56,0.001s,PASSED
+"waitForElementPresent(pregnancyEndedField, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:52:56,24-11-2025 22:52:56,0.257s,PASSED
+click(pregnancyEndedField),Chrome 141.0.7390.125,,,24-11-2025 22:52:56,24-11-2025 22:52:56,0.347s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:52:56,24-11-2025 22:52:57,1.008s,PASSED
+"sendKeys(pregnancyEndedField, ""12/12/1990"")",Chrome 141.0.7390.125,,,24-11-2025 22:52:57,24-11-2025 22:52:58,0.548s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:52:58,24-11-2025 22:53:02,4.005s,PASSED
+"dateErrorMsg = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Date must be within the last 3 months.""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:02,24-11-2025 22:53:02,0.001s,PASSED
+"verifyElementPresent(dateErrorMsg, 5)",Chrome 141.0.7390.125,,,24-11-2025 22:53:02,24-11-2025 22:53:02,0.244s,PASSED
+"println(""Date is not within 3 months"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:02,24-11-2025 22:53:02,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:53:02,24-11-2025 22:53:03,0.413s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:03,24-11-2025 22:53:07,4.008s,PASSED
+"sendKeys(pregnancyEndedField, Keys.chord(CONTROL, ""a""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:07,24-11-2025 22:53:07,0.347s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:53:07,24-11-2025 22:53:08,1.017s,PASSED
+"sendKeys(pregnancyEndedField, """")",Chrome 141.0.7390.125,,,24-11-2025 22:53:08,24-11-2025 22:53:08,0.312s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:53:08,24-11-2025 22:53:09,1.010s,PASSED
+click(pregnancyEndedField),Chrome 141.0.7390.125,,,24-11-2025 22:53:09,24-11-2025 22:53:10,0.320s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:53:10,24-11-2025 22:53:11,1.017s,PASSED
+"sendKeys(pregnancyEndedField, ""12/12/2027"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:11,24-11-2025 22:53:11,0.734s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:11,24-11-2025 22:53:15,4.007s,PASSED
+"futureDateError = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Date cannot be in the future.""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:15,24-11-2025 22:53:15,0.002s,PASSED
+"verifyElementPresent(futureDateError, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:53:15,24-11-2025 22:53:16,0.269s,PASSED
+"println(""Date selected is in the future."")",Chrome 141.0.7390.125,,,24-11-2025 22:53:16,24-11-2025 22:53:16,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:53:16,24-11-2025 22:53:16,0.416s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:16,24-11-2025 22:53:20,4.007s,PASSED
+"sendKeys(pregnancyEndedField, Keys.chord(CONTROL, ""a""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:20,24-11-2025 22:53:21,0.350s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:53:21,24-11-2025 22:53:22,1.018s,PASSED
+"sendKeys(pregnancyEndedField, """")",Chrome 141.0.7390.125,,,24-11-2025 22:53:22,24-11-2025 22:53:22,0.367s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:53:22,24-11-2025 22:53:23,1.016s,PASSED
+click(pregnancyEndedField),Chrome 141.0.7390.125,,,24-11-2025 22:53:23,24-11-2025 22:53:23,0.319s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:23,24-11-2025 22:53:27,4.014s,PASSED
+today = new java.util.Date(),Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.002s,PASSED
+calendar = Calendar.getInstance(),Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.002s,PASSED
+calendar.setTime(today),Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.002s,PASSED
+"calendar.add(MONTH, -3)",Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.001s,PASSED
+threeMonthsAgo = calendar.getTime(),Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.001s,PASSED
+"month = toString().padLeft(2, ""0"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.002s,PASSED
+"day = toString().padLeft(2, ""0"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.004s,PASSED
+year = year + 1900,Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.001s,PASSED
+dateString = $month/$day/$year,Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:27,0.000s,PASSED
+"sendKeys(pregnancyEndedField, dateString)",Chrome 141.0.7390.125,,,24-11-2025 22:53:27,24-11-2025 22:53:28,0.667s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:53:28,24-11-2025 22:53:30,2.007s,PASSED
+"verifyElementNotPresent(dateErrorMsg, 5)",Chrome 141.0.7390.125,,,24-11-2025 22:53:30,24-11-2025 22:53:30,0.238s,PASSED
+"println(""✓ No error for date 3 months ago: "" + dateString)",Chrome 141.0.7390.125,,,24-11-2025 22:53:30,24-11-2025 22:53:30,0.013s,PASSED
+"verifyElementNotPresent(dateErrorMsg, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:53:30,24-11-2025 22:53:30,0.257s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:53:30,24-11-2025 22:53:31,0.512s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:31,24-11-2025 22:53:32,0.887s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:32,24-11-2025 22:53:33,0.886s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:33,24-11-2025 22:53:34,0.981s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:34,24-11-2025 22:53:34,0.471s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state""), ""illinois"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:34,24-11-2025 22:53:36,1.323s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:36,24-11-2025 22:53:36,0.494s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip""), ""888888"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:36,24-11-2025 22:53:37,0.933s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:37,24-11-2025 22:53:37,0.011s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:37,24-11-2025 22:53:37,0.247s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:37,24-11-2025 22:53:38,0.408s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:38,24-11-2025 22:53:38,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:38,24-11-2025 22:53:38,0.281s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:38,24-11-2025 22:53:38,0.373s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:38,24-11-2025 22:53:38,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:38,24-11-2025 22:53:39,0.475s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:39,24-11-2025 22:53:39,0.410s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:39,24-11-2025 22:53:39,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:39,24-11-2025 22:53:39,0.268s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:39,24-11-2025 22:53:40,0.492s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:40,24-11-2025 22:53:40,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:40,24-11-2025 22:53:40,0.363s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:40,24-11-2025 22:53:41,0.410s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:41,24-11-2025 22:53:41,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:41,24-11-2025 22:53:41,0.230s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:41,24-11-2025 22:53:41,0.350s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:41,24-11-2025 22:53:41,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:41,24-11-2025 22:53:42,0.461s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:42,24-11-2025 22:53:42,0.394s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:42,24-11-2025 22:53:42,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:42,24-11-2025 22:53:42,0.253s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:42,24-11-2025 22:53:43,0.447s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:43,24-11-2025 22:53:43,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:43,24-11-2025 22:53:43,0.359s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:43,24-11-2025 22:53:44,0.412s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:44,24-11-2025 22:53:44,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:44,24-11-2025 22:53:44,0.276s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:44,24-11-2025 22:53:44,0.396s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:44,24-11-2025 22:53:44,0.020s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:44,24-11-2025 22:53:45,0.364s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:45,24-11-2025 22:53:45,0.406s,PASSED
+"noIncomeButton = TestObject().addProperty(""xpath"", EQUALS, ""//button[text()=""No Income Source""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:45,24-11-2025 22:53:45,0.002s,PASSED
+click(noIncomeButton),Chrome 141.0.7390.125,,,24-11-2025 22:53:45,24-11-2025 22:53:46,0.604s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:46,24-11-2025 22:53:46,0.008s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:53:46,24-11-2025 22:53:46,0.457s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:53:46,24-11-2025 22:53:47,0.378s,PASSED
+"noRadio = TestObject().addProperty(""xpath"", EQUALS, ""//label[contains(text(), ""Did you lose your job"")]//following::input[@value=""no""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:53:47,24-11-2025 22:53:47,0.000s,PASSED
+click(noRadio),Chrome 141.0.7390.125,,,24-11-2025 22:53:47,24-11-2025 22:53:47,0.493s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:47,24-11-2025 22:53:51,4.008s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:51,24-11-2025 22:53:52,0.539s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:52,24-11-2025 22:53:56,4.012s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 22:53:56,24-11-2025 22:53:56,0.557s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:53:56,24-11-2025 22:54:00,4.023s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:54:00,24-11-2025 22:54:04,4.017s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue_1""))",Chrome 141.0.7390.125,,,24-11-2025 22:54:04,24-11-2025 22:54:05,0.511s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:54:05,24-11-2025 22:54:09,4.008s,PASSED
+"click(findTestObject(""Add Patient Information/Page_MyCareCoverage/button_Submit (1)""))",Chrome 141.0.7390.125,,,24-11-2025 22:54:09,24-11-2025 22:54:09,0.505s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:54:09,24-11-2025 22:54:13,4.007s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Submitted Information""))",Chrome 141.0.7390.125,,,24-11-2025 22:54:13,24-11-2025 22:54:14,0.410s,PASSED
+"genderLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Gender:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.001s,PASSED
+"genderValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Female""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.001s,PASSED
+"verifyElementPresent(genderLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.264s,PASSED
+"verifyElementPresent(genderValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.264s,PASSED
+"println(""✓ Gender label and value verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.001s,PASSED
+"currentlyPregnantLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Currently Pregnant:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.001s,PASSED
+"currentlyPregnantValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""No""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.003s,PASSED
+"verifyElementPresent(currentlyPregnantLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:14,0.248s,PASSED
+"verifyElementPresent(currentlyPregnantValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:54:14,24-11-2025 22:54:15,0.252s,PASSED
+"println(""✓ Currently Pregnant: No verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:15,0.012s,PASSED
+"pregnantLast3MonthsLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Pregnant Last 3 Months:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:15,0.000s,PASSED
+"pregnantLast3MonthsValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Yes""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:15,0.003s,PASSED
+"verifyElementPresent(pregnantLast3MonthsLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:15,0.278s,PASSED
+"verifyElementPresent(pregnantLast3MonthsValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:15,0.238s,PASSED
+"println(""✓ Pregnant Last 3 Months: Yes verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:15,0.000s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:54:15,24-11-2025 22:54:16,0.970s,PASSED
+,,,,,,,
+Test Cases/Verify Fields/Verify that if Female is selcted for gender Are you currently pregnant is asked - Yes,Chrome 141.0.7390.125,,,24-11-2025 22:54:16,24-11-2025 22:56:34,2m - 17.859s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 22:54:17,24-11-2025 22:54:45,28.272s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 22:54:45,24-11-2025 22:54:48,3.587s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:48,24-11-2025 22:54:50,1.717s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:50,24-11-2025 22:54:51,0.978s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:51,24-11-2025 22:54:52,1.011s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 22:54:52,24-11-2025 22:54:52,0.004s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 22:54:52,24-11-2025 22:54:57,4.630s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:54:57,24-11-2025 22:55:01,4.016s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:01,24-11-2025 22:55:02,1.485s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:02,24-11-2025 22:55:04,1.574s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:04,24-11-2025 22:55:05,1.273s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:05,24-11-2025 22:55:06,0.367s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:06,24-11-2025 22:55:06,0.971s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:06,24-11-2025 22:55:07,0.694s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:07,24-11-2025 22:55:08,0.713s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:08,24-11-2025 22:55:09,0.641s,PASSED
+ssnField = new com.kms.katalon.core.testobject.TestObject(dynamicSSN),Chrome 141.0.7390.125,,,24-11-2025 22:55:09,24-11-2025 22:55:09,0.011s,PASSED
+"ssnField.addProperty(""xpath"", EQUALS, ""//input[contains(@name,'ssn-')]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:09,24-11-2025 22:55:09,0.002s,PASSED
+"setText(ssnField, ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:09,24-11-2025 22:55:10,1.406s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:55:10,24-11-2025 22:55:12,2.010s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:12,24-11-2025 22:55:12,0.412s,PASSED
+"click(findTestObject(""Object Repository/ssn/Page_MyCareCoverage/li_Female""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:12,24-11-2025 22:55:13,0.737s,PASSED
+"pregnantQuestion = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Are you currently pregnant?""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:13,24-11-2025 22:55:13,0.003s,PASSED
+"verifyElementPresent(pregnantQuestion, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:13,24-11-2025 22:55:14,0.461s,PASSED
+"println(""✓Verified Are you currently pregnant question visible for Female option"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:14,24-11-2025 22:55:14,0.002s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:55:14,24-11-2025 22:55:14,0.435s,PASSED
+"click(findTestObject(""ssn/Page_MyCareCoverage/div_Are you currently pregnant""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:14,24-11-2025 22:55:14,0.428s,PASSED
+"pregnantDropdown = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id=""currently_pregnant""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:14,24-11-2025 22:55:14,0.002s,PASSED
+"waitForElementPresent(pregnantDropdown, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:14,24-11-2025 22:55:15,0.468s,PASSED
+click(pregnantDropdown),Chrome 141.0.7390.125,,,24-11-2025 22:55:15,24-11-2025 22:55:15,0.422s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:55:15,24-11-2025 22:55:17,2.022s,PASSED
+"yesOption = TestObject().addProperty(""xpath"", EQUALS, ""//li[text()=""Yes""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:17,24-11-2025 22:55:17,0.003s,PASSED
+click(yesOption),Chrome 141.0.7390.125,,,24-11-2025 22:55:17,24-11-2025 22:55:18,0.493s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:55:18,24-11-2025 22:55:20,2.018s,PASSED
+"dueDateLabel = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Due Date""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.001s,PASSED
+"dueDateInput = TestObject().addProperty(""xpath"", EQUALS, ""//input[@placeholder=""MM/DD/YYYY"" and @id="":r11:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.001s,PASSED
+"verifyElementPresent(dueDateLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.247s,PASSED
+"verifyElementPresent(dueDateInput, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.263s,PASSED
+"println(""✓ Due Date field verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.001s,PASSED
+"childrenLabel = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Expected Number of Children""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.000s,PASSED
+"childrenInput = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id=""number_of_children""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:20,0.002s,PASSED
+"verifyElementPresent(childrenLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:20,24-11-2025 22:55:21,0.250s,PASSED
+"verifyElementPresent(childrenInput, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:21,24-11-2025 22:55:21,0.270s,PASSED
+"println(""✓ Expected Number of Children field verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:21,24-11-2025 22:55:21,0.000s,PASSED
+"dueDateField = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id="":r11:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:21,24-11-2025 22:55:21,0.000s,PASSED
+"waitForElementPresent(dueDateField, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:21,24-11-2025 22:55:21,0.267s,PASSED
+click(dueDateField),Chrome 141.0.7390.125,,,24-11-2025 22:55:21,24-11-2025 22:55:22,0.353s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:55:22,24-11-2025 22:55:23,1.006s,PASSED
+"sendKeys(dueDateField, ""12/12/1990"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:23,24-11-2025 22:55:23,0.571s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:55:23,24-11-2025 22:55:27,4.010s,PASSED
+"pastDateError = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Date cannot be in the past.""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:27,24-11-2025 22:55:27,0.000s,PASSED
+"verifyElementPresent(pastDateError, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:27,24-11-2025 22:55:27,0.258s,PASSED
+"println(""Date selected is from past"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:27,24-11-2025 22:55:27,0.000s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:55:27,24-11-2025 22:55:28,0.401s,PASSED
+"sendKeys(dueDateField, Keys.chord(CONTROL, ""a""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:28,24-11-2025 22:55:28,0.349s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:55:28,24-11-2025 22:55:29,1.014s,PASSED
+"sendKeys(dueDateField, """")",Chrome 141.0.7390.125,,,24-11-2025 22:55:29,24-11-2025 22:55:29,0.302s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:55:29,24-11-2025 22:55:30,1.005s,PASSED
+click(dueDateField),Chrome 141.0.7390.125,,,24-11-2025 22:55:30,24-11-2025 22:55:31,0.383s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:55:31,24-11-2025 22:55:32,1.014s,PASSED
+"sendKeys(dueDateField, ""12/12/2030"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:32,24-11-2025 22:55:33,0.742s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:55:33,24-11-2025 22:55:37,4.015s,PASSED
+"oneYearError = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Date must be within 1 year from today.""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:37,24-11-2025 22:55:37,0.001s,PASSED
+"verifyElementPresent(oneYearError, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:37,24-11-2025 22:55:37,0.250s,PASSED
+"println(""Date selected is not within 1 year from today"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:37,24-11-2025 22:55:37,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:55:37,24-11-2025 22:55:37,0.405s,PASSED
+"sendKeys(dueDateField, Keys.chord(CONTROL, ""a""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:37,24-11-2025 22:55:38,0.359s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:55:38,24-11-2025 22:55:39,1.016s,PASSED
+"sendKeys(dueDateField, """")",Chrome 141.0.7390.125,,,24-11-2025 22:55:39,24-11-2025 22:55:39,0.306s,PASSED
+delay(1),Chrome 141.0.7390.125,,,24-11-2025 22:55:39,24-11-2025 22:55:40,1.020s,PASSED
+click(dueDateField),Chrome 141.0.7390.125,,,24-11-2025 22:55:40,24-11-2025 22:55:40,0.361s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:55:40,24-11-2025 22:55:44,4.017s,PASSED
+today = new java.util.Date(),Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.001s,PASSED
+calendar = Calendar.getInstance(),Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.001s,PASSED
+calendar.setTime(today),Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.000s,PASSED
+"calendar.add(MONTH, 11)",Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.000s,PASSED
+threeMonthsAgo = calendar.getTime(),Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.001s,PASSED
+"month = toString().padLeft(2, ""0"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.001s,PASSED
+"day = toString().padLeft(2, ""0"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.001s,PASSED
+year = year + 1900,Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.000s,PASSED
+dateString = $month/$day/$year,Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:44,0.001s,PASSED
+"sendKeys(dueDateField, dateString)",Chrome 141.0.7390.125,,,24-11-2025 22:55:44,24-11-2025 22:55:45,0.672s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:55:45,24-11-2025 22:55:47,2.013s,PASSED
+"verifyElementNotPresent(pastDateError, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:47,24-11-2025 22:55:47,0.288s,PASSED
+"verifyElementNotPresent(oneYearError, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:55:47,24-11-2025 22:55:48,0.236s,PASSED
+"println(""Date selected is Vaild"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:48,24-11-2025 22:55:48,0.000s,PASSED
+"childrenField = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id=""number_of_children""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:48,24-11-2025 22:55:48,0.001s,PASSED
+"setText(childrenField, ""2"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:48,24-11-2025 22:55:48,0.775s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 22:55:48,24-11-2025 22:55:50,2.009s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:55:50,24-11-2025 22:55:51,0.429s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:51,24-11-2025 22:55:52,0.871s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:52,24-11-2025 22:55:52,0.849s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:52,24-11-2025 22:55:53,0.977s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:53,24-11-2025 22:55:54,0.477s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state""), ""illinois"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:54,24-11-2025 22:55:55,1.188s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:55,24-11-2025 22:55:56,0.389s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip""), ""888888"")",Chrome 141.0.7390.125,,,24-11-2025 22:55:56,24-11-2025 22:55:56,0.966s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:56,24-11-2025 22:55:57,0.013s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:55:57,24-11-2025 22:55:57,0.259s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:55:57,24-11-2025 22:55:57,0.396s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:57,24-11-2025 22:55:57,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:55:57,24-11-2025 22:55:57,0.250s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:55:57,24-11-2025 22:55:58,0.417s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:58,24-11-2025 22:55:58,0.009s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:55:58,24-11-2025 22:55:58,0.458s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:55:58,24-11-2025 22:55:59,0.356s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:59,24-11-2025 22:55:59,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:55:59,24-11-2025 22:55:59,0.272s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:55:59,24-11-2025 22:55:59,0.389s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated""))",Chrome 141.0.7390.125,,,24-11-2025 22:55:59,24-11-2025 22:55:59,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:55:59,24-11-2025 22:56:00,0.474s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:00,24-11-2025 22:56:00,0.362s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:00,24-11-2025 22:56:00,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:00,24-11-2025 22:56:00,0.250s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:00,24-11-2025 22:56:01,0.387s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:01,24-11-2025 22:56:01,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:01,24-11-2025 22:56:01,0.431s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:01,24-11-2025 22:56:02,0.342s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:02,24-11-2025 22:56:02,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:02,24-11-2025 22:56:02,0.265s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:02,24-11-2025 22:56:02,0.365s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:02,24-11-2025 22:56:02,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:02,24-11-2025 22:56:03,0.459s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:03,24-11-2025 22:56:03,0.380s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:03,24-11-2025 22:56:03,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:03,24-11-2025 22:56:03,0.274s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:03,24-11-2025 22:56:04,0.380s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:04,24-11-2025 22:56:04,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:04,24-11-2025 22:56:04,0.492s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:04,24-11-2025 22:56:05,0.298s,PASSED
+"noIncomeButton = TestObject().addProperty(""xpath"", EQUALS, ""//button[text()=""No Income Source""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:05,24-11-2025 22:56:05,0.001s,PASSED
+click(noIncomeButton),Chrome 141.0.7390.125,,,24-11-2025 22:56:05,24-11-2025 22:56:05,0.480s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:05,24-11-2025 22:56:05,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 22:56:05,24-11-2025 22:56:05,0.455s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 22:56:05,24-11-2025 22:56:06,0.303s,PASSED
+"noRadio = TestObject().addProperty(""xpath"", EQUALS, ""//label[contains(text(), ""Did you lose your job"")]//following::input[@value=""no""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:06,24-11-2025 22:56:06,0.001s,PASSED
+click(noRadio),Chrome 141.0.7390.125,,,24-11-2025 22:56:06,24-11-2025 22:56:06,0.408s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:56:06,24-11-2025 22:56:10,4.012s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:10,24-11-2025 22:56:11,0.477s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:56:11,24-11-2025 22:56:15,4.020s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:15,24-11-2025 22:56:15,0.489s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:56:15,24-11-2025 22:56:19,4.015s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:56:19,24-11-2025 22:56:23,4.009s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue_1""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:23,24-11-2025 22:56:24,0.385s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:56:24,24-11-2025 22:56:28,4.005s,PASSED
+"click(findTestObject(""Add Patient Information/Page_MyCareCoverage/button_Submit (1)""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:28,24-11-2025 22:56:28,0.386s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 22:56:28,24-11-2025 22:56:32,4.011s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Submitted Information""))",Chrome 141.0.7390.125,,,24-11-2025 22:56:32,24-11-2025 22:56:32,0.351s,PASSED
+"currentlyPregnantLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Currently Pregnant:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:32,24-11-2025 22:56:32,0.001s,PASSED
+"currentlyPregnantValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Yes""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:32,24-11-2025 22:56:32,0.001s,PASSED
+"verifyElementPresent(currentlyPregnantLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:56:32,24-11-2025 22:56:33,0.236s,PASSED
+"verifyElementPresent(currentlyPregnantValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.238s,PASSED
+"println(""✓ Currently Pregnant: Yes verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.001s,PASSED
+"numberOfChildrenLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""Number of Children:""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.001s,PASSED
+"numberOfChildrenValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""2""]"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.001s,PASSED
+"verifyElementPresent(numberOfChildrenLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.260s,PASSED
+"verifyElementPresent(numberOfChildrenValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.253s,PASSED
+"println(""✓ Number of Children: 2 verified"")",Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:33,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 22:56:33,24-11-2025 22:56:34,0.761s,PASSED
+,,,,,,,
+Test Cases/Verify Fields/Verify that if No is selected for the question Are you a US Citizen no SSN is required and Entry Date is required,Chrome 141.0.7390.125,,,24-11-2025 23:00:04,24-11-2025 23:01:13,1m - 8.918s,FAILED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 23:00:04,24-11-2025 23:00:31,27.494s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 23:00:31,24-11-2025 23:00:35,3.542s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:35,24-11-2025 23:00:36,1.382s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:36,24-11-2025 23:00:37,0.756s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:37,24-11-2025 23:00:38,0.863s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:38,24-11-2025 23:00:38,0.003s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 23:00:38,24-11-2025 23:00:42,3.935s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:00:42,24-11-2025 23:00:46,4.014s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:46,24-11-2025 23:00:47,1.048s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:47,24-11-2025 23:00:48,1.189s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:48,24-11-2025 23:00:49,0.867s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 23:00:49,24-11-2025 23:00:49,0.348s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:49,24-11-2025 23:00:50,0.848s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 23:00:50,24-11-2025 23:00:51,0.568s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_No""))",Chrome 141.0.7390.125,,,24-11-2025 23:00:51,24-11-2025 23:00:51,0.586s,PASSED
+"ssnLabel = TestObject().addProperty(""xpath"", EQUALS, ""//label[text()=""Social Security Number""]"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:51,24-11-2025 23:00:51,0.000s,PASSED
+"verifyElementNotPresent(ssnLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 23:00:51,24-11-2025 23:00:52,0.488s,PASSED
+"println(""SSN field is not visible"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:52,24-11-2025 23:00:52,0.000s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 23:00:52,24-11-2025 23:00:52,0.478s,PASSED
+"dateField = TestObject().addProperty(""xpath"", EQUALS, ""//input[@id="":r1j:""]"")",Chrome 141.0.7390.125,,,24-11-2025 23:00:52,24-11-2025 23:00:52,0.000s,PASSED
+"waitForElementPresent(dateField, 10)",Chrome 141.0.7390.125,,,24-11-2025 23:00:52,24-11-2025 23:01:03,10.258s,WARNING
+click(dateField),Chrome 141.0.7390.125,,,24-11-2025 23:01:03,24-11-2025 23:01:13,10.222s,FAILED
+,,,,,,,
+Test Cases/Verify Fields/Verify the email field validations are working,Chrome 141.0.7390.125,,,24-11-2025 23:01:13,24-11-2025 23:02:53,1m - 40.082s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 23:01:13,24-11-2025 23:01:40,27.490s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 23:01:40,24-11-2025 23:01:44,3.492s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:44,24-11-2025 23:01:46,1.614s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:46,24-11-2025 23:01:47,0.960s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:47,24-11-2025 23:01:47,0.866s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:47,24-11-2025 23:01:47,0.003s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 23:01:47,24-11-2025 23:01:52,4.176s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:01:52,24-11-2025 23:01:56,4.011s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:56,24-11-2025 23:01:57,1.296s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.testgmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:57,24-11-2025 23:01:58,1.330s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 23:01:58,24-11-2025 23:01:59,1.062s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 23:01:59,24-11-2025 23:02:00,0.375s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:00,24-11-2025 23:02:01,0.954s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:01,24-11-2025 23:02:01,0.653s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:01,24-11-2025 23:02:02,0.605s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:02,24-11-2025 23:02:03,0.642s,PASSED
+ssnField = new com.kms.katalon.core.testobject.TestObject(dynamicSSN),Chrome 141.0.7390.125,,,24-11-2025 23:02:03,24-11-2025 23:02:03,0.000s,PASSED
+"ssnField.addProperty(""xpath"", EQUALS, ""//input[contains(@name,'ssn-')]"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:03,24-11-2025 23:02:03,0.000s,PASSED
+"setText(ssnField, ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:03,24-11-2025 23:02:04,1.261s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:04,24-11-2025 23:02:04,0.524s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Male""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:04,24-11-2025 23:02:05,0.613s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:05,24-11-2025 23:02:06,0.868s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:06,24-11-2025 23:02:07,0.832s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:07,24-11-2025 23:02:07,0.862s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:07,24-11-2025 23:02:08,0.409s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state""), ""illinois"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:08,24-11-2025 23:02:09,1.163s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:09,24-11-2025 23:02:09,0.401s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip""), ""88888"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:09,24-11-2025 23:02:10,0.867s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:10,24-11-2025 23:02:10,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:10,24-11-2025 23:02:11,0.271s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:11,24-11-2025 23:02:11,0.321s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:11,24-11-2025 23:02:11,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:11,24-11-2025 23:02:11,0.264s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:11,24-11-2025 23:02:12,0.387s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:12,24-11-2025 23:02:12,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:12,24-11-2025 23:02:12,0.465s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:12,24-11-2025 23:02:12,0.332s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:12,24-11-2025 23:02:12,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:12,24-11-2025 23:02:13,0.257s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:13,24-11-2025 23:02:13,0.350s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:13,24-11-2025 23:02:13,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:13,24-11-2025 23:02:13,0.462s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:13,24-11-2025 23:02:14,0.362s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:14,24-11-2025 23:02:14,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:14,24-11-2025 23:02:14,0.255s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:14,24-11-2025 23:02:14,0.381s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:14,24-11-2025 23:02:14,0.008s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:14,24-11-2025 23:02:15,0.375s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:15,24-11-2025 23:02:15,0.366s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:15,24-11-2025 23:02:15,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:15,24-11-2025 23:02:16,0.266s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:16,24-11-2025 23:02:16,0.377s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:16,24-11-2025 23:02:16,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:16,24-11-2025 23:02:16,0.465s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:16,24-11-2025 23:02:17,0.322s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:17,24-11-2025 23:02:17,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:17,24-11-2025 23:02:17,0.246s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:17,24-11-2025 23:02:17,0.362s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:17,24-11-2025 23:02:17,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:17,24-11-2025 23:02:18,0.466s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:18,24-11-2025 23:02:18,0.330s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_No Income Source""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:18,24-11-2025 23:02:18,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:18,24-11-2025 23:02:18,0.277s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:18,24-11-2025 23:02:19,0.483s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:19,24-11-2025 23:02:19,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:19,24-11-2025 23:02:19,0.471s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:19,24-11-2025 23:02:20,0.336s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/radio_No_rv""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:20,24-11-2025 23:02:20,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:02:20,24-11-2025 23:02:20,0.250s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:02:20,24-11-2025 23:02:20,0.358s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:20,24-11-2025 23:02:21,0.640s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:02:21,24-11-2025 23:02:25,4.015s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:25,24-11-2025 23:02:25,0.435s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:02:25,24-11-2025 23:02:29,4.010s,PASSED
+emailField = new com.kms.katalon.core.testobject.TestObject(emailField),Chrome 141.0.7390.125,,,24-11-2025 23:02:29,24-11-2025 23:02:29,0.001s,PASSED
+"emailField.addProperty(""xpath"", EQUALS, ""//input[@id='email']"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:29,24-11-2025 23:02:29,0.000s,PASSED
+emailError = new com.kms.katalon.core.testobject.TestObject(emailError),Chrome 141.0.7390.125,,,24-11-2025 23:02:29,24-11-2025 23:02:29,0.001s,PASSED
+"emailError.addProperty(""xpath"", EQUALS, ""//p[contains(text(),'Please provide a valid email address')]"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:29,24-11-2025 23:02:29,0.000s,PASSED
+click(emailField),Chrome 141.0.7390.125,,,24-11-2025 23:02:29,24-11-2025 23:02:30,0.369s,PASSED
+"sendKeys(emailField, Keys.chord(CONTROL, ""a"", DELETE))",Chrome 141.0.7390.125,,,24-11-2025 23:02:30,24-11-2025 23:02:30,0.618s,PASSED
+"setText(emailField, ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:30,24-11-2025 23:02:32,1.797s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:32,24-11-2025 23:02:33,0.657s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:33,24-11-2025 23:02:33,0.594s,PASSED
+"isErrorVisible = waitForElementVisible(emailError, 5, OPTIONAL)",Chrome 141.0.7390.125,,,24-11-2025 23:02:33,24-11-2025 23:02:39,5.117s,WARNING
+if (isErrorVisible),Chrome 141.0.7390.125,,,24-11-2025 23:02:39,24-11-2025 23:02:39,0.001s,PASSED
+else,Chrome 141.0.7390.125,,,24-11-2025 23:02:39,24-11-2025 23:02:39,0.002s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:02:39,24-11-2025 23:02:43,4.009s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue_1""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:43,24-11-2025 23:02:43,0.444s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:02:43,24-11-2025 23:02:47,4.017s,PASSED
+"click(findTestObject(""Add Patient Information/Page_MyCareCoverage/button_Submit (1)""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:47,24-11-2025 23:02:47,0.420s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:02:47,24-11-2025 23:02:51,4.012s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Submitted Information""))",Chrome 141.0.7390.125,,,24-11-2025 23:02:51,24-11-2025 23:02:52,0.364s,PASSED
+emailValue = new com.kms.katalon.core.testobject.TestObject(dynamicEmailValue),Chrome 141.0.7390.125,,,24-11-2025 23:02:52,24-11-2025 23:02:52,0.001s,PASSED
+"emailValue.addProperty(""xpath"", EQUALS, ""//p[contains(text(),'Email:')]/following-sibling::p"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:52,24-11-2025 23:02:52,0.000s,PASSED
+"verifyElementText(emailValue, ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 23:02:52,24-11-2025 23:02:52,0.286s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 23:02:52,24-11-2025 23:02:53,0.851s,PASSED
+,,,,,,,
+Test Cases/Verify Fields/Verify the SSN to 9 digits,Chrome 141.0.7390.125,,,24-11-2025 23:02:53,24-11-2025 23:04:28,1m - 34.772s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 23:02:53,24-11-2025 23:03:20,27.228s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:20,24-11-2025 23:03:24,3.551s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:24,24-11-2025 23:03:25,1.448s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:25,24-11-2025 23:03:26,0.877s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:26,24-11-2025 23:03:27,0.866s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:27,24-11-2025 23:03:27,0.004s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 23:03:27,24-11-2025 23:03:31,4.185s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:03:31,24-11-2025 23:03:35,4.007s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:35,24-11-2025 23:03:36,1.146s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:36,24-11-2025 23:03:38,1.208s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:38,24-11-2025 23:03:39,0.923s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:39,24-11-2025 23:03:39,0.347s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:39,24-11-2025 23:03:40,0.894s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:40,24-11-2025 23:03:40,0.567s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:40,24-11-2025 23:03:41,0.588s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:41,24-11-2025 23:03:42,0.585s,PASSED
+ssnField = new com.kms.katalon.core.testobject.TestObject(dynamicSSN),Chrome 141.0.7390.125,,,24-11-2025 23:03:42,24-11-2025 23:03:42,0.004s,PASSED
+"ssnField.addProperty(""xpath"", EQUALS, ""//input[contains(@name,'ssn-')]"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:42,24-11-2025 23:03:42,0.000s,PASSED
+"setText(ssnField, ""888-88-888"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:42,24-11-2025 23:03:43,1.036s,PASSED
+"ssnHelperTextError = TestObject().addProperty(""xpath"", EQUALS, ""//p[contains(@class, ""Mui-error"") and text()=""SSN is only required for US Citizens.""]"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:43,24-11-2025 23:03:43,0.002s,PASSED
+"verifyElementPresent(ssnHelperTextError, 5)",Chrome 141.0.7390.125,,,24-11-2025 23:03:43,24-11-2025 23:03:43,0.250s,PASSED
+"println(""✓ SSN helper text displayed in RED for 8 digits (invalid)"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:43,24-11-2025 23:03:43,0.000s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 23:03:43,24-11-2025 23:03:44,1.271s,PASSED
+"setText(ssnField, ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:44,24-11-2025 23:03:45,0.735s,PASSED
+delay(2),Chrome 141.0.7390.125,,,24-11-2025 23:03:45,24-11-2025 23:03:47,2.010s,PASSED
+"ssnHelperTextNormal = TestObject().addProperty(""xpath"", EQUALS, ""//p[not(contains(@class, ""Mui-error"")) and text()=""SSN is only required for US Citizens.""]"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:47,24-11-2025 23:03:47,0.002s,PASSED
+"verifyElementPresent(ssnHelperTextNormal, 5)",Chrome 141.0.7390.125,,,24-11-2025 23:03:47,24-11-2025 23:03:47,0.242s,PASSED
+"println(""✓ SSN helper text displayed in GREY for 9 digits (valid)"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:47,24-11-2025 23:03:47,0.000s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 23:03:47,24-11-2025 23:03:48,0.881s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:48,24-11-2025 23:03:48,0.364s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Male""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:48,24-11-2025 23:03:49,0.612s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:49,24-11-2025 23:03:50,0.849s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:50,24-11-2025 23:03:51,0.889s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:51,24-11-2025 23:03:52,0.896s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:52,24-11-2025 23:03:52,0.488s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state""), ""illinois"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:52,24-11-2025 23:03:53,1.048s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:53,24-11-2025 23:03:53,0.370s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip""), ""888888"")",Chrome 141.0.7390.125,,,24-11-2025 23:03:53,24-11-2025 23:03:54,0.853s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:54,24-11-2025 23:03:54,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:54,24-11-2025 23:03:55,0.256s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:55,24-11-2025 23:03:55,0.357s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:55,24-11-2025 23:03:55,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:55,24-11-2025 23:03:55,0.269s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:55,24-11-2025 23:03:56,0.371s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:56,24-11-2025 23:03:56,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:56,24-11-2025 23:03:56,0.453s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:56,24-11-2025 23:03:56,0.321s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:56,24-11-2025 23:03:56,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:56,24-11-2025 23:03:57,0.270s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:57,24-11-2025 23:03:57,0.363s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:57,24-11-2025 23:03:57,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:57,24-11-2025 23:03:57,0.481s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:57,24-11-2025 23:03:58,0.370s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:58,24-11-2025 23:03:58,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:58,24-11-2025 23:03:58,0.249s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:58,24-11-2025 23:03:58,0.365s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:58,24-11-2025 23:03:58,0.007s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:58,24-11-2025 23:03:59,0.452s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:03:59,24-11-2025 23:03:59,0.354s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp""))",Chrome 141.0.7390.125,,,24-11-2025 23:03:59,24-11-2025 23:03:59,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:03:59,24-11-2025 23:04:00,0.289s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:00,24-11-2025 23:04:00,0.389s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:00,24-11-2025 23:04:00,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:04:00,24-11-2025 23:04:00,0.491s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:00,24-11-2025 23:04:01,0.341s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:01,24-11-2025 23:04:01,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:04:01,24-11-2025 23:04:01,0.259s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:01,24-11-2025 23:04:01,0.345s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:01,24-11-2025 23:04:01,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:04:01,24-11-2025 23:04:02,0.492s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:02,24-11-2025 23:04:02,0.309s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_No Income Source""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:02,24-11-2025 23:04:02,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:04:02,24-11-2025 23:04:02,0.275s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:02,24-11-2025 23:04:03,0.484s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:03,24-11-2025 23:04:03,0.010s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:04:03,24-11-2025 23:04:03,0.481s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:03,24-11-2025 23:04:04,0.329s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/radio_No_rv""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:04,24-11-2025 23:04:04,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:04:04,24-11-2025 23:04:04,0.250s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:04:04,24-11-2025 23:04:04,0.372s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:04,24-11-2025 23:04:05,0.633s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:04:05,24-11-2025 23:04:09,4.011s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:09,24-11-2025 23:04:09,0.377s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:04:09,24-11-2025 23:04:13,4.008s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:04:13,24-11-2025 23:04:17,4.014s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue_1""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:17,24-11-2025 23:04:18,0.397s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:04:18,24-11-2025 23:04:22,4.004s,PASSED
+"click(findTestObject(""Add Patient Information/Page_MyCareCoverage/button_Submit (1)""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:22,24-11-2025 23:04:22,0.397s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:04:22,24-11-2025 23:04:26,4.018s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Submitted Information""))",Chrome 141.0.7390.125,,,24-11-2025 23:04:26,24-11-2025 23:04:27,0.340s,PASSED
+"ssnLabel = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""SSN:""]"")",Chrome 141.0.7390.125,,,24-11-2025 23:04:27,24-11-2025 23:04:27,0.001s,PASSED
+"ssnValue = TestObject().addProperty(""xpath"", EQUALS, ""//p[text()=""888888888""]"")",Chrome 141.0.7390.125,,,24-11-2025 23:04:27,24-11-2025 23:04:27,0.000s,PASSED
+"verifyElementPresent(ssnLabel, 10)",Chrome 141.0.7390.125,,,24-11-2025 23:04:27,24-11-2025 23:04:27,0.244s,PASSED
+"verifyElementPresent(ssnValue, 10)",Chrome 141.0.7390.125,,,24-11-2025 23:04:27,24-11-2025 23:04:27,0.258s,PASSED
+"println(""✓ SSN label and value verified"")",Chrome 141.0.7390.125,,,24-11-2025 23:04:27,24-11-2025 23:04:27,0.001s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 23:04:27,24-11-2025 23:04:28,0.607s,PASSED
+,,,,,,,
+Test Cases/Verify Fields/Verify the zip code is limited to 5 digits,Chrome 141.0.7390.125,,,24-11-2025 23:05:58,24-11-2025 23:07:28,1m - 29.483s,PASSED
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,24-11-2025 23:05:58,24-11-2025 23:06:26,27.180s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:26,24-11-2025 23:06:29,3.631s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first""), ""Tester"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:29,24-11-2025 23:06:31,1.588s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:31,24-11-2025 23:06:32,0.851s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last""), ""testre"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:32,24-11-2025 23:06:33,0.890s,PASSED
+"inputField = findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:33,24-11-2025 23:06:33,0.000s,PASSED
+com.utilities.Helper.fillTheDateField(inputField),Chrome 141.0.7390.125,,,24-11-2025 23:06:33,24-11-2025 23:06:37,4.166s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:06:37,24-11-2025 23:06:41,4.018s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579""), ""(999) 999-9999"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:41,24-11-2025 23:06:42,1.096s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email""), ""Test.test@gmail.com"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:42,24-11-2025 23:06:43,1.090s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record""), ""2276387123"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:43,24-11-2025 23:06:44,0.882s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:44,24-11-2025 23:06:44,0.372s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb""), ""09/09/2025"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:44,24-11-2025 23:06:45,0.925s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:45,24-11-2025 23:06:46,0.606s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:46,24-11-2025 23:06:46,0.631s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:46,24-11-2025 23:06:47,0.563s,PASSED
+ssnField = new com.kms.katalon.core.testobject.TestObject(dynamicSSN),Chrome 141.0.7390.125,,,24-11-2025 23:06:47,24-11-2025 23:06:47,0.001s,PASSED
+"ssnField.addProperty(""xpath"", EQUALS, ""//input[contains(@name,'ssn-')]"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:47,24-11-2025 23:06:47,0.001s,PASSED
+"setText(ssnField, ""888-88-8888"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:47,24-11-2025 23:06:48,1.103s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:48,24-11-2025 23:06:48,0.379s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Male""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:48,24-11-2025 23:06:49,0.574s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:49,24-11-2025 23:06:50,0.794s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2""), ""test"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:50,24-11-2025 23:06:51,0.860s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city""), ""mumbai"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:51,24-11-2025 23:06:52,0.870s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:52,24-11-2025 23:06:52,0.474s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state""), ""illinois"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:52,24-11-2025 23:06:53,1.058s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:53,24-11-2025 23:06:53,0.371s,PASSED
+"setText(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip""), ""888888"")",Chrome 141.0.7390.125,,,24-11-2025 23:06:53,24-11-2025 23:06:54,0.832s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:54,24-11-2025 23:06:54,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:54,24-11-2025 23:06:55,0.371s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:55,24-11-2025 23:06:55,0.361s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:55,24-11-2025 23:06:55,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:55,24-11-2025 23:06:55,0.263s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:55,24-11-2025 23:06:56,0.352s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:56,24-11-2025 23:06:56,0.006s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:56,24-11-2025 23:06:56,0.474s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:56,24-11-2025 23:06:56,0.319s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:56,24-11-2025 23:06:56,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:56,24-11-2025 23:06:57,0.268s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:57,24-11-2025 23:06:57,0.379s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:57,24-11-2025 23:06:57,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:57,24-11-2025 23:06:58,0.453s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:58,24-11-2025 23:06:58,0.356s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:58,24-11-2025 23:06:58,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:58,24-11-2025 23:06:58,0.261s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:58,24-11-2025 23:06:58,0.363s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:58,24-11-2025 23:06:58,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:58,24-11-2025 23:06:59,0.495s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:06:59,24-11-2025 23:06:59,0.355s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp""))",Chrome 141.0.7390.125,,,24-11-2025 23:06:59,24-11-2025 23:06:59,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:06:59,24-11-2025 23:07:00,0.264s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:00,24-11-2025 23:07:00,0.374s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:00,24-11-2025 23:07:00,0.003s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:07:00,24-11-2025 23:07:00,0.467s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:00,24-11-2025 23:07:01,0.355s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:01,24-11-2025 23:07:01,0.004s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:07:01,24-11-2025 23:07:01,0.273s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:01,24-11-2025 23:07:01,0.364s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:01,24-11-2025 23:07:01,0.005s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:07:01,24-11-2025 23:07:02,0.495s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:02,24-11-2025 23:07:02,0.341s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_No Income Source""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:02,24-11-2025 23:07:02,0.000s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:07:02,24-11-2025 23:07:03,0.271s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:03,24-11-2025 23:07:03,0.446s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:03,24-11-2025 23:07:03,0.012s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:07:03,24-11-2025 23:07:03,0.465s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:03,24-11-2025 23:07:04,0.344s,PASSED
+"scrollAndClick(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/radio_No_rv""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:04,24-11-2025 23:07:04,0.002s,PASSED
+"scrollToElement(to, timeout)",Chrome 141.0.7390.125,,,24-11-2025 23:07:04,24-11-2025 23:07:04,0.265s,PASSED
+click(to),Chrome 141.0.7390.125,,,24-11-2025 23:07:04,24-11-2025 23:07:04,0.379s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:04,24-11-2025 23:07:05,0.625s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:07:05,24-11-2025 23:07:09,4.013s,PASSED
+"click(findTestObject(""MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:09,24-11-2025 23:07:10,0.385s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:07:10,24-11-2025 23:07:14,4.015s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:07:14,24-11-2025 23:07:18,4.016s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue_1""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:18,24-11-2025 23:07:18,0.410s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:07:18,24-11-2025 23:07:22,4.006s,PASSED
+"click(findTestObject(""Add Patient Information/Page_MyCareCoverage/button_Submit (1)""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:22,24-11-2025 23:07:22,0.415s,PASSED
+delay(4),Chrome 141.0.7390.125,,,24-11-2025 23:07:22,24-11-2025 23:07:26,4.013s,PASSED
+"click(findTestObject(""Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Submitted Information""))",Chrome 141.0.7390.125,,,24-11-2025 23:07:26,24-11-2025 23:07:27,0.353s,PASSED
+zipDisplayedObj = new com.kms.katalon.core.testobject.TestObject(zipDisplayedObj),Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.001s,PASSED
+"zipDisplayedObj.addProperty(""xpath"", EQUALS, ""//p[text()='Zip:']/following-sibling::p"")",Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.000s,PASSED
+"waitForElementVisible(zipDisplayedObj, 10)",Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.265s,PASSED
+zipOnForm = getText(zipDisplayedObj),Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.283s,PASSED
+"println(""ZIP displayed: "" + zipOnForm)",Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.000s,PASSED
+"verifyMatch(zipOnForm, ""\d{5}"", true)",Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.002s,PASSED
+"verifyEqual(zipOnForm, ""88888"")",Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:27,0.014s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,24-11-2025 23:07:27,24-11-2025 23:07:28,0.582s,PASSED

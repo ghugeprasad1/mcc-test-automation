@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Add Patient Information with No income - Did you lose your job in the last 6 months - No</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>48f34aa0-065b-44eb-8b14-63d02ab36931</testCaseGuid>
+</TestCaseEntity>

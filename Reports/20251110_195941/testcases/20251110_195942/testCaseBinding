@@ -1,0 +1,18 @@
+{"testCaseName":"Test Cases/Verify All menu link","testCaseId":"Test Cases/Verify All menu link","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify Add Patient Information","testCaseId":"Test Cases/Verify Add Patient Information","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifybyfilename","testCaseId":"Test Cases/verifybyfilename","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifycampaigenname","testCaseId":"Test Cases/verifycampaigenname","iterationVariableName":""}
+{"testCaseName":"Test Cases/verifymale","testCaseId":"Test Cases/verifymale","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Batch ID","testCaseId":"Test Cases/Verify the Import Export File By Batch ID","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Campaign Name","testCaseId":"Test Cases/Verify the Import Export File By Campaign Name","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Failed Records","testCaseId":"Test Cases/Verify the Import Export File By Failed Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By File Name","testCaseId":"Test Cases/Verify the Import Export File By File Name","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Status","testCaseId":"Test Cases/Verify the Import Export File By Status","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Success Records","testCaseId":"Test Cases/Verify the Import Export File By Success Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the Import Export File By Total Records","testCaseId":"Test Cases/Verify the Import Export File By Total Records","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the zip code is limited to 5 digits","testCaseId":"Test Cases/Verify the zip code is limited to 5 digits","iterationVariableName":""}
+{"testCaseName":"Test Cases/Verify the email field validations are working","testCaseId":"Test Cases/Verify the email field validations are working","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Auto","testCaseId":"Test Cases/AccidentTestCase_Yes_Auto","iterationVariableName":""}
+{"testCaseName":"Test Cases/MCC PA Portal Add Landing Page","testCaseId":"Test Cases/MCC PA Portal Add Landing Page","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Other","testCaseId":"Test Cases/AccidentTestCase_Yes_Other","iterationVariableName":""}
+{"testCaseName":"Test Cases/AccidentTestCase_Yes_Work_Related","testCaseId":"Test Cases/AccidentTestCase_Yes_Work_Related","iterationVariableName":""}

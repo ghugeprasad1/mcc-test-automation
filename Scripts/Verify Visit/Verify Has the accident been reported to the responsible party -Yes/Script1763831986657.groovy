@@ -1,0 +1,234 @@
+import static com.kms.katalon.core.checkpoint.CheckpointFactory.findCheckpoint
+import static com.kms.katalon.core.testcase.TestCaseFactory.findTestCase
+import static com.kms.katalon.core.testdata.TestDataFactory.findTestData
+import static com.kms.katalon.core.testobject.ObjectRepository.findTestObject
+import static com.kms.katalon.core.testobject.ObjectRepository.findWindowsObject
+import com.kms.katalon.core.checkpoint.Checkpoint as Checkpoint
+import com.kms.katalon.core.cucumber.keyword.CucumberBuiltinKeywords as CucumberKW
+import com.kms.katalon.core.mobile.keyword.MobileBuiltInKeywords as Mobile
+import com.kms.katalon.core.model.FailureHandling as FailureHandling
+import com.kms.katalon.core.testcase.TestCase as TestCase
+import com.kms.katalon.core.testdata.TestData as TestData
+import com.kms.katalon.core.testng.keyword.TestNGBuiltinKeywords as TestNGKW
+import com.kms.katalon.core.testobject.TestObject as TestObject
+import com.kms.katalon.core.webservice.keyword.WSBuiltInKeywords as WS
+import com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords as WebUI
+import com.kms.katalon.core.windows.keyword.WindowsBuiltinKeywords as Windows
+import internal.GlobalVariable as GlobalVariable
+import org.openqa.selenium.Keys as Keys
+import com.kms.katalon.core.testobject.ConditionType as ConditionType
+
+WebUI.callTestCase(findTestCase('Login MCC'), [:], FailureHandling.STOP_ON_FAILURE)
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Add Patient'))
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_First Name_first'), 'Tester')
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Middle Name_middle'), 'testre')
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Username_last'), 'testre')
+
+//TestObject inputField = WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Date of Birth'))
+//WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8'), '09/08/1990')
+TestObject inputField = findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Date of Birth_r8')
+
+CustomKeywords.'com.utilities.Helper.fillTheDateField'(inputField)
+
+WebUI.delay(4)
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Mobile Number_IMaskInput-Wed Sep 24 2_b2f579'), 
+    '(999) 999-9999')
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Email_email'), 'Test.test@gmail.com')
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Hospital Account Record_hospital_acc_record'), 
+    '2276387123')
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Admittance Date'))
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Admittance Date_rb'), '09/09/2025')
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Are you a citizen of the USA'))
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Yes'))
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Social Security Number'))
+
+TestObject ssnField = new TestObject("dynamicSSN")
+ssnField.addProperty("xpath", ConditionType.EQUALS, "//input[contains(@name,'ssn-')]")
+
+WebUI.setText(ssnField, "888-88-8888")
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Gender'))
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Male'))
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Address_addressline1'), 
+    'test')
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Apartment, Suite, Etc_addressline2'), 
+    'test')
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_City_city'), 'mumbai')
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_State'))
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_State_state'), 'illinois')
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/li_Illinois'))
+
+WebUI.setText(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Zip Code_zip'), '88888')
+
+// Health Insurance
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Do you currently have health insuranc_53ac67'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rm'))
+
+TestObject yesForAccident = new TestObject("yesForAccident")
+yesForAccident.addProperty(
+	"xpath",
+	ConditionType.EQUALS,
+	"//label[contains(text(),'Does this visit relate to an accident')]/following::input[@type='radio' and @value='yes'][1]"
+)
+
+WebUI.click(yesForAccident)
+/*
+// Accident related
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Does this visit relate to an accident'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rn'))
+*/
+// Incarcerated
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Are you currently incarcerated'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_ro'))
+
+// Foster care
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Were you ever in foster care'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rp'))
+
+// Last 60 days / upcoming 6 months
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_In the last 60 days or the upcoming 6_5b7b04'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/input_Yes_rq'))
+
+// Income Source
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/div_Income SourceYour income is an importan_f6d6f4'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_No Income Source'))
+
+// Job loss in last 6 months
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/label_Did you lose your job in the last 6 months'))
+
+scrollAndClick(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/radio_No_rv'))
+
+WebUI.click(findTestObject('Object Repository/MCC PA Portal/Add Patient/Page_MyCareCoverage/button_Continue'))
+
+WebUI.delay(4)
+
+
+WebUI.click(findTestObject('MCC PA Portal/Add Patient/Page_MyCareCoverage/confirmation_Confirm'))
+WebUI.delay(4)
+WebUI.delay(4)
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/div_Accident Type'))
+
+WebUI.click(findTestObject('AccidentRelated/Page_MyCareCoverage/li_Other'))
+
+// Set accident details
+WebUI.setText(findTestObject('AccidentRelated/Page_MyCareCoverage/input_What was the accident_other_accident_title'), 'Slipped on wet floor')
+
+TestObject inputField1 =findTestObject('AccidentRelated/Page_MyCareCoverage/input_Date of Accident_r1q')
+
+CustomKeywords.'com.utilities.Helper.fillTheDateField'(inputField1)
+
+WebUI.delay(4)
+
+WebUI.setText(findTestObject('AccidentRelated/Page_MyCareCoverage/textarea_Please describe the accident_accident_description'), 
+    'Minor leg injury during work')
+
+WebUI.setText(findTestObject('AccidentRelated/Page_MyCareCoverage/input_Who is responsible for the accident_who_caused_accident'), 
+    'John Doe')
+
+WebUI.click(findTestObject('AccidentRelated/Page_MyCareCoverage/label_Has the accident been reported to the responsible party'))
+
+WebUI.click(findTestObject('AccidentRelated/Page_MyCareCoverage/radio_WasAccidentReported_Yes'))
+
+// Responsible Party Name
+TestObject rpName = new TestObject()
+rpName.addProperty("id", ConditionType.EQUALS, "responsible_party_name")
+WebUI.waitForElementVisible(rpName, 10)
+WebUI.setText(rpName, "ABC Company")
+
+// Responsible Party Address
+TestObject rpAddress = new TestObject()
+rpAddress.addProperty("id", ConditionType.EQUALS, "responsible_party_address")
+WebUI.waitForElementVisible(rpAddress, 10)
+WebUI.setText(rpAddress, "12 Hill Road")
+
+// Responsible Party City
+TestObject rpCity = new TestObject()
+rpCity.addProperty("id", ConditionType.EQUALS, "responsible_party_city")
+WebUI.waitForElementVisible(rpCity, 10)
+WebUI.setText(rpCity, "Pune")
+
+// Responsible Party ZIP
+TestObject rpZip = new TestObject()
+rpZip.addProperty("id", ConditionType.EQUALS, "responsible_party_zip")
+WebUI.waitForElementVisible(rpZip, 10)
+WebUI.setText(rpZip, "411001")
+
+// Responsible Party Phone (dynamic name attribute)
+TestObject rpPhone = new TestObject()
+rpPhone.addProperty("id", ConditionType.EQUALS, "responsible_party_phone")
+WebUI.waitForElementVisible(rpPhone, 10)
+WebUI.setText(rpPhone, "9876543210")
+// Take screenshot
+WebUI.takeScreenshot()
+WebUI.comment("Responsible Party Information needs to fill for option Yes for Reported")
+
+WebUI.click(findTestObject('AccidentRelated/Page_MyCareCoverage/label_Has a claim been opened with responsible partys insurance'))
+
+WebUI.click(findTestObject('AccidentRelated/Page_MyCareCoverage/radio_ClaimOpened_No'))
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/div_Attorney InformationDo you have an atto_bf7361'))
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/label_Do you have an attorney involved for _8684dd'))
+
+TestObject radioNo = findTestObject('Object Repository/accvisit/Page_MyCareCoverage/radio_AttorneyInvolved_No')
+
+WebUI.waitForElementVisible(radioNo, 10)
+WebUI.waitForElementClickable(radioNo, 10)
+WebUI.click(radioNo)
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/div_Signature of Patient  Legal Representat_4d54af'))
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/p_Signature of Patient  Legal Representative'))
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/canvas__sigPad'))
+
+WebUI.click(findTestObject('accvisit/Page_MyCareCoverage/div_PhonePhone'))
+
+WebUI.setText(findTestObject('Object Repository/accvisit/Page_MyCareCoverage/input_Phone'), '(888) 888-8888')
+
+WebUI.click(findTestObject('Object Repository/accvisit/Page_MyCareCoverage/button_Continue_SecondPage'))
+
+WebUI.delay(4)
+
+WebUI.click(findTestObject('Object Repository/accvisit/Page_MyCareCoverage/button_Continue_1'))
+
+WebUI.delay(4)
+
+WebUI.click(findTestObject('Object Repository/accvisit/Page_MyCareCoverage/button_Submit'))
+
+WebUI.delay(4)
+
+// Take screenshot
+WebUI.takeScreenshot()
+
+def scrollAndClick(TestObject to, int timeout = 5) {
+	WebUI.scrollToElement(to, timeout)
+
+	WebUI.click(to)
+}

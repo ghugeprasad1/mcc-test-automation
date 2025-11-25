@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Landing Page - Submitted Not Reviewed</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fcdf4773-794f-477e-aafb-451f3185eb72</testCaseGuid>
+</TestCaseEntity>

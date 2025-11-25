@@ -1,0 +1,1187 @@
+2025-11-22 11:41:44.642 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback default configuration initialized from: C:\Users\PrasadGhuge_umc6ok9\.katalon\packages\KSE-10.4.0\configuration\org.eclipse.osgi\131\0\.cp\resources\logback\logback-execution.xml
+2025-11-22 11:41:44.648 INFO  c.k.k.c.l.logback.LogbackConfigurator    - Logback custom configuration initialized from: C:\Users\PrasadGhuge_umc6ok9\git\newtest\Include\config\log.properties
+2025-11-22 11:41:44.806 INFO  c.k.katalon.core.main.TestSuiteExecutor  - START Test Suites/Verify Import-Export
+2025-11-22 11:41:44.913 INFO  c.k.katalon.core.main.TestSuiteExecutor  - userFullName = Prasad Ghuge
+2025-11-22 11:41:44.915 INFO  c.k.katalon.core.main.TestSuiteExecutor  - projectName = NewTestCasesMCC
+2025-11-22 11:41:44.915 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostName = PrasadGhuge_umc6ok9 - BPKLAP-CI0112
+2025-11-22 11:41:44.916 INFO  c.k.katalon.core.main.TestSuiteExecutor  - os = Windows 11 64bit
+2025-11-22 11:41:44.917 INFO  c.k.katalon.core.main.TestSuiteExecutor  - hostAddress = 172.20.10.14
+2025-11-22 11:41:44.918 INFO  c.k.katalon.core.main.TestSuiteExecutor  - katalonVersion = 10.4.0.0
+2025-11-22 11:41:45.576 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:41:45.576 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify Import File
+2025-11-22 11:41:45.685 INFO  c.k.katalon.core.main.TestCaseExecutor   - filename = newtest
+2025-11-22 11:41:46.189 DEBUG testcase.Verify Import File              - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:41:46.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:41:46.366 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:41:46.488 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:41:46.673 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:41:46.729 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:41:48 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:41:49.596 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 22ab0c446a8f4b5a1e3907e12534d83a
+2025-11-22 11:41:49.598 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:41:49.599 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:41:49.600 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:41:49.610 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:41:49.680 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:41:51.864 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:41:51.960 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:41:54.139 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:41:54.828 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:41:54.839 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:41:54.853 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:41:55.503 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:41:55.810 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:41:55.814 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:41:55.816 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:42:05.865 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:42:05.871 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:42:15.912 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:42:16.099 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:42:16.151 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:42:16.841 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:42:16.841 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:42:16.853 DEBUG testcase.Verify Import File              - 2: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:42:23.974 DEBUG testcase.Verify Import File              - 3: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Import"))
+2025-11-22 11:42:26.858 DEBUG testcase.Verify Import File              - 4: setText(findTestObject("Object Repository/import file/Page_MyCareCoverage/input_Username_last"), filename)
+2025-11-22 11:42:28.063 DEBUG testcase.Verify Import File              - 5: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Browse"))
+2025-11-22 11:42:28.488 DEBUG testcase.Verify Import File              - 6: filePath = "C:\Users\PrasadGhuge_umc6ok9\Downloads\import\Patient_Verify the field Admittance Date is not present.txt"
+2025-11-22 11:42:28.504 DEBUG testcase.Verify Import File              - 7: ss = new java.awt.datatransfer.StringSelection(filePath)
+2025-11-22 11:42:28.523 DEBUG testcase.Verify Import File              - 8: getSystemClipboard().setContents(ss, null)
+2025-11-22 11:42:28.784 DEBUG testcase.Verify Import File              - 9: robot = new java.awt.Robot()
+2025-11-22 11:42:28.826 DEBUG testcase.Verify Import File              - 10: robot.delay(1000)
+2025-11-22 11:42:29.844 DEBUG testcase.Verify Import File              - 11: robot.keyPress(VK_CONTROL)
+2025-11-22 11:42:29.878 DEBUG testcase.Verify Import File              - 12: robot.keyPress(VK_V)
+2025-11-22 11:42:29.884 DEBUG testcase.Verify Import File              - 13: robot.keyRelease(VK_V)
+2025-11-22 11:42:29.893 DEBUG testcase.Verify Import File              - 14: robot.keyRelease(VK_CONTROL)
+2025-11-22 11:42:29.904 DEBUG testcase.Verify Import File              - 15: robot.keyPress(VK_ENTER)
+2025-11-22 11:42:29.908 DEBUG testcase.Verify Import File              - 16: robot.keyRelease(VK_ENTER)
+2025-11-22 11:42:29.917 DEBUG testcase.Verify Import File              - 17: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Import_1"))
+2025-11-22 11:42:30.846 DEBUG testcase.Verify Import File              - 18: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Import_MuiButtonBase-root MuiIconBut_225a85"))
+2025-11-22 11:42:37.943 DEBUG testcase.Verify Import File              - 19: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/div_"))
+2025-11-22 11:42:38.482 DEBUG testcase.Verify Import File              - 20: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/li_Campaign Name"))
+2025-11-22 11:42:39.137 DEBUG testcase.Verify Import File              - 21: click(findTestObject("Object Repository/import file/Page_MyCareCoverage/div__1"))
+2025-11-22 11:42:39.523 DEBUG testcase.Verify Import File              - 22: setText(findTestObject("Object Repository/import file/Page_MyCareCoverage/input__r6"), filename)
+2025-11-22 11:42:40.754 DEBUG testcase.Verify Import File              - 23: paginationObj = new com.kms.katalon.core.testobject.TestObject(pagination)
+2025-11-22 11:42:40.758 DEBUG testcase.Verify Import File              - 24: paginationObj.addProperty("xpath", EQUALS, "//p[contains(@class,'MuiTablePagination-displayedRows')]")
+2025-11-22 11:42:40.760 DEBUG testcase.Verify Import File              - 25: waitForElementVisible(paginationObj, 10)
+2025-11-22 11:42:41.263 DEBUG testcase.Verify Import File              - 26: text = getText(paginationObj)
+2025-11-22 11:42:41.570 DEBUG testcase.Verify Import File              - 27: println("Pagination Text = " + text)
+Pagination Text = 1–7 of 7
+2025-11-22 11:42:41.582 DEBUG testcase.Verify Import File              - 28: parts = text.split("of")
+2025-11-22 11:42:41.587 DEBUG testcase.Verify Import File              - 29: total = parts[1].trim()
+2025-11-22 11:42:41.596 DEBUG testcase.Verify Import File              - 30: totalRecords = Integer.parseInt(total)
+2025-11-22 11:42:41.600 DEBUG testcase.Verify Import File              - 31: comment("Total Records: " + totalRecords)
+2025-11-22 11:42:41.620 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Total Records: 7
+2025-11-22 11:42:41.622 DEBUG testcase.Verify Import File              - 32: takeScreenshot()
+2025-11-22 11:42:42.113 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify Import File
+2025-11-22 11:42:42.145 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:42:42.145 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID
+2025-11-22 11:42:42.222 INFO  c.k.katalon.core.main.TestCaseExecutor   - BatchID = batch11
+2025-11-22 11:42:42.426 DEBUG erify the Import Export File By Batch ID - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:42:42.498 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:42:42.498 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:42:42.521 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:42:42.526 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:42:43.091 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:42:43.093 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:42:44 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:42:44.518 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 95bc5a3d811c69de1d9251846b49795f
+2025-11-22 11:42:44.523 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:42:44.525 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:42:44.525 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:42:44.535 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:42:44.603 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:42:46.444 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:42:46.674 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:42:48.624 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:42:50.002 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:42:50.002 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:42:50.002 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:42:50.396 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:42:50.705 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:42:50.705 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:42:50.706 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:43:00.732 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:43:00.732 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:43:10.762 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:43:10.902 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:43:10.921 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:43:11.441 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:43:11.441 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:43:11.443 DEBUG erify the Import Export File By Batch ID - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:43:21.700 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:43:21.905 DEBUG erify the Import Export File By Batch ID - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:43:26.711 DEBUG erify the Import Export File By Batch ID - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID"))
+2025-11-22 11:43:27.327 DEBUG erify the Import Export File By Batch ID - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), BatchID)
+2025-11-22 11:43:28.275 DEBUG erify the Import Export File By Batch ID - 6: delay(5)
+2025-11-22 11:43:33.303 DEBUG erify the Import Export File By Batch ID - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:43:33.313 DEBUG erify the Import Export File By Batch ID - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:43:36.554 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Batch ID.run(Verify the Import Export File By Batch ID:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:43:36.556 DEBUG erify the Import Export File By Batch ID - 9: if (noRecords)
+2025-11-22 11:43:36.557 DEBUG erify the Import Export File By Batch ID - 10: else
+2025-11-22 11:43:36.558 DEBUG erify the Import Export File By Batch ID - 1: comment("File record found for filename:" + BatchID)
+2025-11-22 11:43:36.562 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for filename:batch11
+2025-11-22 11:43:36.564 DEBUG erify the Import Export File By Batch ID - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:43:36.567 DEBUG erify the Import Export File By Batch ID - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:43:36.844 DEBUG erify the Import Export File By Batch ID - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:43:36.856 DEBUG erify the Import Export File By Batch ID - 5: comment("File count:" + count)
+2025-11-22 11:43:36.859 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:1
+2025-11-22 11:43:36.860 DEBUG erify the Import Export File By Batch ID - 11: takeFullPageScreenshot()
+2025-11-22 11:43:37.265 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:43:37.443 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID
+2025-11-22 11:43:37.462 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:43:37.462 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID
+2025-11-22 11:43:37.488 INFO  c.k.katalon.core.main.TestCaseExecutor   - BatchID = batch10
+2025-11-22 11:43:37.492 DEBUG erify the Import Export File By Batch ID - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:43:37.566 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:43:37.567 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:43:37.588 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:43:37.592 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:43:38.081 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:43:38.083 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:43:39 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:43:39.390 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 755485ca8f37f625931f3a61ec7f9d2c
+2025-11-22 11:43:39.391 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:43:39.391 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:43:39.393 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:43:39.393 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:43:39.409 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:43:40.983 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:43:41.061 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:43:43.199 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:43:43.840 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:43:43.841 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:43:43.841 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:43:44.529 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:43:44.818 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:43:44.819 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:43:44.819 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:43:54.835 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:43:54.839 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:44:04.867 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:44:05.045 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:44:05.065 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:44:05.482 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:44:05.482 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:44:05.483 DEBUG erify the Import Export File By Batch ID - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:44:12.910 DEBUG erify the Import Export File By Batch ID - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:44:15.935 DEBUG erify the Import Export File By Batch ID - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID"))
+2025-11-22 11:44:16.487 DEBUG erify the Import Export File By Batch ID - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), BatchID)
+2025-11-22 11:44:17.420 DEBUG erify the Import Export File By Batch ID - 6: delay(5)
+2025-11-22 11:44:22.435 DEBUG erify the Import Export File By Batch ID - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:44:22.437 DEBUG erify the Import Export File By Batch ID - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:44:22.700 DEBUG erify the Import Export File By Batch ID - 9: if (noRecords)
+2025-11-22 11:44:22.700 DEBUG erify the Import Export File By Batch ID - 1: comment("No records found for filename:" + BatchID)
+2025-11-22 11:44:22.702 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - No records found for filename:batch10
+2025-11-22 11:44:22.706 DEBUG erify the Import Export File By Batch ID - 2: comment("File count: 0")
+2025-11-22 11:44:22.706 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count: 0
+2025-11-22 11:44:22.706 DEBUG erify the Import Export File By Batch ID - 11: takeFullPageScreenshot()
+2025-11-22 11:44:23.007 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:44:23.121 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID
+2025-11-22 11:44:23.144 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:44:23.144 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name
+2025-11-22 11:44:23.174 INFO  c.k.katalon.core.main.TestCaseExecutor   - CampaignName = newtest
+2025-11-22 11:44:23.415 DEBUG  the Import Export File By Campaign Name - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:44:23.487 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:44:23.487 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:44:23.521 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:44:23.537 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:44:24.024 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:44:24.031 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:44:25 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:44:25.535 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8d6185abc3db3c9e000c9157146c75d8
+2025-11-22 11:44:25.535 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:44:25.543 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:44:25.544 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:44:25.544 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:44:25.566 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:44:26.838 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:44:26.910 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:44:29.383 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:44:30.472 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:44:30.472 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:44:30.472 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:44:30.941 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:44:31.238 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:44:31.239 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:44:31.239 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:44:41.265 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:44:41.270 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:44:51.309 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:44:51.564 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:44:51.602 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:44:52.398 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:44:52.398 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:44:52.399 DEBUG  the Import Export File By Campaign Name - 2: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:45:00.281 DEBUG  the Import Export File By Campaign Name - 3: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:45:03.679 DEBUG  the Import Export File By Campaign Name - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name"))
+2025-11-22 11:45:04.400 DEBUG  the Import Export File By Campaign Name - 5: setText(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), CampaignName)
+2025-11-22 11:45:05.707 DEBUG  the Import Export File By Campaign Name - 6: delay(5)
+2025-11-22 11:45:10.719 DEBUG  the Import Export File By Campaign Name - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:45:10.722 DEBUG  the Import Export File By Campaign Name - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:45:13.800 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Campaign Name.run(Verify the Import Export File By Campaign Name:38)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:45:13.802 DEBUG  the Import Export File By Campaign Name - 9: if (noRecords)
+2025-11-22 11:45:13.804 DEBUG  the Import Export File By Campaign Name - 10: else
+2025-11-22 11:45:13.806 DEBUG  the Import Export File By Campaign Name - 1: comment("Record found for CampaignName:" + CampaignName)
+2025-11-22 11:45:13.811 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Record found for CampaignName:newtest
+2025-11-22 11:45:13.814 DEBUG  the Import Export File By Campaign Name - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:45:13.816 DEBUG  the Import Export File By Campaign Name - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:45:14.101 DEBUG  the Import Export File By Campaign Name - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:45:14.105 DEBUG  the Import Export File By Campaign Name - 5: comment("Record count for CampaignName:" + count)
+2025-11-22 11:45:14.107 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Record count for CampaignName:7
+2025-11-22 11:45:14.107 DEBUG  the Import Export File By Campaign Name - 11: takeFullPageScreenshot()
+2025-11-22 11:45:14.402 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:45:14.521 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name
+2025-11-22 11:45:14.547 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:45:14.547 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name
+2025-11-22 11:45:14.563 INFO  c.k.katalon.core.main.TestCaseExecutor   - CampaignName = newtest2
+2025-11-22 11:45:14.565 DEBUG  the Import Export File By Campaign Name - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:45:14.625 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:45:14.625 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:45:14.651 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:45:14.659 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:45:15.242 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:45:15.244 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:45:16 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:45:16.568 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f9e299e565f90f1335bef6554aef1475
+2025-11-22 11:45:16.570 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:45:16.573 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:45:16.574 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:45:16.574 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:45:16.597 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:45:17.985 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:45:18.105 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:45:20.108 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:45:21.034 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:45:21.034 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:45:21.034 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:45:21.392 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:45:21.661 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:45:21.662 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:45:21.663 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:45:31.686 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:45:31.689 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:45:41.706 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:45:41.861 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:45:41.889 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:45:42.329 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:45:42.329 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:45:42.330 DEBUG  the Import Export File By Campaign Name - 2: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:45:49.759 DEBUG  the Import Export File By Campaign Name - 3: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:45:52.493 DEBUG  the Import Export File By Campaign Name - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name"))
+2025-11-22 11:45:53.108 DEBUG  the Import Export File By Campaign Name - 5: setText(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), CampaignName)
+2025-11-22 11:45:54.141 DEBUG  the Import Export File By Campaign Name - 6: delay(5)
+2025-11-22 11:45:59.157 DEBUG  the Import Export File By Campaign Name - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:45:59.157 DEBUG  the Import Export File By Campaign Name - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:45:59.408 DEBUG  the Import Export File By Campaign Name - 9: if (noRecords)
+2025-11-22 11:45:59.409 DEBUG  the Import Export File By Campaign Name - 1: comment("Records found for CampaignName:" + CampaignName)
+2025-11-22 11:45:59.412 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - Records found for CampaignName:newtest2
+2025-11-22 11:45:59.415 DEBUG  the Import Export File By Campaign Name - 2: comment("File count: 0")
+2025-11-22 11:45:59.417 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count: 0
+2025-11-22 11:45:59.418 DEBUG  the Import Export File By Campaign Name - 11: takeFullPageScreenshot()
+2025-11-22 11:45:59.739 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:45:59.876 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name
+2025-11-22 11:45:59.906 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:45:59.906 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records
+2025-11-22 11:45:59.934 INFO  c.k.katalon.core.main.TestCaseExecutor   - FailedRecords = 1
+2025-11-22 11:46:00.214 DEBUG the Import Export File By Failed Records - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:46:00.278 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:46:00.278 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:46:00.301 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:46:00.309 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:46:00.825 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:46:00.826 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:46:02 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:46:02.216 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f363c9231dd8f960d33f39a579f3a30a
+2025-11-22 11:46:02.216 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:46:02.218 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:46:02.218 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:46:02.218 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:46:02.241 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:46:03.517 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:46:03.656 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:46:05.682 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:46:06.935 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:46:06.937 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:46:06.938 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:46:07.333 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:46:07.614 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:46:07.615 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:46:07.617 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:46:17.643 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:46:17.645 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:46:27.676 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:46:27.820 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:46:27.844 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:46:28.392 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:46:28.392 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:46:28.395 DEBUG the Import Export File By Failed Records - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:46:36.652 DEBUG the Import Export File By Failed Records - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:46:39.774 DEBUG the Import Export File By Failed Records - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records"))
+2025-11-22 11:46:40.419 DEBUG the Import Export File By Failed Records - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), FailedRecords)
+2025-11-22 11:46:41.167 DEBUG the Import Export File By Failed Records - 6: delay(5)
+2025-11-22 11:46:46.177 DEBUG the Import Export File By Failed Records - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:46:46.181 DEBUG the Import Export File By Failed Records - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:46:49.200 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Failed Records.run(Verify the Import Export File By Failed Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:46:49.203 DEBUG the Import Export File By Failed Records - 9: if (noRecords)
+2025-11-22 11:46:49.205 DEBUG the Import Export File By Failed Records - 10: else
+2025-11-22 11:46:49.207 DEBUG the Import Export File By Failed Records - 1: comment("File record found for FailedRecords:" + FailedRecords)
+2025-11-22 11:46:49.211 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for FailedRecords:1
+2025-11-22 11:46:49.211 DEBUG the Import Export File By Failed Records - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:46:49.211 DEBUG the Import Export File By Failed Records - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:46:49.515 DEBUG the Import Export File By Failed Records - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:46:49.515 DEBUG the Import Export File By Failed Records - 5: comment("File count:" + count)
+2025-11-22 11:46:49.515 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:10
+2025-11-22 11:46:49.515 DEBUG the Import Export File By Failed Records - 11: takeFullPageScreenshot()
+2025-11-22 11:46:49.976 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:46:50.098 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records
+2025-11-22 11:46:50.119 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:46:50.120 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records
+2025-11-22 11:46:50.135 INFO  c.k.katalon.core.main.TestCaseExecutor   - FailedRecords = 0
+2025-11-22 11:46:50.139 DEBUG the Import Export File By Failed Records - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:46:50.214 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:46:50.214 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:46:50.237 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:46:50.243 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:46:50.746 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:46:50.748 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:46:51 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:46:52.045 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 21d91fc4c1a6962bf46a84e1088e22a3
+2025-11-22 11:46:52.046 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:46:52.047 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:46:52.047 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:46:52.047 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:46:52.066 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:46:53.435 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:46:53.521 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:46:55.619 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:46:56.189 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:46:56.190 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:46:56.191 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:46:56.856 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:46:57.139 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:46:57.139 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:46:57.140 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:47:07.167 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:47:07.171 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:47:17.195 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:47:17.358 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:47:17.394 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:47:17.883 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:47:17.883 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:47:17.884 DEBUG the Import Export File By Failed Records - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:47:25.804 DEBUG the Import Export File By Failed Records - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:47:29.193 DEBUG the Import Export File By Failed Records - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records"))
+2025-11-22 11:47:29.813 DEBUG the Import Export File By Failed Records - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), FailedRecords)
+2025-11-22 11:47:30.673 DEBUG the Import Export File By Failed Records - 6: delay(5)
+2025-11-22 11:47:35.685 DEBUG the Import Export File By Failed Records - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:47:35.686 DEBUG the Import Export File By Failed Records - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:47:38.853 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Failed Records.run(Verify the Import Export File By Failed Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:47:38.854 DEBUG the Import Export File By Failed Records - 9: if (noRecords)
+2025-11-22 11:47:38.854 DEBUG the Import Export File By Failed Records - 10: else
+2025-11-22 11:47:38.855 DEBUG the Import Export File By Failed Records - 1: comment("File record found for FailedRecords:" + FailedRecords)
+2025-11-22 11:47:38.856 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for FailedRecords:0
+2025-11-22 11:47:38.856 DEBUG the Import Export File By Failed Records - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:47:38.857 DEBUG the Import Export File By Failed Records - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:47:39.101 DEBUG the Import Export File By Failed Records - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:47:39.101 DEBUG the Import Export File By Failed Records - 5: comment("File count:" + count)
+2025-11-22 11:47:39.103 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:15
+2025-11-22 11:47:39.103 DEBUG the Import Export File By Failed Records - 11: takeFullPageScreenshot()
+2025-11-22 11:47:39.454 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:47:39.514 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records
+2025-11-22 11:47:39.526 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:47:39.527 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+2025-11-22 11:47:39.538 INFO  c.k.katalon.core.main.TestCaseExecutor   - filename = MCC Import Sample123.TXT
+2025-11-22 11:47:39.613 DEBUG rify the Import Export File By File Name - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:47:39.675 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:47:39.675 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:47:39.687 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:47:39.689 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:47:40.091 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:47:40.092 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:47:41 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:47:41.470 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = eb7ad748dde6d1871ae7a0734572cba4
+2025-11-22 11:47:41.470 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:47:41.471 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:47:41.471 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:47:41.473 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:47:41.493 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:47:43.353 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:47:43.522 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:47:45.738 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:47:46.514 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:47:46.515 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:47:46.517 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:47:47.010 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:47:47.618 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:47:47.619 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:47:47.620 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:47:57.642 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:47:57.644 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:48:07.669 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:48:07.893 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:48:07.912 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:48:08.494 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:48:08.494 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:48:08.495 DEBUG rify the Import Export File By File Name - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:48:16.003 DEBUG rify the Import Export File By File Name - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:48:19.386 DEBUG rify the Import Export File By File Name - 4: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name"))
+2025-11-22 11:48:19.978 DEBUG rify the Import Export File By File Name - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), filename)
+2025-11-22 11:48:21.413 DEBUG rify the Import Export File By File Name - 6: delay(5)
+2025-11-22 11:48:26.434 DEBUG rify the Import Export File By File Name - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:48:26.436 DEBUG rify the Import Export File By File Name - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:48:26.698 DEBUG rify the Import Export File By File Name - 9: if (noRecords)
+2025-11-22 11:48:26.698 DEBUG rify the Import Export File By File Name - 1: comment("No records found for filename:" + filename)
+2025-11-22 11:48:26.698 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - No records found for filename:MCC Import Sample123.TXT
+2025-11-22 11:48:26.698 DEBUG rify the Import Export File By File Name - 2: comment("File count: 0")
+2025-11-22 11:48:26.718 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count: 0
+2025-11-22 11:48:26.718 DEBUG rify the Import Export File By File Name - 11: takeFullPageScreenshot()
+2025-11-22 11:48:27.126 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:48:27.303 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+2025-11-22 11:48:27.336 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:48:27.336 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+2025-11-22 11:48:27.360 INFO  c.k.katalon.core.main.TestCaseExecutor   - filename = ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT
+2025-11-22 11:48:27.368 DEBUG rify the Import Export File By File Name - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:48:27.436 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:48:27.436 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:48:27.451 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:48:27.451 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:48:28.009 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:48:28.011 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:48:29 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:48:29.524 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = f352bf382157820dfb1d36f4bedfd7e1
+2025-11-22 11:48:29.524 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:48:29.524 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:48:29.524 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:48:29.528 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:48:29.543 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:48:31.032 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:48:31.121 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:48:33.309 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:48:33.914 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:48:33.918 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:48:33.918 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:48:34.741 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:48:35.011 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:48:35.012 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:48:35.012 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:48:45.034 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:48:45.035 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:48:55.053 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:48:55.206 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:48:55.234 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:48:55.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:48:55.740 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:48:55.741 DEBUG rify the Import Export File By File Name - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:49:03.028 DEBUG rify the Import Export File By File Name - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:49:06.376 DEBUG rify the Import Export File By File Name - 4: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name"))
+2025-11-22 11:49:07.013 DEBUG rify the Import Export File By File Name - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), filename)
+2025-11-22 11:49:10.034 DEBUG rify the Import Export File By File Name - 6: delay(5)
+2025-11-22 11:49:15.052 DEBUG rify the Import Export File By File Name - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:49:15.054 DEBUG rify the Import Export File By File Name - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:49:18.077 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By File Name.run(Verify the Import Export File By File Name:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:49:18.079 DEBUG rify the Import Export File By File Name - 9: if (noRecords)
+2025-11-22 11:49:18.081 DEBUG rify the Import Export File By File Name - 10: else
+2025-11-22 11:49:18.082 DEBUG rify the Import Export File By File Name - 1: comment("File record found for filename:" + filename)
+2025-11-22 11:49:18.086 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for filename:ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT
+2025-11-22 11:49:18.087 DEBUG rify the Import Export File By File Name - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:49:18.088 DEBUG rify the Import Export File By File Name - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:49:18.440 DEBUG rify the Import Export File By File Name - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:49:18.444 DEBUG rify the Import Export File By File Name - 5: comment("File count:" + count)
+2025-11-22 11:49:18.448 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:7
+2025-11-22 11:49:18.448 DEBUG rify the Import Export File By File Name - 11: takeFullPageScreenshot()
+2025-11-22 11:52:18.472 ERROR c.k.k.core.keyword.internal.KeywordMain  - ❌ Cannot take screenshot (Root cause: com.kms.katalon.core.exception.StepFailedException: Cannot take screenshot
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.takeScreenshot(TakeFullPageScreenshotKeyword.groovy:126)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.execute(TakeFullPageScreenshotKeyword.groovy:83)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.takeFullPageScreenshot(WebUiBuiltInKeywords.groovy:3431)
+	at Verify the Import Export File By File Name.run(Verify the Import Export File By File Name:57)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [f352bf382157820dfb1d36f4bedfd7e1, executeCdpCommand {params={fromSurface=Optional[true], captureBeyondViewport=Optional[true], optimizeForSpeed=Optional.empty, format=png, clip=Optional.empty, quality=Optional.empty}, cmd=Page.captureScreenshot}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.125, chrome: {chromedriverVersion: 141.0.7390.78 (2b53b0e231fc..., userDataDir: C:\Users\PRASAD~2\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51484}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51484/devtoo..., se:cdpVersion: 141.0.7390.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:48324/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f352bf382157820dfb1d36f4bedfd7e1
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:424)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:212)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)
+	at com.kms.katalon.selenium.driver.CChromeDriver.execute(CChromeDriver.java:22)
+	at org.openqa.selenium.remote.RemoteExecuteMethod.execute(RemoteExecuteMethod.java:39)
+	at org.openqa.selenium.chromium.AddHasCdp.lambda$getImplementation$1(AddHasCdp.java:56)
+	at org.openqa.selenium.chromium.ChromiumDriver.executeCdpCommand(ChromiumDriver.java:342)
+	at com.kms.katalon.core.webui.util.FileUtil.takeFullPageScreenshot(FileUtil.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword$_takeScreenshot_closure1.doCall(TakeFullPageScreenshotKeyword.groovy:127)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword$_takeScreenshot_closure1.call(TakeFullPageScreenshotKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.takeScreenshot(TakeFullPageScreenshotKeyword.groovy:126)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.execute(TakeFullPageScreenshotKeyword.groovy:83)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.takeFullPageScreenshot(WebUiBuiltInKeywords.groovy:3431)
+	at Script1758697593930.run(Script1758697593930.groovy:57)
+	... 15 more
+Caused by: java.util.concurrent.TimeoutException
+)
+2025-11-22 11:52:18.477 ERROR c.k.katalon.core.main.TestCaseExecutor   - ❌ Test Cases/Verify the Import-Export/Verify the Import Export File By File Name FAILED.
+Reason:
+com.kms.katalon.core.exception.StepFailedException: Cannot take screenshot
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:49)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.takeScreenshot(TakeFullPageScreenshotKeyword.groovy:126)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.execute(TakeFullPageScreenshotKeyword.groovy:83)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.takeFullPageScreenshot(WebUiBuiltInKeywords.groovy:3431)
+	at Verify the Import Export File By File Name.run(Verify the Import Export File By File Name:57)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Caused by: org.openqa.selenium.TimeoutException: java.util.concurrent.TimeoutException
+Build info: version: '4.28.1', revision: '73f5ad48a2'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.14'
+Driver info: com.kms.katalon.selenium.driver.CChromeDriver
+Command: [f352bf382157820dfb1d36f4bedfd7e1, executeCdpCommand {params={fromSurface=Optional[true], captureBeyondViewport=Optional[true], optimizeForSpeed=Optional.empty, format=png, clip=Optional.empty, quality=Optional.empty}, cmd=Page.captureScreenshot}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 141.0.7390.125, chrome: {chromedriverVersion: 141.0.7390.78 (2b53b0e231fc..., userDataDir: C:\Users\PRASAD~2\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:51484}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:51484/devtoo..., se:cdpVersion: 141.0.7390.125, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: {alert: ignore, beforeUnload: ignore, confirm: ignore, default: ignore, file: ignore, prompt: ignore}, webSocketUrl: ws://localhost:48324/sessio..., webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: f352bf382157820dfb1d36f4bedfd7e1
+	at org.openqa.selenium.remote.http.jdk.JdkHttpClient.execute(JdkHttpClient.java:424)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:212)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:618)
+	at com.kms.katalon.selenium.driver.CChromeDriver.execute(CChromeDriver.java:22)
+	at org.openqa.selenium.remote.RemoteExecuteMethod.execute(RemoteExecuteMethod.java:39)
+	at org.openqa.selenium.chromium.AddHasCdp.lambda$getImplementation$1(AddHasCdp.java:56)
+	at org.openqa.selenium.chromium.ChromiumDriver.executeCdpCommand(ChromiumDriver.java:342)
+	at com.kms.katalon.core.webui.util.FileUtil.takeFullPageScreenshot(FileUtil.java:111)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword$_takeScreenshot_closure1.doCall(TakeFullPageScreenshotKeyword.groovy:127)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword$_takeScreenshot_closure1.call(TakeFullPageScreenshotKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.takeScreenshot(TakeFullPageScreenshotKeyword.groovy:126)
+	at com.kms.katalon.core.webui.keyword.builtin.TakeFullPageScreenshotKeyword.execute(TakeFullPageScreenshotKeyword.groovy:83)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.takeFullPageScreenshot(WebUiBuiltInKeywords.groovy:3431)
+	at Script1758697593930.run(Script1758697593930.groovy:57)
+	... 15 more
+Caused by: java.util.concurrent.TimeoutException
+
+2025-11-22 11:52:18.483 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+2025-11-22 11:52:18.487 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:52:18.487 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+2025-11-22 11:52:18.503 INFO  c.k.katalon.core.main.TestCaseExecutor   - filename = ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT
+2025-11-22 11:52:18.504 DEBUG rify the Import Export File By File Name - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:52:18.562 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:52:18.564 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:52:18.575 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:52:18.578 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:52:49.611 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:52:49.620 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:52:50 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:52:50.897 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = c2e6f4399bce387770312fc8b31b82f7
+2025-11-22 11:52:50.897 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:52:50.898 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:52:50.898 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:52:50.898 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:52:50.907 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:52:52.353 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:52:52.433 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:52:54.877 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:52:55.549 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:52:55.550 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:52:55.550 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:52:55.830 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:52:56.099 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:52:56.099 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:52:56.099 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:53:06.118 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:53:06.120 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:53:16.138 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:53:16.447 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:53:16.460 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:53:17.154 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:53:17.154 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:53:17.155 DEBUG rify the Import Export File By File Name - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:53:25.951 DEBUG rify the Import Export File By File Name - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:53:30.530 DEBUG rify the Import Export File By File Name - 4: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name"))
+2025-11-22 11:53:31.249 DEBUG rify the Import Export File By File Name - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), filename)
+2025-11-22 11:53:38.850 DEBUG rify the Import Export File By File Name - 6: delay(5)
+2025-11-22 11:53:43.864 DEBUG rify the Import Export File By File Name - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:53:43.864 DEBUG rify the Import Export File By File Name - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:53:47.076 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By File Name.run(Verify the Import Export File By File Name:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:406)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:53:47.076 DEBUG rify the Import Export File By File Name - 9: if (noRecords)
+2025-11-22 11:53:47.077 DEBUG rify the Import Export File By File Name - 10: else
+2025-11-22 11:53:47.077 DEBUG rify the Import Export File By File Name - 1: comment("File record found for filename:" + filename)
+2025-11-22 11:53:47.078 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for filename:ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT
+2025-11-22 11:53:47.079 DEBUG rify the Import Export File By File Name - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:53:47.079 DEBUG rify the Import Export File By File Name - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:53:47.346 DEBUG rify the Import Export File By File Name - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:53:47.347 DEBUG rify the Import Export File By File Name - 5: comment("File count:" + count)
+2025-11-22 11:53:47.349 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:7
+2025-11-22 11:53:47.349 DEBUG rify the Import Export File By File Name - 11: takeFullPageScreenshot()
+2025-11-22 11:53:47.912 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:53:47.966 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+2025-11-22 11:53:47.980 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:53:47.980 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Status
+2025-11-22 11:53:47.995 INFO  c.k.katalon.core.main.TestCaseExecutor   - Status = ready
+2025-11-22 11:53:48.071 DEBUG .Verify the Import Export File By Status - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:53:48.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:53:48.128 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:53:48.141 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:53:48.144 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:53:48.502 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:53:48.505 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:53:49 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:53:49.847 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 8f32f2ce34ee6412eaee9f0b7bb3c59f
+2025-11-22 11:53:49.847 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:53:49.848 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:53:49.848 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:53:49.848 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:53:49.865 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:53:51.259 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:53:51.345 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:53:52.980 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:53:53.513 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:53:53.513 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:53:53.513 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:53:53.896 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:53:54.507 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:53:54.507 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:53:54.508 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:54:04.538 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:54:04.540 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:54:14.708 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:54:15.175 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:54:15.243 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:54:15.809 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:54:15.809 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:54:15.811 DEBUG .Verify the Import Export File By Status - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:54:23.421 DEBUG .Verify the Import Export File By Status - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:54:26.162 DEBUG .Verify the Import Export File By Status - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status"))
+2025-11-22 11:54:26.805 DEBUG .Verify the Import Export File By Status - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), Status)
+2025-11-22 11:54:27.975 DEBUG .Verify the Import Export File By Status - 6: delay(5)
+2025-11-22 11:54:32.985 DEBUG .Verify the Import Export File By Status - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:54:32.990 DEBUG .Verify the Import Export File By Status - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:54:36.005 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Status.run(Verify the Import Export File By Status:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:54:36.008 DEBUG .Verify the Import Export File By Status - 9: if (noRecords)
+2025-11-22 11:54:36.010 DEBUG .Verify the Import Export File By Status - 10: else
+2025-11-22 11:54:36.012 DEBUG .Verify the Import Export File By Status - 1: comment("File record found for Status:" + Status)
+2025-11-22 11:54:36.025 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for Status:ready
+2025-11-22 11:54:36.026 DEBUG .Verify the Import Export File By Status - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:54:36.029 DEBUG .Verify the Import Export File By Status - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:54:36.306 DEBUG .Verify the Import Export File By Status - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:54:36.308 DEBUG .Verify the Import Export File By Status - 5: comment("File count:" + count)
+2025-11-22 11:54:36.311 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:25
+2025-11-22 11:54:36.312 DEBUG .Verify the Import Export File By Status - 11: takeFullPageScreenshot()
+2025-11-22 11:54:36.779 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:54:36.944 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Status
+2025-11-22 11:54:36.973 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:54:36.973 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Status
+2025-11-22 11:54:36.991 INFO  c.k.katalon.core.main.TestCaseExecutor   - Status = processing
+2025-11-22 11:54:36.993 DEBUG .Verify the Import Export File By Status - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:54:37.055 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:54:37.056 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:54:37.074 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:54:37.077 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:54:37.525 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:54:37.526 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:54:38 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:54:39.021 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = caf562f3029e44b708e6c1967b123d3b
+2025-11-22 11:54:39.021 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:54:39.022 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:54:39.022 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:54:39.023 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:54:39.041 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:54:40.532 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:54:40.629 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:54:42.749 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:54:43.362 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:54:43.364 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:54:43.366 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:54:44.088 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:54:44.341 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:54:44.342 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:54:44.342 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:54:54.357 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:54:54.361 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:55:04.387 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:55:04.534 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:55:04.552 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:55:05.000 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:55:05.000 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:55:05.001 DEBUG .Verify the Import Export File By Status - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:55:15.157 DEBUG .Verify the Import Export File By Status - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:55:19.667 DEBUG .Verify the Import Export File By Status - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status"))
+2025-11-22 11:55:20.290 DEBUG .Verify the Import Export File By Status - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), Status)
+2025-11-22 11:55:21.436 DEBUG .Verify the Import Export File By Status - 6: delay(5)
+2025-11-22 11:55:26.455 DEBUG .Verify the Import Export File By Status - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:55:26.456 DEBUG .Verify the Import Export File By Status - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:55:29.688 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Status.run(Verify the Import Export File By Status:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:55:29.688 DEBUG .Verify the Import Export File By Status - 9: if (noRecords)
+2025-11-22 11:55:29.688 DEBUG .Verify the Import Export File By Status - 10: else
+2025-11-22 11:55:29.688 DEBUG .Verify the Import Export File By Status - 1: comment("File record found for Status:" + Status)
+2025-11-22 11:55:29.692 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for Status:processing
+2025-11-22 11:55:29.692 DEBUG .Verify the Import Export File By Status - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:55:29.692 DEBUG .Verify the Import Export File By Status - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:55:29.980 DEBUG .Verify the Import Export File By Status - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:55:29.980 DEBUG .Verify the Import Export File By Status - 5: comment("File count:" + count)
+2025-11-22 11:55:29.980 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:36
+2025-11-22 11:55:29.980 DEBUG .Verify the Import Export File By Status - 11: takeFullPageScreenshot()
+2025-11-22 11:55:30.338 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:55:30.404 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Status
+2025-11-22 11:55:30.408 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:55:30.408 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records
+2025-11-22 11:55:30.427 INFO  c.k.katalon.core.main.TestCaseExecutor   - (Default) SuccessRecords = 
+2025-11-22 11:55:30.515 DEBUG he Import Export File By Success Records - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:55:30.577 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:55:30.578 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:55:30.596 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:55:30.599 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:55:31.005 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:55:31.006 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:55:32 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:55:32.201 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = b2b9e5e351104526f66d861dece37243
+2025-11-22 11:55:32.202 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:55:32.202 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:55:32.202 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:55:32.202 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:55:32.219 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:55:33.671 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:55:33.836 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:55:35.927 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:55:36.486 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:55:36.487 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:55:36.489 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:55:37.265 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:55:37.523 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:55:37.524 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:55:37.525 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:55:47.543 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:55:47.544 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:55:57.558 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:55:57.718 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:55:57.746 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:55:58.251 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:55:58.252 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:55:58.253 DEBUG he Import Export File By Success Records - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:56:05.485 DEBUG he Import Export File By Success Records - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:56:08.126 DEBUG he Import Export File By Success Records - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Success Records"))
+2025-11-22 11:56:08.710 DEBUG he Import Export File By Success Records - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), SuccessRecords)
+2025-11-22 11:56:09.414 DEBUG he Import Export File By Success Records - 6: delay(5)
+2025-11-22 11:56:14.430 DEBUG he Import Export File By Success Records - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:56:14.431 DEBUG he Import Export File By Success Records - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:56:17.645 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Success Records.run(Verify the Import Export File By Success Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:56:17.649 DEBUG he Import Export File By Success Records - 9: if (noRecords)
+2025-11-22 11:56:17.651 DEBUG he Import Export File By Success Records - 10: else
+2025-11-22 11:56:17.653 DEBUG he Import Export File By Success Records - 1: comment("File record found for filename:" + SuccessRecords)
+2025-11-22 11:56:17.659 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for filename:
+2025-11-22 11:56:17.660 DEBUG he Import Export File By Success Records - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:56:17.662 DEBUG he Import Export File By Success Records - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:56:17.940 DEBUG he Import Export File By Success Records - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:56:17.944 DEBUG he Import Export File By Success Records - 5: comment("File count:" + count)
+2025-11-22 11:56:17.947 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:61
+2025-11-22 11:56:17.949 DEBUG he Import Export File By Success Records - 11: takeFullPageScreenshot()
+2025-11-22 11:56:18.258 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:56:18.408 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records
+2025-11-22 11:56:18.414 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:56:18.414 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records
+2025-11-22 11:56:18.433 INFO  c.k.katalon.core.main.TestCaseExecutor   - TotalRecords = 1
+2025-11-22 11:56:18.607 DEBUG  the Import Export File By Total Records - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:56:18.677 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:56:18.677 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:56:18.703 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:56:18.709 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:56:19.191 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:56:19.194 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:56:20 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:56:20.710 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = 4093de3dc3f960929211e2f3abf206a1
+2025-11-22 11:56:20.711 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:56:20.711 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:56:20.711 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:56:20.712 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:56:20.735 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:56:22.129 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:56:22.264 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:56:24.436 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:56:25.818 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:56:25.819 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:56:25.820 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:56:26.193 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:56:26.461 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:56:26.462 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:56:26.463 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:56:36.479 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:56:36.480 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:56:46.494 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:56:46.645 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:56:46.665 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:56:47.125 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:56:47.126 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:56:47.128 DEBUG  the Import Export File By Total Records - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:56:54.538 DEBUG  the Import Export File By Total Records - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:56:57.546 DEBUG  the Import Export File By Total Records - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records"))
+2025-11-22 11:56:58.247 DEBUG  the Import Export File By Total Records - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), TotalRecords)
+2025-11-22 11:56:58.956 DEBUG  the Import Export File By Total Records - 6: delay(5)
+2025-11-22 11:57:03.960 DEBUG  the Import Export File By Total Records - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:57:03.960 DEBUG  the Import Export File By Total Records - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:57:07.201 WARN  c.k.k.core.keyword.internal.KeywordMain  - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Total Records.run(Verify the Import Export File By Total Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+2025-11-22 11:57:07.203 DEBUG  the Import Export File By Total Records - 9: if (noRecords)
+2025-11-22 11:57:07.204 DEBUG  the Import Export File By Total Records - 10: else
+2025-11-22 11:57:07.204 DEBUG  the Import Export File By Total Records - 1: comment("File record found for filename:" + TotalRecords)
+2025-11-22 11:57:07.206 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File record found for filename:1
+2025-11-22 11:57:07.206 DEBUG  the Import Export File By Total Records - 2: pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]")
+2025-11-22 11:57:07.207 DEBUG  the Import Export File By Total Records - 3: text = getText(pagination, OPTIONAL)
+2025-11-22 11:57:07.473 DEBUG  the Import Export File By Total Records - 4: count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0
+2025-11-22 11:57:07.474 DEBUG  the Import Export File By Total Records - 5: comment("File count:" + count)
+2025-11-22 11:57:07.475 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count:12
+2025-11-22 11:57:07.476 DEBUG  the Import Export File By Total Records - 11: takeFullPageScreenshot()
+2025-11-22 11:57:07.830 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:57:07.877 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records
+2025-11-22 11:57:07.901 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:57:07.901 INFO  c.k.katalon.core.main.TestCaseExecutor   - START Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records
+2025-11-22 11:57:07.912 INFO  c.k.katalon.core.main.TestCaseExecutor   - TotalRecords = 2
+2025-11-22 11:57:07.915 DEBUG  the Import Export File By Total Records - 1: callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE)
+2025-11-22 11:57:07.981 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:57:07.981 INFO  c.k.katalon.core.main.TestCaseExecutor   - CALL Test Cases/Login MCC
+2025-11-22 11:57:08.018 DEBUG testcase.Login MCC                       - 1: openBrowser("")
+2025-11-22 11:57:08.018 WARN  c.k.k.core.webui.driver.DriverFactory    - A browser is already opened. Closing browser and opening a new one
+2025-11-22 11:57:08.377 INFO  c.k.k.core.webui.driver.DriverFactory    - Starting 'Chrome' driver
+2025-11-22 11:57:08.377 INFO  c.k.k.core.webui.driver.DriverFactory    - Action delay is set to 0 milliseconds
+Nov 22, 2025 11:57:09 AM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 141, returning the closest version; found: 138; Please update to a Selenium version that supports CDP version 141
+2025-11-22 11:57:09.807 INFO  c.k.k.core.webui.driver.DriverFactory    - sessionId = a41e6e5e57f6f890ae7adb4c48b133b1
+2025-11-22 11:57:09.808 INFO  c.k.k.core.webui.driver.DriverFactory    - browser = Chrome 141.0.7390.125
+2025-11-22 11:57:09.808 INFO  c.k.k.core.webui.driver.DriverFactory    - platform = Windows 11
+2025-11-22 11:57:09.808 INFO  c.k.k.core.webui.driver.DriverFactory    - seleniumVersion = 4.28.1
+2025-11-22 11:57:09.808 INFO  c.k.k.core.webui.driver.DriverFactory    - proxyInformation = ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList="", isApplyToDesiredCapabilities=true }
+2025-11-22 11:57:09.824 DEBUG testcase.Login MCC                       - 2: navigateToUrl(communityURL)
+2025-11-22 11:57:11.226 DEBUG testcase.Login MCC                       - 3: maximizeWindow()
+2025-11-22 11:57:11.358 DEBUG testcase.Login MCC                       - 4: setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username)
+2025-11-22 11:57:13.412 DEBUG testcase.Login MCC                       - 5: setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password)
+2025-11-22 11:57:14.762 DEBUG testcase.Login MCC                       - 6: recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame)
+2025-11-22 11:57:14.762 DEBUG testcase.Login MCC                       - 7: recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]")
+2025-11-22 11:57:14.762 DEBUG testcase.Login MCC                       - 8: waitForElementVisible(recaptchaFrame, 10)
+2025-11-22 11:57:15.127 DEBUG testcase.Login MCC                       - 9: switchToFrame(recaptchaFrame, 10)
+2025-11-22 11:57:15.373 DEBUG testcase.Login MCC                       - 10: recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox)
+2025-11-22 11:57:15.373 DEBUG testcase.Login MCC                       - 11: recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']")
+2025-11-22 11:57:15.373 DEBUG testcase.Login MCC                       - 12: waitForElementClickable(recaptchaCheckbox, 10)
+2025-11-22 11:57:25.385 WARN  k.c.w.k.b.WaitForElementClickableKeyword - Waiting for element timed out
+2025-11-22 11:57:25.387 DEBUG testcase.Login MCC                       - 13: click(recaptchaCheckbox)
+2025-11-22 11:57:35.413 WARN  c.k.k.c.w.keyword.builtin.ClickKeyword   - Waiting for element timed out
+2025-11-22 11:57:35.565 DEBUG testcase.Login MCC                       - 14: switchToDefaultContent()
+2025-11-22 11:57:35.585 DEBUG testcase.Login MCC                       - 15: click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login"))
+2025-11-22 11:57:36.022 INFO  c.k.katalon.core.main.TestCaseExecutor   - END CALL Test Cases/Login MCC
+2025-11-22 11:57:36.022 INFO  c.k.katalon.core.main.TestCaseExecutor   - --------------------
+2025-11-22 11:57:36.022 DEBUG  the Import Export File By Total Records - 2: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export"))
+2025-11-22 11:57:43.234 DEBUG  the Import Export File By Total Records - 3: click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_"))
+2025-11-22 11:57:45.953 DEBUG  the Import Export File By Total Records - 4: click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records"))
+2025-11-22 11:57:46.532 DEBUG  the Import Export File By Total Records - 5: setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), TotalRecords)
+2025-11-22 11:57:47.238 DEBUG  the Import Export File By Total Records - 6: delay(5)
+2025-11-22 11:57:52.244 DEBUG  the Import Export File By Total Records - 7: noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']")
+2025-11-22 11:57:52.245 DEBUG  the Import Export File By Total Records - 8: noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)
+2025-11-22 11:57:52.495 DEBUG  the Import Export File By Total Records - 9: if (noRecords)
+2025-11-22 11:57:52.497 DEBUG  the Import Export File By Total Records - 1: comment("No records found for filename:" + TotalRecords)
+2025-11-22 11:57:52.499 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - No records found for filename:2
+2025-11-22 11:57:52.499 DEBUG  the Import Export File By Total Records - 2: comment("File count: 0")
+2025-11-22 11:57:52.501 INFO  c.k.k.c.keyword.builtin.CommentKeyword   - File count: 0
+2025-11-22 11:57:52.501 DEBUG  the Import Export File By Total Records - 11: takeFullPageScreenshot()
+2025-11-22 11:57:52.834 INFO  c.kms.katalon.core.webui.util.FileUtil   - 0 hidden object(s)
+2025-11-22 11:57:52.906 INFO  c.k.katalon.core.main.TestCaseExecutor   - END Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records
+2025-11-22 11:57:53.780 INFO  c.k.katalon.core.main.TestSuiteExecutor  - --------------------
+2025-11-22 11:57:53.780 INFO  c.k.katalon.core.main.TestSuiteExecutor  - END Test Suites/Verify Import-Export
+2025-11-22 11:57:53.780 INFO  c.k.katalon.core.main.TestSuiteExecutor  - ====================

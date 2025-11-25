@@ -1,0 +1,2211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="Verify Import-Export" time="968.017" tests="14" failures="0" errors="0">
+   <testsuite name="Verify Import-Export" tests="14" failures="0" errors="0" time="968.017" skipped="0" timestamp="2025-11-22T06:11:44.889Z" hostname="PrasadGhuge_umc6ok9 - BPKLAP-CI0112" id="Test Suites/Verify Import-Export">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140"/>
+         <property name="logFiles" value="C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\console0.log, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\execution0.log"/>
+         <property name="attachments" value="C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763791961649.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792016874.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792062706.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792114113.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792159421.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792209532.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792259105.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792306718.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792627351.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792676314.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792729986.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792777951.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792827479.png, C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792872503.png"/>
+         <property name="hostName" value="PrasadGhuge_umc6ok9 - BPKLAP-CI0112"/>
+         <property name="os" value="Windows 11 64bit"/>
+         <property name="katalonVersion" value="10.4.0.0"/>
+         <property name="browser" value="Chrome 141.0.7390.125"/>
+         <property name="userFullName" value="Prasad Ghuge"/>
+         <property name="hostAddress" value="172.20.10.14"/>
+         <property name="sessionId" value="a41e6e5e57f6f890ae7adb4c48b133b1"/>
+         <property name="projectName" value="NewTestCasesMCC"/>
+         <property name="seleniumVersion" value="4.28.1"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Windows 11"/>
+      </properties>
+      <testcase name="Test Cases/Verify the Import-Export/Verify Import File" time="56.537" classname="Test Cases/Verify the Import-Export/Verify Import File" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"filename":"newtest"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:41:45 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify Import File: Test Cases/Verify the Import-Export/Verify Import File
+
+22-11-2025T11:41:46 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:41:46 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:41:46 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:41:46 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:41:46 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:41:49 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:41:49 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:41:51 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:41:51 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:41:51 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:41:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:41:54 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:41:54 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:41:54 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:41:54 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:41:54 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:41:54 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:41:55 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:41:55 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:41:55 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:41:55 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:41:55 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:42:05 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:42:05 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:42:05 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:42:15 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:42:16 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:42:16 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:42:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:42:16 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:42:16 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:42:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/import file/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:42:23 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:42:23 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Import")): Object: 'Object Repository/import file/Page_MyCareCoverage/button_Import' is clicked on
+
+22-11-2025T11:42:26 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/button_Import' is clicked on
+
+22-11-2025T11:42:26 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/import file/Page_MyCareCoverage/input_Username_last"), filename): Text 'newtest' is set on object 'Object Repository/import file/Page_MyCareCoverage/input_Username_last'
+
+22-11-2025T11:42:28 - [MESSAGE][PASSED] - Text 'newtest' is set on object 'Object Repository/import file/Page_MyCareCoverage/input_Username_last'
+
+22-11-2025T11:42:28 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Browse")): Object: 'Object Repository/import file/Page_MyCareCoverage/button_Browse' is clicked on
+
+22-11-2025T11:42:28 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/button_Browse' is clicked on
+
+22-11-2025T11:42:28 - [TEST_STEP][PASSED] - filePath = "C:\Users\PrasadGhuge_umc6ok9\Downloads\import\Patient_Verify the field Admittance Date is not present.txt": null
+
+22-11-2025T11:42:28 - [TEST_STEP][PASSED] - ss = new java.awt.datatransfer.StringSelection(filePath): null
+
+22-11-2025T11:42:28 - [TEST_STEP][PASSED] - getSystemClipboard().setContents(ss, null): null
+
+22-11-2025T11:42:28 - [TEST_STEP][PASSED] - robot = new java.awt.Robot(): null
+
+22-11-2025T11:42:28 - [TEST_STEP][PASSED] - robot.delay(1000): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - robot.keyPress(VK_CONTROL): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - robot.keyPress(VK_V): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - robot.keyRelease(VK_V): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - robot.keyRelease(VK_CONTROL): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - robot.keyPress(VK_ENTER): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - robot.keyRelease(VK_ENTER): null
+
+22-11-2025T11:42:29 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Import_1")): Object: 'Object Repository/import file/Page_MyCareCoverage/button_Import_1' is clicked on
+
+22-11-2025T11:42:30 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/button_Import_1' is clicked on
+
+22-11-2025T11:42:30 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/button_Import_MuiButtonBase-root MuiIconBut_225a85")): Object: 'Object Repository/import file/Page_MyCareCoverage/button_Import_MuiButtonBase-root MuiIconBut_225a85' is clicked on
+
+22-11-2025T11:42:37 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/button_Import_MuiButtonBase-root MuiIconBut_225a85' is clicked on
+
+22-11-2025T11:42:37 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/div_")): Object: 'Object Repository/import file/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:42:38 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:42:38 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/li_Campaign Name")): Object: 'Object Repository/import file/Page_MyCareCoverage/li_Campaign Name' is clicked on
+
+22-11-2025T11:42:39 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/li_Campaign Name' is clicked on
+
+22-11-2025T11:42:39 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/import file/Page_MyCareCoverage/div__1")): Object: 'Object Repository/import file/Page_MyCareCoverage/div__1' is clicked on
+
+22-11-2025T11:42:39 - [MESSAGE][PASSED] - Object: 'Object Repository/import file/Page_MyCareCoverage/div__1' is clicked on
+
+22-11-2025T11:42:39 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/import file/Page_MyCareCoverage/input__r6"), filename): Text 'newtest' is set on object 'Object Repository/import file/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:42:40 - [MESSAGE][PASSED] - Text 'newtest' is set on object 'Object Repository/import file/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:42:40 - [TEST_STEP][PASSED] - paginationObj = new com.kms.katalon.core.testobject.TestObject(pagination): null
+
+22-11-2025T11:42:40 - [TEST_STEP][PASSED] - paginationObj.addProperty("xpath", EQUALS, "//p[contains(@class,'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:42:40 - [TEST_STEP][PASSED] - waitForElementVisible(paginationObj, 10): Object 'pagination' is visible
+
+22-11-2025T11:42:41 - [MESSAGE][PASSED] - Object 'pagination' is visible
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - text = getText(paginationObj): Text of object 'pagination' is: '1–7 of 7'
+
+22-11-2025T11:42:41 - [MESSAGE][PASSED] - Text of object 'pagination' is: '1–7 of 7'
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - println("Pagination Text = " + text): null
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - parts = text.split("of"): null
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - total = parts[1].trim(): null
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - totalRecords = Integer.parseInt(total): null
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - comment("Total Records: " + totalRecords): Total Records: 7
+
+22-11-2025T11:42:41 - [MESSAGE][INFO] - Total Records: 7
+
+22-11-2025T11:42:41 - [TEST_STEP][PASSED] - takeScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:42:42 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763791961649.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID" time="55.298" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"BatchID":"batch11"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:42:42 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID: Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID
+
+22-11-2025T11:42:42 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:42:42 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:42:42 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:42:42 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:42:43 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:42:43 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:42:44 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:42:44 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:42:46 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:42:46 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:42:46 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:42:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:42:48 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:42:48 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:42:50 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:42:50 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:42:50 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:43:00 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:43:00 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:43:00 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:43:10 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:43:10 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:43:10 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:43:10 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:43:11 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:43:11 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:43:11 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:43:21 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:43:21 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:43:21 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:43:26 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:43:26 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID' is clicked on
+
+22-11-2025T11:43:27 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID' is clicked on
+
+22-11-2025T11:43:27 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), BatchID): Text 'batch11' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:43:28 - [MESSAGE][PASSED] - Text 'batch11' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:43:28 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:43:33 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:43:33 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:43:33 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Batch ID.run(Verify the Import Export File By Batch ID:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:43:36 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Batch ID.run(Verify the Import Export File By Batch ID:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - else: File count:1
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - comment("File record found for filename:" + BatchID): File record found for filename:batch11
+
+22-11-2025T11:43:36 - [MESSAGE][INFO] - File record found for filename:batch11
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–1 of 1'
+
+22-11-2025T11:43:36 - [MESSAGE][PASSED] - Text of object '' is: '1–1 of 1'
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:1
+
+22-11-2025T11:43:36 - [MESSAGE][INFO] - File count:1
+
+22-11-2025T11:43:36 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:43:37 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:43:37 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792016874.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID" time="45.67" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"BatchID":"batch10"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:43:37 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID: Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID
+
+22-11-2025T11:43:37 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:43:37 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:43:37 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:43:37 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:43:38 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:43:38 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:43:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:43:39 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:43:40 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:43:40 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:43:41 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:43:41 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:43:43 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:43:43 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:43:43 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:43:43 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:43:43 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:43:43 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:43:44 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:43:44 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:43:44 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:43:44 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:43:44 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:43:54 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:43:54 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:43:54 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:44:04 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:44:05 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:44:05 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:44:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:44:05 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:44:05 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:44:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:44:12 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:44:12 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:44:15 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:44:15 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID' is clicked on
+
+22-11-2025T11:44:16 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID' is clicked on
+
+22-11-2025T11:44:16 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), BatchID): Text 'batch10' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:44:17 - [MESSAGE][PASSED] - Text 'batch10' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:44:17 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:44:22 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:44:22 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:44:22 - [TEST_STEP][PASSED] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): Object '' is present
+
+22-11-2025T11:44:22 - [MESSAGE][PASSED] - Object '' is present
+
+22-11-2025T11:44:22 - [TEST_STEP][PASSED] - if (noRecords): File count: 0
+
+22-11-2025T11:44:22 - [TEST_STEP][PASSED] - comment("No records found for filename:" + BatchID): No records found for filename:batch10
+
+22-11-2025T11:44:22 - [MESSAGE][INFO] - No records found for filename:batch10
+
+22-11-2025T11:44:22 - [TEST_STEP][PASSED] - comment("File count: 0"): File count: 0
+
+22-11-2025T11:44:22 - [MESSAGE][INFO] - File count: 0
+
+22-11-2025T11:44:22 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:44:23 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:44:23 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792062706.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name" time="51.377" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CampaignName":"newtest"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:44:23 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name: Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name
+
+22-11-2025T11:44:23 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:44:23 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:44:23 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:44:23 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:44:24 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:44:24 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:44:25 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:44:25 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:44:26 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:44:26 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:44:26 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:44:26 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:44:29 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:44:29 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:44:30 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:44:30 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:44:30 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:44:30 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:44:30 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:44:30 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:44:31 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:44:31 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:44:31 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:44:41 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:44:41 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:44:41 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:44:51 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:44:51 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:44:51 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:44:51 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:44:52 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:44:52 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:44:52 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:45:00 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:45:00 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:45:03 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:45:03 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name' is clicked on
+
+22-11-2025T11:45:04 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name' is clicked on
+
+22-11-2025T11:45:04 - [TEST_STEP][PASSED] - setText(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), CampaignName): Text 'newtest' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:45:05 - [MESSAGE][PASSED] - Text 'newtest' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:45:05 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:45:10 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:45:10 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:45:10 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Campaign Name.run(Verify the Import Export File By Campaign Name:38)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:45:13 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Campaign Name.run(Verify the Import Export File By Campaign Name:38)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:45:13 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:45:13 - [TEST_STEP][PASSED] - else: Record count for CampaignName:7
+
+22-11-2025T11:45:13 - [TEST_STEP][PASSED] - comment("Record found for CampaignName:" + CampaignName): Record found for CampaignName:newtest
+
+22-11-2025T11:45:13 - [MESSAGE][INFO] - Record found for CampaignName:newtest
+
+22-11-2025T11:45:13 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:45:13 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–7 of 7'
+
+22-11-2025T11:45:14 - [MESSAGE][PASSED] - Text of object '' is: '1–7 of 7'
+
+22-11-2025T11:45:14 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:45:14 - [TEST_STEP][PASSED] - comment("Record count for CampaignName:" + count): Record count for CampaignName:7
+
+22-11-2025T11:45:14 - [MESSAGE][INFO] - Record count for CampaignName:7
+
+22-11-2025T11:45:14 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:45:14 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:45:14 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792114113.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name" time="45.33" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"CampaignName":"newtest2"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:45:14 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name: Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name
+
+22-11-2025T11:45:14 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:45:14 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:45:14 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:45:14 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:45:15 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:45:15 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:45:16 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:45:16 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:45:17 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:45:17 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:45:18 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:45:18 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:45:20 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:45:20 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:45:21 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:45:21 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:45:21 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:45:31 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:45:31 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:45:31 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:45:41 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:45:41 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:45:41 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:45:41 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:45:42 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:45:42 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:45:42 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:45:49 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:45:49 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:45:52 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:45:52 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name' is clicked on
+
+22-11-2025T11:45:53 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name' is clicked on
+
+22-11-2025T11:45:53 - [TEST_STEP][PASSED] - setText(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), CampaignName): Text 'newtest2' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:45:54 - [MESSAGE][PASSED] - Text 'newtest2' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:45:54 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:45:59 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:45:59 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:45:59 - [TEST_STEP][PASSED] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): Object '' is present
+
+22-11-2025T11:45:59 - [MESSAGE][PASSED] - Object '' is present
+
+22-11-2025T11:45:59 - [TEST_STEP][PASSED] - if (noRecords): File count: 0
+
+22-11-2025T11:45:59 - [TEST_STEP][PASSED] - comment("Records found for CampaignName:" + CampaignName): Records found for CampaignName:newtest2
+
+22-11-2025T11:45:59 - [MESSAGE][INFO] - Records found for CampaignName:newtest2
+
+22-11-2025T11:45:59 - [TEST_STEP][PASSED] - comment("File count: 0"): File count: 0
+
+22-11-2025T11:45:59 - [MESSAGE][INFO] - File count: 0
+
+22-11-2025T11:45:59 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:45:59 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:45:59 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792159421.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records" time="50.193" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"FailedRecords":"1"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:45:59 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records: Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records
+
+22-11-2025T11:46:00 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:46:00 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:46:00 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:46:00 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:46:00 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:46:00 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:46:02 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:46:02 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:46:03 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:46:03 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:46:03 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:46:03 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:46:05 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:46:05 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:46:06 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:46:06 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:46:06 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:46:06 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:46:07 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:46:07 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:46:07 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:46:07 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:46:07 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:46:17 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:46:17 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:46:17 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:46:27 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:46:27 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:46:27 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:46:27 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:46:28 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:46:28 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:46:28 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:46:36 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:46:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:46:39 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:46:39 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records' is clicked on
+
+22-11-2025T11:46:40 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records' is clicked on
+
+22-11-2025T11:46:40 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), FailedRecords): Text '1' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:46:41 - [MESSAGE][PASSED] - Text '1' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:46:41 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:46:46 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:46:46 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:46:46 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Failed Records.run(Verify the Import Export File By Failed Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:46:49 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Failed Records.run(Verify the Import Export File By Failed Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - else: File count:10
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - comment("File record found for FailedRecords:" + FailedRecords): File record found for FailedRecords:1
+
+22-11-2025T11:46:49 - [MESSAGE][INFO] - File record found for FailedRecords:1
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–10 of 10'
+
+22-11-2025T11:46:49 - [MESSAGE][PASSED] - Text of object '' is: '1–10 of 10'
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:10
+
+22-11-2025T11:46:49 - [MESSAGE][INFO] - File count:10
+
+22-11-2025T11:46:49 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:46:49 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:46:50 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792209532.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records" time="49.395" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"FailedRecords":"0"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:46:50 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records: Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records
+
+22-11-2025T11:46:50 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:46:50 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:46:50 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:46:50 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:46:50 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:46:50 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:46:52 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:46:52 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:46:53 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:46:53 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:46:53 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:46:53 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:46:55 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:46:55 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:46:56 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:46:56 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:46:56 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:46:56 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:46:56 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:46:56 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:46:57 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:46:57 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:46:57 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:47:07 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:47:07 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:47:07 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:47:17 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:47:17 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:47:17 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:47:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:47:17 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:47:17 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:47:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:47:25 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:47:25 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:47:29 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:47:29 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records' is clicked on
+
+22-11-2025T11:47:29 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records' is clicked on
+
+22-11-2025T11:47:29 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), FailedRecords): Text '0' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:47:30 - [MESSAGE][PASSED] - Text '0' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:47:30 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:47:35 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:47:35 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:47:35 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Failed Records.run(Verify the Import Export File By Failed Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:47:38 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Failed Records.run(Verify the Import Export File By Failed Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:47:38 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:47:38 - [TEST_STEP][PASSED] - else: File count:15
+
+22-11-2025T11:47:38 - [TEST_STEP][PASSED] - comment("File record found for FailedRecords:" + FailedRecords): File record found for FailedRecords:0
+
+22-11-2025T11:47:38 - [MESSAGE][INFO] - File record found for FailedRecords:0
+
+22-11-2025T11:47:38 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:47:38 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–15 of 15'
+
+22-11-2025T11:47:39 - [MESSAGE][PASSED] - Text of object '' is: '1–15 of 15'
+
+22-11-2025T11:47:39 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:47:39 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:15
+
+22-11-2025T11:47:39 - [MESSAGE][INFO] - File count:15
+
+22-11-2025T11:47:39 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:47:39 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:47:39 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792259105.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By File Name" time="47.776" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By File Name" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"filename":"MCC Import Sample123.TXT"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:47:39 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By File Name: Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+
+22-11-2025T11:47:39 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:47:39 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:47:39 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:47:39 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:47:40 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:47:40 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:47:41 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:47:41 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:47:43 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:47:43 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:47:43 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:47:43 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:47:45 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:47:45 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:47:46 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:47:46 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:47:46 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:47:46 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:47:47 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:47:47 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:47:47 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:47:47 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:47:47 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:47:57 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:47:57 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:47:57 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:48:07 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:48:07 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:48:07 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:48:07 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:48:08 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:48:08 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:48:08 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:48:16 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:48:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:48:19 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:48:19 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name' is clicked on
+
+22-11-2025T11:48:19 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name' is clicked on
+
+22-11-2025T11:48:19 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), filename): Text 'MCC Import Sample123.TXT' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:48:21 - [MESSAGE][PASSED] - Text 'MCC Import Sample123.TXT' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:48:21 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:48:26 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:48:26 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:48:26 - [TEST_STEP][PASSED] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): Object '' is present
+
+22-11-2025T11:48:26 - [MESSAGE][PASSED] - Object '' is present
+
+22-11-2025T11:48:26 - [TEST_STEP][PASSED] - if (noRecords): File count: 0
+
+22-11-2025T11:48:26 - [TEST_STEP][PASSED] - comment("No records found for filename:" + filename): No records found for filename:MCC Import Sample123.TXT
+
+22-11-2025T11:48:26 - [MESSAGE][INFO] - No records found for filename:MCC Import Sample123.TXT
+
+22-11-2025T11:48:26 - [TEST_STEP][PASSED] - comment("File count: 0"): File count: 0
+
+22-11-2025T11:48:26 - [MESSAGE][INFO] - File count: 0
+
+22-11-2025T11:48:26 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:48:27 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:48:27 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792306718.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By File Name" time="89.479" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By File Name" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"filename":"ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:52:18 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By File Name: Test Cases/Verify the Import-Export/Verify the Import Export File By File Name
+
+22-11-2025T11:52:18 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:52:18 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:52:18 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:52:18 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:52:49 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:52:49 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:52:50 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:52:50 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:52:52 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:52:52 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:52:52 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:52:52 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:52:54 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:52:54 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:52:55 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:52:55 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:52:55 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:52:55 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:52:55 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:52:55 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:52:56 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:52:56 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:52:56 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:53:06 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:53:06 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:53:06 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:53:16 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:53:16 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:53:16 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:53:16 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:53:17 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:53:17 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:53:17 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:53:25 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:53:25 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:53:30 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:53:30 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name' is clicked on
+
+22-11-2025T11:53:31 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name' is clicked on
+
+22-11-2025T11:53:31 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), filename): Text 'ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:53:38 - [MESSAGE][PASSED] - Text 'ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:53:38 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:53:43 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:53:43 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:53:43 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By File Name.run(Verify the Import Export File By File Name:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:406)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:53:47 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By File Name.run(Verify the Import Export File By File Name:40)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:406)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - else: File count:7
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - comment("File record found for filename:" + filename): File record found for filename:ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT
+
+22-11-2025T11:53:47 - [MESSAGE][INFO] - File record found for filename:ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–7 of 7'
+
+22-11-2025T11:53:47 - [MESSAGE][PASSED] - Text of object '' is: '1–7 of 7'
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:7
+
+22-11-2025T11:53:47 - [MESSAGE][INFO] - File count:7
+
+22-11-2025T11:53:47 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:53:47 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:53:47 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792627351.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Status" time="48.964" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Status" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"Status":"ready"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:53:47 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Status: Test Cases/Verify the Import-Export/Verify the Import Export File By Status
+
+22-11-2025T11:53:48 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:53:48 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:53:48 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:53:48 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:53:48 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:53:48 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:53:49 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:53:49 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:53:51 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:53:51 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:53:51 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:53:51 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:53:52 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:53:52 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:53:53 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:53:53 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:53:53 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:53:53 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:53:53 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:53:53 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:53:54 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:53:54 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:53:54 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:54:04 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:54:04 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:54:04 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:54:14 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:54:15 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:54:15 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:54:15 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:54:15 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:54:15 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:54:15 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:54:23 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:54:23 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:54:26 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:54:26 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status' is clicked on
+
+22-11-2025T11:54:26 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status' is clicked on
+
+22-11-2025T11:54:26 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), Status): Text 'ready' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:54:27 - [MESSAGE][PASSED] - Text 'ready' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:54:27 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:54:32 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:54:32 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:54:32 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Status.run(Verify the Import Export File By Status:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:54:36 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Status.run(Verify the Import Export File By Status:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - else: File count:25
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - comment("File record found for Status:" + Status): File record found for Status:ready
+
+22-11-2025T11:54:36 - [MESSAGE][INFO] - File record found for Status:ready
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–25 of 25'
+
+22-11-2025T11:54:36 - [MESSAGE][PASSED] - Text of object '' is: '1–25 of 25'
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:25
+
+22-11-2025T11:54:36 - [MESSAGE][INFO] - File count:25
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:54:36 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:54:36 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792676314.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Status" time="53.431" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Status" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"Status":"processing"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:54:36 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Status: Test Cases/Verify the Import-Export/Verify the Import Export File By Status
+
+22-11-2025T11:54:36 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:54:37 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:54:37 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:54:37 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:54:37 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:54:37 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:54:39 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:54:39 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:54:40 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:54:40 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:54:40 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:54:40 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:54:42 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:54:42 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:54:43 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:54:43 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:54:43 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:54:43 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:54:44 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:54:44 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:54:44 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:54:44 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:54:44 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:54:54 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:54:54 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:54:54 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:55:04 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:55:04 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:55:04 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:55:04 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:55:04 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:55:05 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:55:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:55:15 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:55:15 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:55:19 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:55:19 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status' is clicked on
+
+22-11-2025T11:55:20 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status' is clicked on
+
+22-11-2025T11:55:20 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), Status): Text 'processing' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:55:21 - [MESSAGE][PASSED] - Text 'processing' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:55:21 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:55:26 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:55:26 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:55:26 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Status.run(Verify the Import Export File By Status:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:55:29 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Status.run(Verify the Import Export File By Status:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - else: File count:36
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - comment("File record found for Status:" + Status): File record found for Status:processing
+
+22-11-2025T11:55:29 - [MESSAGE][INFO] - File record found for Status:processing
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–36 of 36'
+
+22-11-2025T11:55:29 - [MESSAGE][PASSED] - Text of object '' is: '1–36 of 36'
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:36
+
+22-11-2025T11:55:29 - [MESSAGE][INFO] - File count:36
+
+22-11-2025T11:55:29 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:55:30 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:55:30 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792729986.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records" time="48.0" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"(Default) Succe...":""}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:55:30 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records: Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records
+
+22-11-2025T11:55:30 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:55:30 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:55:30 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:55:30 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:55:31 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:55:31 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:55:32 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:55:32 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:55:33 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:55:33 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:55:33 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:55:33 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:55:35 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:55:35 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:55:36 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:55:36 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:55:36 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:55:36 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:55:37 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:55:37 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:55:37 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:55:37 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:55:37 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:55:47 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:55:47 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:55:47 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:55:57 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:55:57 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:55:57 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:55:57 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:55:58 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:55:58 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:55:58 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:56:05 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:56:05 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:56:08 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:56:08 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Success Records")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Success Records' is clicked on
+
+22-11-2025T11:56:08 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Success Records' is clicked on
+
+22-11-2025T11:56:08 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), SuccessRecords): Text '' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:56:09 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:56:09 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:56:14 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:56:14 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:56:14 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Success Records.run(Verify the Import Export File By Success Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:56:17 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Success Records.run(Verify the Import Export File By Success Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - else: File count:61
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - comment("File record found for filename:" + SuccessRecords): File record found for filename:
+
+22-11-2025T11:56:17 - [MESSAGE][INFO] - File record found for filename:
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–61 of 61'
+
+22-11-2025T11:56:17 - [MESSAGE][PASSED] - Text of object '' is: '1–61 of 61'
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:61
+
+22-11-2025T11:56:17 - [MESSAGE][INFO] - File count:61
+
+22-11-2025T11:56:17 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:56:18 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:56:18 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792777951.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records" time="49.463" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"TotalRecords":"1"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:56:18 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records: Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records
+
+22-11-2025T11:56:18 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:56:18 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:56:18 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:56:18 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:56:19 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:56:19 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:56:20 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:56:20 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:56:22 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:56:22 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:56:22 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:56:22 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:56:24 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:56:24 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:56:25 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:56:25 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:56:25 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:56:25 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:56:26 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:56:26 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:56:26 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:56:26 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:56:26 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:56:36 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:56:36 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:56:36 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:56:46 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:56:46 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:56:46 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:56:46 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:56:47 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:56:47 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:56:47 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:56:54 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:56:54 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:56:57 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:56:57 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records' is clicked on
+
+22-11-2025T11:56:58 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records' is clicked on
+
+22-11-2025T11:56:58 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), TotalRecords): Text '1' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:56:58 - [MESSAGE][PASSED] - Text '1' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:56:58 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:57:03 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:57:03 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:57:03 - [TEST_STEP][WARNING] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Total Records.run(Verify the Import Export File By Total Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:57:07 - [MESSAGE][WARNING] - com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found (Root cause: com.kms.katalon.core.exception.StepFailedException: com.kms.katalon.core.webui.exception.WebElementNotFoundException: Web element with id: '' located by 'By.xpath: //div[text()='No results found.']' not found
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.stepFailed(WebUIKeywordMain.groovy:177)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.doCall(VerifyElementPresentKeyword.groovy:88)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword$_verifyElementPresent_closure1.call(VerifyElementPresentKeyword.groovy)
+	at com.kms.katalon.core.webui.keyword.internal.WebUIKeywordMain.runKeyword(WebUIKeywordMain.groovy:41)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.verifyElementPresent(VerifyElementPresentKeyword.groovy:95)
+	at com.kms.katalon.core.webui.keyword.builtin.VerifyElementPresentKeyword.execute(VerifyElementPresentKeyword.groovy:68)
+	at com.kms.katalon.core.keyword.internal.KeywordExecutor.executeKeywordForPlatform(KeywordExecutor.groovy:89)
+	at com.kms.katalon.core.webui.keyword.WebUiBuiltInKeywords.verifyElementPresent(WebUiBuiltInKeywords.groovy:1549)
+	at Verify the Import Export File By Total Records.run(Verify the Import Export File By Total Records:41)
+	at com.kms.katalon.core.main.ScriptEngine.run(ScriptEngine.java:194)
+	at com.kms.katalon.core.main.ScriptEngine.runScriptAsRawText(ScriptEngine.java:119)
+	at com.kms.katalon.core.main.TestCaseExecutor.runScript(TestCaseExecutor.java:486)
+	at com.kms.katalon.core.main.TestCaseExecutor.doExecute(TestCaseExecutor.java:477)
+	at com.kms.katalon.core.main.TestCaseExecutor.processExecutionPhase(TestCaseExecutor.java:456)
+	at com.kms.katalon.core.main.TestCaseExecutor.accessMainPhase(TestCaseExecutor.java:448)
+	at com.kms.katalon.core.main.TestCaseExecutor.execute(TestCaseExecutor.java:322)
+	at com.kms.katalon.core.common.CommonExecutor.accessTestCaseMainPhase(CommonExecutor.java:71)
+	at com.kms.katalon.core.main.TestSuiteExecutor.accessTestSuiteMainPhase(TestSuiteExecutor.java:145)
+	at com.kms.katalon.core.main.TestSuiteExecutor.execute(TestSuiteExecutor.java:104)
+	at com.kms.katalon.core.main.TestCaseMain.startTestSuite(TestCaseMain.java:205)
+	at TempTestSuite1763791900801.run(TempTestSuite1763791900801.groovy:35)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+)
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - if (noRecords): null
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - else: File count:12
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - comment("File record found for filename:" + TotalRecords): File record found for filename:1
+
+22-11-2025T11:57:07 - [MESSAGE][INFO] - File record found for filename:1
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - pagination = TestObject().addProperty("xpath", EQUALS, "//p[contains(@class, 'MuiTablePagination-displayedRows')]"): null
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - text = getText(pagination, OPTIONAL): Text of object '' is: '1–12 of 12'
+
+22-11-2025T11:57:07 - [MESSAGE][PASSED] - Text of object '' is: '1–12 of 12'
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - count = (text) ? text.replaceAll(.*of\s*, ).replaceAll([^0-9], ).toInteger() : 0: null
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - comment("File count:" + count): File count:12
+
+22-11-2025T11:57:07 - [MESSAGE][INFO] - File count:12
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:57:07 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:57:07 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792827479.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records" time="45.005" classname="Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records" status="PASSED">
+         <properties>
+            <property name="data_binding"><![CDATA[{"TotalRecords":"2"}]]></property>
+         </properties>
+         <system-out><![CDATA[22-11-2025T11:57:07 - [TEST_CASE][PASSED] - Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records: Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records
+
+22-11-2025T11:57:07 - [TEST_STEP][PASSED] - callTestCase(findTestCase("Login MCC"), [:], STOP_ON_FAILURE): Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:57:07 - [TEST_CASE][PASSED] - Test Cases/Login MCC: Test Cases/Login MCC
+
+22-11-2025T11:57:08 - [TEST_STEP][PASSED] - openBrowser(""): Browser is opened with url: ''
+
+22-11-2025T11:57:08 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-11-2025T11:57:08 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-11-2025T11:57:08 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-11-2025T11:57:09 - [MESSAGE][PASSED] - Browser is opened with url: ''
+
+22-11-2025T11:57:09 - [TEST_STEP][PASSED] - navigateToUrl(communityURL): Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:57:11 - [MESSAGE][PASSED] - Navigate to 'https://community-dev.revone.io/mcc_portal/?path=sign_in' successfully
+
+22-11-2025T11:57:11 - [TEST_STEP][PASSED] - maximizeWindow(): Current window maximized
+
+22-11-2025T11:57:11 - [MESSAGE][PASSED] - Current window maximized
+
+22-11-2025T11:57:11 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC PA Portal/Login/input_Username_last"), username): Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:57:13 - [MESSAGE][PASSED] - Text 'cromero@getwrecked.com' is set on object 'Object Repository/MCC PA Portal/Login/input_Username_last'
+
+22-11-2025T11:57:13 - [TEST_STEP][PASSED] - setEncryptedText(findTestObject("Object Repository/MCC PA Portal/Login/input_Password_last"), password): Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:57:14 - [MESSAGE][PASSED] - Text ****** has been set on object 'Object Repository/MCC PA Portal/Login/input_Password_last'
+
+22-11-2025T11:57:14 - [TEST_STEP][PASSED] - recaptchaFrame = new com.kms.katalon.core.testobject.TestObject(recaptchaFrame): null
+
+22-11-2025T11:57:14 - [TEST_STEP][PASSED] - recaptchaFrame.addProperty("xpath", EQUALS, "//iframe[contains(@name,'a-') and contains(@src,'recaptcha')]"): null
+
+22-11-2025T11:57:14 - [TEST_STEP][PASSED] - waitForElementVisible(recaptchaFrame, 10): Object 'recaptchaFrame' is visible
+
+22-11-2025T11:57:15 - [MESSAGE][PASSED] - Object 'recaptchaFrame' is visible
+
+22-11-2025T11:57:15 - [TEST_STEP][PASSED] - switchToFrame(recaptchaFrame, 10): null
+
+22-11-2025T11:57:15 - [TEST_STEP][PASSED] - recaptchaCheckbox = new com.kms.katalon.core.testobject.TestObject(recaptchaCheckbox): null
+
+22-11-2025T11:57:15 - [TEST_STEP][PASSED] - recaptchaCheckbox.addProperty("xpath", EQUALS, "//span[@id='recaptcha-anchor']"): null
+
+22-11-2025T11:57:15 - [TEST_STEP][PASSED] - waitForElementClickable(recaptchaCheckbox, 10): Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:57:25 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:57:25 - [MESSAGE][PASSED] - Object 'recaptchaCheckbox' is NOT clickable
+
+22-11-2025T11:57:25 - [TEST_STEP][PASSED] - click(recaptchaCheckbox): Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:57:35 - [MESSAGE][WARNING] - Waiting for element timed out
+
+22-11-2025T11:57:35 - [MESSAGE][PASSED] - Object: 'recaptchaCheckbox' is clicked on
+
+22-11-2025T11:57:35 - [TEST_STEP][PASSED] - switchToDefaultContent(): null
+
+22-11-2025T11:57:35 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC PA Portal/Login/button_Login")): Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:57:36 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC PA Portal/Login/button_Login' is clicked on
+
+22-11-2025T11:57:36 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/Login MCC' successfully
+
+22-11-2025T11:57:36 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:57:43 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export' is clicked on
+
+22-11-2025T11:57:43 - [TEST_STEP][PASSED] - click(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:57:45 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_' is clicked on
+
+22-11-2025T11:57:45 - [TEST_STEP][PASSED] - click(findTestObject("MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records")): Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records' is clicked on
+
+22-11-2025T11:57:46 - [MESSAGE][PASSED] - Object: 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records' is clicked on
+
+22-11-2025T11:57:46 - [TEST_STEP][PASSED] - setText(findTestObject("Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6"), TotalRecords): Text '2' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:57:47 - [MESSAGE][PASSED] - Text '2' is set on object 'Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6'
+
+22-11-2025T11:57:47 - [TEST_STEP][PASSED] - delay(5): Delayed 5 second(s)
+
+22-11-2025T11:57:52 - [MESSAGE][PASSED] - Delayed 5 second(s)
+
+22-11-2025T11:57:52 - [TEST_STEP][PASSED] - noResultsElement = TestObject().addProperty("xpath", EQUALS, "//div[text()='No results found.']"): null
+
+22-11-2025T11:57:52 - [TEST_STEP][PASSED] - noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL): Object '' is present
+
+22-11-2025T11:57:52 - [MESSAGE][PASSED] - Object '' is present
+
+22-11-2025T11:57:52 - [TEST_STEP][PASSED] - if (noRecords): File count: 0
+
+22-11-2025T11:57:52 - [TEST_STEP][PASSED] - comment("No records found for filename:" + TotalRecords): No records found for filename:2
+
+22-11-2025T11:57:52 - [MESSAGE][INFO] - No records found for filename:2
+
+22-11-2025T11:57:52 - [TEST_STEP][PASSED] - comment("File count: 0"): File count: 0
+
+22-11-2025T11:57:52 - [MESSAGE][INFO] - File count: 0
+
+22-11-2025T11:57:52 - [TEST_STEP][PASSED] - takeFullPageScreenshot(): Taking screenshot successfully
+
+22-11-2025T11:57:52 - [MESSAGE][INFO] - 0 hidden object(s)
+
+22-11-2025T11:57:52 - [MESSAGE][PASSED] - Taking screenshot successfully
+[[ATTACHMENT|C:\\Users\\PrasadGhuge_umc6ok9\\git\\newtest\\Reports\\20251122_114140\\Verify Import-Export\\20251122_114140\\1763792872503.png]]]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[22-11-2025T11:41:44 - [TEST_SUITE][PASSED] - Verify Import-Export: null]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Patient By US Citizenship</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>87ab0a13-6a0e-43b7-b737-6e23c2dad4a0</testCaseGuid>
+</TestCaseEntity>

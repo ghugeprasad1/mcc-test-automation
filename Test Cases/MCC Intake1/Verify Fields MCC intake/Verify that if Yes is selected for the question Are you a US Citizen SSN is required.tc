@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify that if Yes is selected for the question Are you a US Citizen SSN is required</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3e34f699-80c7-4d88-aa5a-92b88546d957</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Add Patient and Member Information from Patient Menu</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8d123be4-b46c-414c-a6ca-e28e9f95fb8e</testCaseGuid>
+</TestCaseEntity>

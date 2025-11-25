@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>div_reCAPTCHA_recaptcha-checkbox-border (2)</name>
+   <tag></tag>
+   <elementGuidId>46c3d743-0c00-48a0-aa86-1a8238d7163b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//span[@id='recaptcha-anchor']/div</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>div.recaptcha-checkbox-border</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;I'm not a robot&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>div</value>
+      <webElementGuid>5bb53eb9-240a-4870-ae9b-9df1c55c1d3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>recaptcha-checkbox-border</value>
+      <webElementGuid>6bc6420d-2015-4895-9b54-7e03d65731dc</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>role</name>
+      <type>Main</type>
+      <value>presentation</value>
+      <webElementGuid>76c145c7-9559-4181-b19e-acaf70bca42e</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;recaptcha-anchor&quot;)/div[@class=&quot;recaptcha-checkbox-border&quot;]</value>
+      <webElementGuid>3ec4dc32-bdfd-4f0f-a61f-224e7f2f28af</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/NEWPALOGIN/Page_MyCareCoverage/iframe_Password_a-7ywre4safkag</value>
+      <webElementGuid>500e3dbe-7007-4762-abfe-e5873999aebf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/byfilename/Page_MyCareCoverage/iframe_Password_a-7ywre4safkag</value>
+      <webElementGuid>63e82e80-e917-4b10-b433-1a21e64de85f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/batch id/Page_MyCareCoverage/iframe_Password_a-7ywre4safkag</value>
+      <webElementGuid>b301d1f2-94d8-496c-9f80-05b0ebc4a3d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/CamName/Page_MyCareCoverage/iframe_Password_a-7ywre4safkag</value>
+      <webElementGuid>0e01723e-d08e-44a9-abe5-ed2866886601</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/totalrecordsnew/Page_MyCareCoverage/iframe_Password_a-7ywre4safkag</value>
+      <webElementGuid>c77ac50e-8510-4a62-bd37-b456d2690589</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>ref_element</name>
+      <type>Main</type>
+      <value>Object Repository/ImportTest/Page_MyCareCoverage/iframe_Password_a-7ywre4safkag</value>
+      <webElementGuid>87f11b2e-15ba-4d55-afe3-d5e33b5df410</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//span[@id='recaptcha-anchor']/div</value>
+      <webElementGuid>513fa050-6f98-446d-a5af-e12936a05e6b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//span/div</value>
+      <webElementGuid>f97bde88-0d45-4d56-ad84-4b1434d249cd</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

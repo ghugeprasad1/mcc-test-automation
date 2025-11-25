@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify if Yes is selcted for do you currently have health insurance fields for insurance information button to add additonal insurance appear</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>83e69a26-1401-488b-b31a-25c82c393074</testCaseGuid>
+</TestCaseEntity>

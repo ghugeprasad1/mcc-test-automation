@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify clicking review and sign for Authorization form taken directly to signature portion</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8c367624-bf74-4745-974c-634ea6abaa38</testCaseGuid>
+</TestCaseEntity>

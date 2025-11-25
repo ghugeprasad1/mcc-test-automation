@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>When clicking Review after Authorization form is signed, AR form d SSN filled out appears</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1ad6bf8e-ed6d-4d45-8c41-8b3fc506e787</testCaseGuid>
+</TestCaseEntity>

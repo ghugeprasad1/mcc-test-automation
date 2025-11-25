@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify Add Patient Information with Do you currently have health insurance - No</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c6539e38-b6df-4db3-a868-3367f6b1f9fc</testCaseGuid>
+</TestCaseEntity>

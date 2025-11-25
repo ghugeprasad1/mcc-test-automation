@@ -1,0 +1,215 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Verify Import-Export,Chrome 141.0.7390.125,,,22-11-2025 11:41:44,22-11-2025 11:57:53,16m - 8.891s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify Import File,Chrome 141.0.7390.125,,,22-11-2025 11:41:45,22-11-2025 11:42:42,56.537s,PASSED
+"DATA BINDING - {""filename"":""newtest""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:41:46,22-11-2025 11:42:16,30.664s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:16,22-11-2025 11:42:23,7.120s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/button_Import""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:23,22-11-2025 11:42:26,2.881s,PASSED
+"setText(findTestObject(""Object Repository/import file/Page_MyCareCoverage/input_Username_last""), filename)",Chrome 141.0.7390.125,,,22-11-2025 11:42:26,22-11-2025 11:42:28,1.204s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/button_Browse""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:28,22-11-2025 11:42:28,0.424s,PASSED
+"filePath = ""C:\Users\PrasadGhuge_umc6ok9\Downloads\import\Patient_Verify the field Admittance Date is not present.txt""",Chrome 141.0.7390.125,,,22-11-2025 11:42:28,22-11-2025 11:42:28,0.004s,PASSED
+ss = new java.awt.datatransfer.StringSelection(filePath),Chrome 141.0.7390.125,,,22-11-2025 11:42:28,22-11-2025 11:42:28,0.019s,PASSED
+"getSystemClipboard().setContents(ss, null)",Chrome 141.0.7390.125,,,22-11-2025 11:42:28,22-11-2025 11:42:28,0.261s,PASSED
+robot = new java.awt.Robot(),Chrome 141.0.7390.125,,,22-11-2025 11:42:28,22-11-2025 11:42:28,0.042s,PASSED
+robot.delay(1000),Chrome 141.0.7390.125,,,22-11-2025 11:42:28,22-11-2025 11:42:29,1.018s,PASSED
+robot.keyPress(VK_CONTROL),Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:29,0.033s,PASSED
+robot.keyPress(VK_V),Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:29,0.006s,PASSED
+robot.keyRelease(VK_V),Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:29,0.012s,PASSED
+robot.keyRelease(VK_CONTROL),Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:29,0.008s,PASSED
+robot.keyPress(VK_ENTER),Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:29,0.003s,PASSED
+robot.keyRelease(VK_ENTER),Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:29,0.008s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/button_Import_1""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:29,22-11-2025 11:42:30,0.929s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/button_Import_MuiButtonBase-root MuiIconBut_225a85""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:30,22-11-2025 11:42:37,7.097s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:37,22-11-2025 11:42:38,0.536s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/li_Campaign Name""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:38,22-11-2025 11:42:39,0.655s,PASSED
+"click(findTestObject(""Object Repository/import file/Page_MyCareCoverage/div__1""))",Chrome 141.0.7390.125,,,22-11-2025 11:42:39,22-11-2025 11:42:39,0.388s,PASSED
+"setText(findTestObject(""Object Repository/import file/Page_MyCareCoverage/input__r6""), filename)",Chrome 141.0.7390.125,,,22-11-2025 11:42:39,22-11-2025 11:42:40,1.229s,PASSED
+paginationObj = new com.kms.katalon.core.testobject.TestObject(pagination),Chrome 141.0.7390.125,,,22-11-2025 11:42:40,22-11-2025 11:42:40,0.004s,PASSED
+"paginationObj.addProperty(""xpath"", EQUALS, ""//p[contains(@class,'MuiTablePagination-displayedRows')]"")",Chrome 141.0.7390.125,,,22-11-2025 11:42:40,22-11-2025 11:42:40,0.003s,PASSED
+"waitForElementVisible(paginationObj, 10)",Chrome 141.0.7390.125,,,22-11-2025 11:42:40,22-11-2025 11:42:41,0.500s,PASSED
+text = getText(paginationObj),Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:41,0.308s,PASSED
+"println(""Pagination Text = "" + text)",Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:41,0.011s,PASSED
+"parts = text.split(""of"")",Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:41,0.004s,PASSED
+total = parts[1].trim(),Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:41,0.009s,PASSED
+totalRecords = Integer.parseInt(total),Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:41,0.003s,PASSED
+"comment(""Total Records: "" + totalRecords)",Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:41,0.021s,PASSED
+takeScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:42:41,22-11-2025 11:42:42,0.490s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID,Chrome 141.0.7390.125,,,22-11-2025 11:42:42,22-11-2025 11:43:37,55.298s,PASSED
+"DATA BINDING - {""BatchID"":""batch11""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:42:42,22-11-2025 11:43:11,29.016s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:43:11,22-11-2025 11:43:21,10.463s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:43:21,22-11-2025 11:43:26,4.805s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID""))",Chrome 141.0.7390.125,,,22-11-2025 11:43:26,22-11-2025 11:43:27,0.615s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), BatchID)",Chrome 141.0.7390.125,,,22-11-2025 11:43:27,22-11-2025 11:43:28,0.947s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:43:28,22-11-2025 11:43:33,5.028s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:43:33,22-11-2025 11:43:33,0.008s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:43:33,22-11-2025 11:43:36,3.242s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:43:36,22-11-2025 11:43:36,0.001s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:43:36,22-11-2025 11:43:36,0.303s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:43:36,22-11-2025 11:43:37,0.580s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Batch ID,Chrome 141.0.7390.125,,,22-11-2025 11:43:37,22-11-2025 11:44:23,45.670s,PASSED
+"DATA BINDING - {""BatchID"":""batch10""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:43:37,22-11-2025 11:44:05,27.991s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:44:05,22-11-2025 11:44:12,7.426s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:44:12,22-11-2025 11:44:15,3.024s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Batch ID""))",Chrome 141.0.7390.125,,,22-11-2025 11:44:15,22-11-2025 11:44:16,0.551s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), BatchID)",Chrome 141.0.7390.125,,,22-11-2025 11:44:16,22-11-2025 11:44:17,0.931s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:44:17,22-11-2025 11:44:22,5.015s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:44:22,22-11-2025 11:44:22,0.001s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:44:22,22-11-2025 11:44:22,0.262s,PASSED
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:44:22,22-11-2025 11:44:22,0.006s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:44:22,22-11-2025 11:44:23,0.415s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name,Chrome 141.0.7390.125,,,22-11-2025 11:44:23,22-11-2025 11:45:14,51.377s,PASSED
+"DATA BINDING - {""CampaignName"":""newtest""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:44:23,22-11-2025 11:44:52,28.985s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:44:52,22-11-2025 11:45:00,7.881s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:45:00,22-11-2025 11:45:03,3.398s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name""))",Chrome 141.0.7390.125,,,22-11-2025 11:45:03,22-11-2025 11:45:04,0.720s,PASSED
+"setText(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), CampaignName)",Chrome 141.0.7390.125,,,22-11-2025 11:45:04,22-11-2025 11:45:05,1.306s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:45:05,22-11-2025 11:45:10,5.011s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:45:10,22-11-2025 11:45:10,0.001s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:45:10,22-11-2025 11:45:13,3.079s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:45:13,22-11-2025 11:45:13,0.001s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:45:13,22-11-2025 11:45:14,0.301s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:45:14,22-11-2025 11:45:14,0.414s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Campaign Name,Chrome 141.0.7390.125,,,22-11-2025 11:45:14,22-11-2025 11:45:59,45.330s,PASSED
+"DATA BINDING - {""CampaignName"":""newtest2""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:45:14,22-11-2025 11:45:42,27.764s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:45:42,22-11-2025 11:45:49,7.428s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:45:49,22-11-2025 11:45:52,2.734s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Campaign Name""))",Chrome 141.0.7390.125,,,22-11-2025 11:45:52,22-11-2025 11:45:53,0.615s,PASSED
+"setText(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), CampaignName)",Chrome 141.0.7390.125,,,22-11-2025 11:45:53,22-11-2025 11:45:54,1.033s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:45:54,22-11-2025 11:45:59,5.016s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:45:59,22-11-2025 11:45:59,0.000s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:45:59,22-11-2025 11:45:59,0.250s,PASSED
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:45:59,22-11-2025 11:45:59,0.009s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:45:59,22-11-2025 11:45:59,0.456s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records,Chrome 141.0.7390.125,,,22-11-2025 11:45:59,22-11-2025 11:46:50,50.193s,PASSED
+"DATA BINDING - {""FailedRecords"":""1""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:46:00,22-11-2025 11:46:28,28.182s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:46:28,22-11-2025 11:46:36,8.257s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:46:36,22-11-2025 11:46:39,3.121s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records""))",Chrome 141.0.7390.125,,,22-11-2025 11:46:39,22-11-2025 11:46:40,0.643s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), FailedRecords)",Chrome 141.0.7390.125,,,22-11-2025 11:46:40,22-11-2025 11:46:41,0.748s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:46:41,22-11-2025 11:46:46,5.009s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:46:46,22-11-2025 11:46:46,0.003s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:46:46,22-11-2025 11:46:49,3.021s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:46:49,22-11-2025 11:46:49,0.001s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:46:49,22-11-2025 11:46:49,0.309s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:46:49,22-11-2025 11:46:50,0.583s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Failed Records,Chrome 141.0.7390.125,,,22-11-2025 11:46:50,22-11-2025 11:47:39,49.395s,PASSED
+"DATA BINDING - {""FailedRecords"":""0""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:46:50,22-11-2025 11:47:17,27.745s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:47:17,22-11-2025 11:47:25,7.920s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:47:25,22-11-2025 11:47:29,3.388s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Failed Records""))",Chrome 141.0.7390.125,,,22-11-2025 11:47:29,22-11-2025 11:47:29,0.620s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), FailedRecords)",Chrome 141.0.7390.125,,,22-11-2025 11:47:29,22-11-2025 11:47:30,0.861s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:47:30,22-11-2025 11:47:35,5.011s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:47:35,22-11-2025 11:47:35,0.001s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:47:35,22-11-2025 11:47:38,3.168s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:47:38,22-11-2025 11:47:38,0.000s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:47:38,22-11-2025 11:47:39,0.248s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:47:39,22-11-2025 11:47:39,0.411s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By File Name,Chrome 141.0.7390.125,,,22-11-2025 11:47:39,22-11-2025 11:48:27,47.776s,PASSED
+"DATA BINDING - {""filename"":""MCC Import Sample123.TXT""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:47:39,22-11-2025 11:48:08,28.882s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:48:08,22-11-2025 11:48:16,7.507s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:48:16,22-11-2025 11:48:19,3.383s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name""))",Chrome 141.0.7390.125,,,22-11-2025 11:48:19,22-11-2025 11:48:19,0.593s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), filename)",Chrome 141.0.7390.125,,,22-11-2025 11:48:19,22-11-2025 11:48:21,1.434s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:48:21,22-11-2025 11:48:26,5.021s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:48:26,22-11-2025 11:48:26,0.002s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:48:26,22-11-2025 11:48:26,0.261s,PASSED
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:48:26,22-11-2025 11:48:26,0.020s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:48:26,22-11-2025 11:48:27,0.584s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By File Name,Chrome 141.0.7390.125,,,22-11-2025 11:52:18,22-11-2025 11:53:47,1m - 29.479s,PASSED
+"DATA BINDING - {""filename"":""ACAEMLSMS_TEST ACCOUNTS_General - Rob.TXT""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:52:18,22-11-2025 11:53:17,58.651s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:53:17,22-11-2025 11:53:25,8.796s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:53:25,22-11-2025 11:53:30,4.579s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/li_File Name""))",Chrome 141.0.7390.125,,,22-11-2025 11:53:30,22-11-2025 11:53:31,0.718s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), filename)",Chrome 141.0.7390.125,,,22-11-2025 11:53:31,22-11-2025 11:53:38,7.601s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:53:38,22-11-2025 11:53:43,5.014s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:53:43,22-11-2025 11:53:43,0.000s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:53:43,22-11-2025 11:53:47,3.212s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:53:47,22-11-2025 11:53:47,0.000s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:53:47,22-11-2025 11:53:47,0.273s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:53:47,22-11-2025 11:53:47,0.616s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Status,Chrome 141.0.7390.125,,,22-11-2025 11:53:47,22-11-2025 11:54:36,48.964s,PASSED
+"DATA BINDING - {""Status"":""ready""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:53:48,22-11-2025 11:54:15,27.739s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:54:15,22-11-2025 11:54:23,7.609s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:54:23,22-11-2025 11:54:26,2.736s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status""))",Chrome 141.0.7390.125,,,22-11-2025 11:54:26,22-11-2025 11:54:26,0.643s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), Status)",Chrome 141.0.7390.125,,,22-11-2025 11:54:26,22-11-2025 11:54:27,1.169s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:54:27,22-11-2025 11:54:32,5.009s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:54:32,22-11-2025 11:54:32,0.003s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:54:32,22-11-2025 11:54:36,3.017s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:54:36,22-11-2025 11:54:36,0.001s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:54:36,22-11-2025 11:54:36,0.301s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:54:36,22-11-2025 11:54:36,0.630s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Status,Chrome 141.0.7390.125,,,22-11-2025 11:54:36,22-11-2025 11:55:30,53.431s,PASSED
+"DATA BINDING - {""Status"":""processing""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:54:36,22-11-2025 11:55:05,28.008s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:55:05,22-11-2025 11:55:15,10.157s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:55:15,22-11-2025 11:55:19,4.509s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Status""))",Chrome 141.0.7390.125,,,22-11-2025 11:55:19,22-11-2025 11:55:20,0.623s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), Status)",Chrome 141.0.7390.125,,,22-11-2025 11:55:20,22-11-2025 11:55:21,1.146s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:55:21,22-11-2025 11:55:26,5.018s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:55:26,22-11-2025 11:55:26,0.001s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:55:26,22-11-2025 11:55:29,3.232s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:55:29,22-11-2025 11:55:29,0.000s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:55:29,22-11-2025 11:55:29,0.292s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:55:29,22-11-2025 11:55:30,0.424s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Success Records,Chrome 141.0.7390.125,,,22-11-2025 11:55:30,22-11-2025 11:56:18,48.000s,PASSED
+"DATA BINDING - {""(Default) Succe..."":""""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:55:30,22-11-2025 11:55:58,27.738s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:55:58,22-11-2025 11:56:05,7.231s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:56:05,22-11-2025 11:56:08,2.641s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Success Records""))",Chrome 141.0.7390.125,,,22-11-2025 11:56:08,22-11-2025 11:56:08,0.580s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), SuccessRecords)",Chrome 141.0.7390.125,,,22-11-2025 11:56:08,22-11-2025 11:56:09,0.704s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:56:09,22-11-2025 11:56:14,5.016s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:56:14,22-11-2025 11:56:14,0.001s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:56:14,22-11-2025 11:56:17,3.217s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:56:17,22-11-2025 11:56:17,0.002s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:56:17,22-11-2025 11:56:17,0.298s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:56:17,22-11-2025 11:56:18,0.457s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records,Chrome 141.0.7390.125,,,22-11-2025 11:56:18,22-11-2025 11:57:07,49.463s,PASSED
+"DATA BINDING - {""TotalRecords"":""1""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:56:18,22-11-2025 11:56:47,28.521s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:56:47,22-11-2025 11:56:54,7.409s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:56:54,22-11-2025 11:56:57,3.006s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records""))",Chrome 141.0.7390.125,,,22-11-2025 11:56:57,22-11-2025 11:56:58,0.700s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), TotalRecords)",Chrome 141.0.7390.125,,,22-11-2025 11:56:58,22-11-2025 11:56:58,0.709s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:56:58,22-11-2025 11:57:03,5.003s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:57:03,22-11-2025 11:57:03,0.000s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:57:03,22-11-2025 11:57:07,3.237s,WARNING
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:57:07,22-11-2025 11:57:07,0.001s,PASSED
+else,Chrome 141.0.7390.125,,,22-11-2025 11:57:07,22-11-2025 11:57:07,0.272s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:57:07,22-11-2025 11:57:07,0.400s,PASSED
+,,,,,,,
+Test Cases/Verify the Import-Export/Verify the Import Export File By Total Records,Chrome 141.0.7390.125,,,22-11-2025 11:57:07,22-11-2025 11:57:52,45.005s,PASSED
+"DATA BINDING - {""TotalRecords"":""2""}",,,,,,,
+"callTestCase(findTestCase(""Login MCC""), [:], STOP_ON_FAILURE)",Chrome 141.0.7390.125,,,22-11-2025 11:57:07,22-11-2025 11:57:36,28.107s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_Import  Export""))",Chrome 141.0.7390.125,,,22-11-2025 11:57:36,22-11-2025 11:57:43,7.211s,PASSED
+"click(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/div_""))",Chrome 141.0.7390.125,,,22-11-2025 11:57:43,22-11-2025 11:57:45,2.718s,PASSED
+"click(findTestObject(""MCC_Portal_2/Import Export/Page_MyCareCoverage/li_Total Records""))",Chrome 141.0.7390.125,,,22-11-2025 11:57:45,22-11-2025 11:57:46,0.579s,PASSED
+"setText(findTestObject(""Object Repository/MCC_Portal_2/Import Export/Page_MyCareCoverage/input__r6""), TotalRecords)",Chrome 141.0.7390.125,,,22-11-2025 11:57:46,22-11-2025 11:57:47,0.706s,PASSED
+delay(5),Chrome 141.0.7390.125,,,22-11-2025 11:57:47,22-11-2025 11:57:52,5.006s,PASSED
+"noResultsElement = TestObject().addProperty(""xpath"", EQUALS, ""//div[text()='No results found.']"")",Chrome 141.0.7390.125,,,22-11-2025 11:57:52,22-11-2025 11:57:52,0.000s,PASSED
+"noRecords = verifyElementPresent(noResultsElement, 3, OPTIONAL)",Chrome 141.0.7390.125,,,22-11-2025 11:57:52,22-11-2025 11:57:52,0.250s,PASSED
+if (noRecords),Chrome 141.0.7390.125,,,22-11-2025 11:57:52,22-11-2025 11:57:52,0.006s,PASSED
+takeFullPageScreenshot(),Chrome 141.0.7390.125,,,22-11-2025 11:57:52,22-11-2025 11:57:52,0.403s,PASSED
